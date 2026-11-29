@@ -1,0 +1,133 @@
+{
+  "purpose": "implementation-check",
+  "run": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/implementation_smoke/M6/attempt_20261105T022010496013Z_70e3dd",
+  "updates": [
+    {
+      "step": 1,
+      "token_exposures": 4096,
+      "ce": 8.34510326385498,
+      "balance_loss": 1.0267055034637451,
+      "router_z_loss": 2.0341033935546875,
+      "total_loss": 8.357404708862305,
+      "alpha": 0.01,
+      "learning_rate": 5e-06,
+      "gradient_norm": 2.5284311771392822,
+      "update_seconds": 0.345407549000015,
+      "training_seconds": 0.345407549000015,
+      "fp16_overflow_retries": 0
+    },
+    {
+      "step": 2,
+      "token_exposures": 8192,
+      "ce": 8.341765403747559,
+      "balance_loss": 1.0234551429748535,
+      "router_z_loss": 2.060568332672119,
+      "total_loss": 8.354056358337402,
+      "alpha": 0.0099964,
+      "learning_rate": 1e-05,
+      "gradient_norm": 2.4159088134765625,
+      "update_seconds": 0.06397754199997507,
+      "training_seconds": 0.4093850909999901,
+      "fp16_overflow_retries": 0
+    }
+  ],
+  "results": {
+    "status": "partial",
+    "source": "roneneldan/TinyStories",
+    "seed": 0,
+    "model_type": "moe",
+    "parameters": 4367624,
+    "planned_steps": 5000,
+    "completed_steps": 2,
+    "token_exposures": 8192,
+    "selected_checkpoint_step": 2,
+    "dev_ce": 8.326878035747312,
+    "dev_perplexity": 4133.492770740433,
+    "final_dev_ce": 8.326878035747312,
+    "final_dev_perplexity": 4133.492770740433,
+    "forward_matmul_flops_per_token": 5508096,
+    "selected_checkpoint_routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.25282409628918745,
+          0.3148592450415867,
+          0.34465471049264235,
+          0.08766194817658349
+        ],
+        "normalized_entropy": 0.9320043040603699,
+        "max_share": 0.34465471049264235,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.2634357005758157,
+          0.31693857965451055,
+          0.11302883077415227,
+          0.30659688899552145
+        ],
+        "normalized_entropy": 0.9554012555578292,
+        "max_share": 0.31693857965451055,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    },
+    "final_routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.25282409628918745,
+          0.3148592450415867,
+          0.34465471049264235,
+          0.08766194817658349
+        ],
+        "normalized_entropy": 0.9320043040603699,
+        "max_share": 0.34465471049264235,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.2634357005758157,
+          0.31693857965451055,
+          0.11302883077415227,
+          0.30659688899552145
+        ],
+        "normalized_entropy": 0.9554012555578292,
+        "max_share": 0.31693857965451055,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    },
+    "training_seconds": 0.4093850909999901,
+    "elapsed_seconds": 1.4768766319999713,
+    "session_profile_tokens_per_second": null,
+    "session_profile_seconds": 0.0,
+    "session_profile_tokens": 0,
+    "profile_warmup_updates": 20,
+    "peak_training_cuda_memory_bytes": 289778688,
+    "environment": {
+      "python": "3.13.16",
+      "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "device": "cuda",
+      "device_name": "Tesla T4",
+      "precision": "fp16",
+      "versions": {
+        "torch": "2.11.0+cu130",
+        "numpy": "2.4.6",
+        "tokenizers": "0.23.3",
+        "requests": "2.32.4",
+        "PyYAML": "6.0.3",
+        "matplotlib": "3.10.0"
+      }
+    },
+    "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+    "code_identity": "5a0930bfd18bb09cb7113dd4a4d6d0bf963b11febd99aa9d4f9400c2661d18b1",
+    "parent_checkpoint": null,
+    "run_directory": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/implementation_smoke/M6/attempt_20261105T022010496013Z_70e3dd"
+  },
+  "interpretation": "Two updates verify integration, not learned scheduling benefit."
+}

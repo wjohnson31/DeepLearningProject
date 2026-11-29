@@ -83,6 +83,7 @@ def train(config, run_dir, device, stop_after=None, resume=None, profile_warmup=
     if metadata["vocab_size"] != config.data.vocab_size or metadata["context_length"] != config.data.context_length:
         raise ValueError("config vocabulary/context do not match prepared data")
     identity = sha256_file(data_dir / "metadata.json")
+    flops = forward_flops(config)
     t = config.training
     end = t.max_steps if stop_after is None else min(stop_after, t.max_steps)
     checkpoint = load_checkpoint(resume) if resume else None
@@ -212,10 +213,6 @@ def train(config, run_dir, device, stop_after=None, resume=None, profile_warmup=
                     best_ce=best_ce, best_step=best_step, evaluations=history,
                     training_seconds=training_seconds, elapsed_seconds=elapsed_seconds,
                 )
-                if improved:
-                    atomic_checkpoint(run_dir / "best.pt", best_snapshot)
-                atomic_checkpoint(run_dir / "last.pt", saved)
-                write_json(run_dir / "evaluations.json", history)
                 throughput = profile_tokens / profile_seconds if profile_seconds else None
                 summary = dict(
                     status="complete" if completed == t.max_steps else "partial",
@@ -224,7 +221,11 @@ def train(config, run_dir, device, stop_after=None, resume=None, profile_warmup=
                     completed_steps=completed, token_exposures=completed * tokens_per_update,
                     selected_checkpoint_step=best_step, dev_ce=best_ce, dev_perplexity=math.exp(best_ce),
                     final_dev_ce=result["ce"], final_dev_perplexity=result["perplexity"],
-                    forward_matmul_flops_per_token=forward_flops(config),
+                    forward_matmul_flops_per_token=flops,
+                    selected_checkpoint_routing_metrics=next(
+                        row for row in history if row["step"] == best_step
+                    ).get("routing_metrics", {}),
+                    final_routing_metrics=result["routing_metrics"],
                     training_seconds=training_seconds, elapsed_seconds=elapsed_seconds,
                     session_profile_tokens_per_second=throughput,
                     session_profile_seconds=profile_seconds, session_profile_tokens=profile_tokens,
@@ -233,6 +234,13 @@ def train(config, run_dir, device, stop_after=None, resume=None, profile_warmup=
                     parent_checkpoint=str(Path(resume).resolve()) if resume else None,
                     run_directory=str(run_dir.resolve()),
                 )
+                # Keep the summary with the authoritative checkpoint so a Colab
+                # disconnect between checkpoint and JSON writes is recoverable.
+                saved["results_snapshot"] = summary
+                if improved:
+                    atomic_checkpoint(run_dir / "best.pt", best_snapshot)
+                atomic_checkpoint(run_dir / "last.pt", saved)
+                write_json(run_dir / "evaluations.json", history)
                 write_json(run_dir / "results.json", summary)
                 print(f"  dev CE={result['ce']:.5f} PPL={result['perplexity']:.3f}; "
                       f"best step={best_step}", flush=True)
@@ -242,7 +250,7 @@ def train(config, run_dir, device, stop_after=None, resume=None, profile_warmup=
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Train the dense D1 baseline or resume a saved run")
+    parser = argparse.ArgumentParser(description="Train dense/MoE models or resume a saved run")
     parser.add_argument("--config", default="configs/milestone.yaml")
     parser.add_argument("--run-dir", required=True, help="New directory; use a new name on resume")
     parser.add_argument("--device", default="auto")

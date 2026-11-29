@@ -1,0 +1,590 @@
+[
+  {
+    "step": 0,
+    "token_exposures": 0,
+    "ce": 8.347884458223369,
+    "perplexity": 4221.241078497139,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        48169,
+        60118,
+        75587,
+        16190
+      ],
+      "layer_4": [
+        51637,
+        64889,
+        22705,
+        60833
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.2407679542546385,
+          0.30049384197056944,
+          0.3778140994881638,
+          0.08092410428662827
+        ],
+        "normalized_entropy": 0.9199606526345014,
+        "max_share": 0.3778140994881638,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.2581024072296865,
+          0.32434121081253997,
+          0.1134886836212412,
+          0.3040676983365323
+        ],
+        "normalized_entropy": 0.9548621065214709,
+        "max_share": 0.32434121081253997,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 200,
+    "token_exposures": 819200,
+    "ce": 4.246046108995121,
+    "perplexity": 69.82877045376395,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        48630,
+        52272,
+        51791,
+        47371
+      ],
+      "layer_4": [
+        54425,
+        53117,
+        56839,
+        35683
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.24307221689059502,
+          0.2612763915547025,
+          0.2588721609085093,
+          0.23677923064619322
+        ],
+        "normalized_entropy": 0.9993803838644951,
+        "max_share": 0.2612763915547025,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.27203794785668584,
+          0.2655000399872041,
+          0.28410408669225845,
+          0.17835792546385157
+        ],
+        "normalized_entropy": 0.9891378422844259,
+        "max_share": 0.28410408669225845,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 500,
+    "token_exposures": 2048000,
+    "ce": 3.534327599152646,
+    "perplexity": 34.27196246831836,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        55154,
+        49999,
+        48530,
+        46381
+      ],
+      "layer_4": [
+        48712,
+        53836,
+        55329,
+        42187
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.27568178182981445,
+          0.2499150271912988,
+          0.24257237683941138,
+          0.23183081413947537
+        ],
+        "normalized_entropy": 0.9985108294928998,
+        "max_share": 0.27568178182981445,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.24348208573256558,
+          0.2690938899552143,
+          0.2765565019193858,
+          0.2108675223928343
+        ],
+        "normalized_entropy": 0.9961073549546685,
+        "max_share": 0.2765565019193858,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 1000,
+    "token_exposures": 4096000,
+    "ce": 3.085185011304195,
+    "perplexity": 21.87151294491099,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        52143,
+        53164,
+        46014,
+        48743
+      ],
+      "layer_4": [
+        44362,
+        59624,
+        57806,
+        38272
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.2606315978886756,
+          0.2657349648112604,
+          0.22999640115163147,
+          0.2436370361484325
+        ],
+        "normalized_entropy": 0.9988370228249986,
+        "max_share": 0.2657349648112604,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.22173904350607807,
+          0.29802463211772234,
+          0.2889375399872041,
+          0.19129878438899553
+        ],
+        "normalized_entropy": 0.988173440861865,
+        "max_share": 0.29802463211772234,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 1500,
+    "token_exposures": 6144000,
+    "ce": 2.8770259923074617,
+    "perplexity": 17.76137209724328,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        52324,
+        48409,
+        48220,
+        51111
+      ],
+      "layer_4": [
+        46762,
+        54900,
+        59754,
+        38648
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.261536308381318,
+          0.2419675703774792,
+          0.24102287268074216,
+          0.25547324856046066
+        ],
+        "normalized_entropy": 0.9995561998185938,
+        "max_share": 0.261536308381318,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.23373520473448497,
+          0.27441218809980805,
+          0.29867442418426104,
+          0.19317818298144593
+        ],
+        "normalized_entropy": 0.9905036076568731,
+        "max_share": 0.29867442418426104,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 2000,
+    "token_exposures": 8192000,
+    "ce": 2.7249427814935157,
+    "perplexity": 15.255541002613905,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        53304,
+        46852,
+        49310,
+        50598
+      ],
+      "layer_4": [
+        46900,
+        56968,
+        54051,
+        42145
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.26643474088291746,
+          0.23418506078055024,
+          0.24647112923864364,
+          0.2529090690978887
+        ],
+        "normalized_entropy": 0.9992196882076111,
+        "max_share": 0.26643474088291746,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.23442498400511835,
+          0.28474888035828533,
+          0.27016854606525914,
+          0.21065758957133718
+        ],
+        "normalized_entropy": 0.995043985721685,
+        "max_share": 0.28474888035828533,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 2500,
+    "token_exposures": 10240000,
+    "ce": 2.624500777427005,
+    "perplexity": 13.797684350946524,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        52757,
+        47045,
+        48621,
+        51641
+      ],
+      "layer_4": [
+        45991,
+        57397,
+        53866,
+        42810
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.2637006158029431,
+          0.2351497520793346,
+          0.2430272312859885,
+          0.2581224008317338
+        ],
+        "normalized_entropy": 0.9992443912492225,
+        "max_share": 0.2637006158029431,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.22988143793985924,
+          0.2868931941778631,
+          0.26924384197056944,
+          0.21398152591170824
+        ],
+        "normalized_entropy": 0.9950364166860818,
+        "max_share": 0.2868931941778631,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 3000,
+    "token_exposures": 12288000,
+    "ce": 2.547174764915071,
+    "perplexity": 12.770971768470684,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        52922,
+        44829,
+        50350,
+        51963
+      ],
+      "layer_4": [
+        46570,
+        56154,
+        53399,
+        43941
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.264525351887396,
+          0.22407329654510558,
+          0.2516694657709533,
+          0.2597318857965451
+        ],
+        "normalized_entropy": 0.9985572821252022,
+        "max_share": 0.264525351887396,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.23277551183621242,
+          0.28068018234165065,
+          0.26690958893154193,
+          0.21963471689059502
+        ],
+        "normalized_entropy": 0.9964650540000428,
+        "max_share": 0.28068018234165065,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 3500,
+    "token_exposures": 14336000,
+    "ce": 2.47961191481226,
+    "perplexity": 11.936631089126925,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        52823,
+        44701,
+        49310,
+        53230
+      ],
+      "layer_4": [
+        46031,
+        57279,
+        54089,
+        42665
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.26403051023672425,
+          0.22343350127959052,
+          0.24647112923864364,
+          0.2660648592450416
+        ],
+        "normalized_entropy": 0.9982821747882852,
+        "max_share": 0.2660648592450416,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.23008137396033268,
+          0.28630338291746643,
+          0.2703584852847089,
+          0.213256757837492
+        ],
+        "normalized_entropy": 0.9949630725315354,
+        "max_share": 0.28630338291746643,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 4000,
+    "token_exposures": 16384000,
+    "ce": 2.4330544987322806,
+    "perplexity": 11.393630813879708,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        53302,
+        45041,
+        48280,
+        53441
+      ],
+      "layer_4": [
+        46197,
+        56986,
+        53684,
+        43197
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.2664247440818938,
+          0.22513295745361483,
+          0.24132277671145233,
+          0.26711952175303905
+        ],
+        "normalized_entropy": 0.9981723975673994,
+        "max_share": 0.26711952175303905,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.2309111084452975,
+          0.2848388515674984,
+          0.2683341330774152,
+          0.21591590690978887
+        ],
+        "normalized_entropy": 0.9955540763372668,
+        "max_share": 0.2848388515674984,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 4500,
+    "token_exposures": 18432000,
+    "ce": 2.402697546697166,
+    "perplexity": 11.05295205626133,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        52985,
+        44165,
+        49373,
+        53541
+      ],
+      "layer_4": [
+        46032,
+        56773,
+        53494,
+        43765
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.2648402511196417,
+          0.2207543586052463,
+          0.24678602847088932,
+          0.26761936180422263
+        ],
+        "normalized_entropy": 0.9979506101437915,
+        "max_share": 0.26761936180422263,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.23008637236084453,
+          0.2837741922584773,
+          0.26738443698016634,
+          0.21875499840051182
+        ],
+        "normalized_entropy": 0.9959385547639109,
+        "max_share": 0.2837741922584773,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  },
+  {
+    "step": 5000,
+    "token_exposures": 20480000,
+    "ce": 2.382155665509303,
+    "perplexity": 10.82821974303318,
+    "target_tokens": 200064,
+    "routing_counts": {
+      "layer_2": [
+        53447,
+        44194,
+        49757,
+        52666
+      ],
+      "layer_4": [
+        45914,
+        56804,
+        53351,
+        43995
+      ]
+    },
+    "routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.26714951215611005,
+          0.22089931222008957,
+          0.24870541426743442,
+          0.26324576135636596
+        ],
+        "normalized_entropy": 0.9980617706885401,
+        "max_share": 0.26714951215611005,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.22949656110044786,
+          0.2839291426743442,
+          0.26666966570697376,
+          0.21990463051823417
+        ],
+        "normalized_entropy": 0.9960310125108953,
+        "max_share": 0.2839291426743442,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    }
+  }
+]

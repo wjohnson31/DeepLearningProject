@@ -1,0 +1,98 @@
+{
+  "status": "complete",
+  "source": "roneneldan/TinyStories",
+  "seed": 0,
+  "model_type": "moe",
+  "parameters": 4367624,
+  "planned_steps": 5000,
+  "completed_steps": 5000,
+  "token_exposures": 20480000,
+  "selected_checkpoint_step": 5000,
+  "dev_ce": 2.382155665509303,
+  "dev_perplexity": 10.82821974303318,
+  "final_dev_ce": 2.382155665509303,
+  "final_dev_perplexity": 10.82821974303318,
+  "forward_matmul_flops_per_token": 5508096,
+  "selected_checkpoint_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.26714951215611005,
+        0.22089931222008957,
+        0.24870541426743442,
+        0.26324576135636596
+      ],
+      "normalized_entropy": 0.9980617706885401,
+      "max_share": 0.26714951215611005,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.22949656110044786,
+        0.2839291426743442,
+        0.26666966570697376,
+        0.21990463051823417
+      ],
+      "normalized_entropy": 0.9960310125108953,
+      "max_share": 0.2839291426743442,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "final_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.26714951215611005,
+        0.22089931222008957,
+        0.24870541426743442,
+        0.26324576135636596
+      ],
+      "normalized_entropy": 0.9980617706885401,
+      "max_share": 0.26714951215611005,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.22949656110044786,
+        0.2839291426743442,
+        0.26666966570697376,
+        0.21990463051823417
+      ],
+      "normalized_entropy": 0.9960310125108953,
+      "max_share": 0.2839291426743442,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "training_seconds": 246.71248496100543,
+  "elapsed_seconds": 262.29542978099994,
+  "session_profile_tokens_per_second": 83507.25596232887,
+  "session_profile_seconds": 234.457230984003,
+  "session_profile_tokens": 19578880,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 287938560,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.11.0+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "5a0930bfd18bb09cb7113dd4a4d6d0bf963b11febd99aa9d4f9400c2661d18b1",
+  "parent_checkpoint": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/M1/attempt_20261105T023114178705Z_38d07f/last.pt",
+  "run_directory": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/M1/attempt_20261105T023202929215Z_b13ba7"
+}

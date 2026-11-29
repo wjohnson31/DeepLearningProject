@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "purpose": "Comprehensive writing notes; not the final ICLR submission",
+  "pdf": "artifacts/person2/midterm_report_notes.pdf",
+  "pdf_pages": 19,
+  "pdf_bytes": 647386,
+  "pdf_sha256": "d96af1b88ed689445b74abc4e34fa8f81b332415ccdcc4b2706029359dde4099",
+  "markdown": "docs/midterm_report_notes.md",
+  "markdown_sha256": "4cc4ca82b0756615b456c9145c3c2afb7c66e9877878f16e360e3d653af51b24",
+  "markdown_words": 7010,
+  "main_note_sections": 16,
+  "bibliography": "docs/midterm_references.bib",
+  "bibtex_entries": 6,
+  "user_supplied_requirements_sha256": "6d1c04d2b2b94baaa8f96af8f8dbc1bdcad139d5f32439313dafcb9cd302717c",
+  "checks": [
+    "All pages have extractable text; no missing-glyph null or replacement characters.",
+    "Main D1/M1 table values match audited run records.",
+    "All train/development/test story, token, and window counts match frozen metadata.",
+    "Local Markdown links and all six BibTeX entries resolve/parse.",
+    "Eight display equations rendered successfully.",
+    "All 19 pages rendered for visual layout review; tables, formulas, figures, and contents inspected.",
+    "Notes distinguish required rubric items, measured results, proposed plans, and unavailable private-course materials."
+  ],
+  "remaining_author_inputs": [
+    "author names/affiliations",
+    "CS7643 enrollment status",
+    "latest private deadline",
+    "submitted-proposal reconciliation",
+    "Canvas ICLR template"
+  ],
+  "training_performed_for_this_document": false
+}

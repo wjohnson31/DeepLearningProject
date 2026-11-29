@@ -1,0 +1,41 @@
+{
+  "model_id": "D1",
+  "logged_updates": 5000,
+  "evaluation_steps": [
+    0,
+    200,
+    500,
+    1000,
+    1500,
+    2000,
+    2500,
+    3000,
+    3500,
+    4000,
+    4500,
+    5000
+  ],
+  "selected_checkpoint_step": 5000,
+  "dev_ce": 2.4414044964107577,
+  "dev_perplexity": 11.489165908556561,
+  "training_seconds": 124.68855864299655,
+  "final_session_tokens_per_second": 164111.55796719866,
+  "maximum_loss_accounting_absolute_error": 0.0,
+  "fp16_overflow_retries": 0,
+  "colab_reported_checkpoint_ce_difference": 0.0,
+  "peak_cuda_allocated_bytes_across_segments": 249403392,
+  "attempts": [
+    {
+      "archive_directory": "paired/D1/attempt_20261105T022234071315Z_391f98",
+      "colab_directory": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/D1/attempt_20261105T022234071315Z_391f98",
+      "completed_steps": 200,
+      "log_sha256": "cd994287db5a4bd642417a98767f838794d9c7cc12d2ec736a6667e56d3e1d9e"
+    },
+    {
+      "archive_directory": "paired/D1/attempt_20261105T022518209520Z_39c5ee",
+      "colab_directory": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/D1/attempt_20261105T022518209520Z_39c5ee",
+      "completed_steps": 5000,
+      "log_sha256": "eb6a435c663d263c7b2c3967dd566fb5b44d6a1bafaeb648f43930c13531bc33"
+    }
+  ]
+}

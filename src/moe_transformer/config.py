@@ -89,6 +89,8 @@ class ExperimentConfig:
             raise ValueError("dimensions, steps and intervals must be positive")
         if len(set(self.model.moe_layers)) != len(self.model.moe_layers):
             raise ValueError("moe_layers must be unique")
+        if self.model.model_type == "moe" and not self.model.moe_layers:
+            raise ValueError("MoE models must specify at least one moe_layers index")
         if not 0 <= self.model.dropout < 1:
             raise ValueError("dropout must be in [0, 1)")
         if not 0 <= self.training.warmup_steps < self.training.max_steps:

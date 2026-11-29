@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "purpose": "dense checkpoint regression after MoE integration",
+  "device": "cpu",
+  "precision": "fp32",
+  "torch_threads": 4,
+  "elapsed_seconds": 51.916214899974875,
+  "development": {
+    "ce": 2.437512998770081,
+    "perplexity": 11.444542728343855,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {},
+    "step": 5000,
+    "checkpoint": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\runs\\D1_cpu_full\\best.pt",
+    "precision": "fp32",
+    "device": "cpu",
+    "split": "dev"
+  },
+  "reference_ce": 2.437512498441905,
+  "ce_absolute_difference": 5.003281762228085e-07,
+  "ce_absolute_tolerance": 1e-05,
+  "final_test_evaluated": false
+}

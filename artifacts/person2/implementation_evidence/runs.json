@@ -1,0 +1,449 @@
+{
+  "purpose": "implementation-check",
+  "runs": [
+    {
+      "directory": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\runs\\D1_cpu_full",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "dense",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp32",
+          "output_dir": "runs"
+        }
+      },
+      "results": {
+        "status": "complete",
+        "source": "roneneldan/TinyStories",
+        "seed": 0,
+        "model_type": "dense",
+        "parameters": 2590848,
+        "planned_steps": 5000,
+        "completed_steps": 5000,
+        "token_exposures": 20480000,
+        "selected_checkpoint_step": 5000,
+        "dev_ce": 2.437512498441905,
+        "dev_perplexity": 11.444537002318096,
+        "final_dev_ce": 2.437512498441905,
+        "final_dev_perplexity": 11.444537002318096,
+        "forward_matmul_flops_per_token": 5505024,
+        "training_seconds": 2006.8457176259253,
+        "elapsed_seconds": 2058.409749916056,
+        "session_profile_tokens_per_second": 10028.270505033406,
+        "session_profile_seconds": 1952.3685554924887,
+        "session_profile_tokens": 19578880,
+        "profile_warmup_updates": 20,
+        "peak_training_cuda_memory_bytes": null,
+        "environment": {
+          "python": "3.12.11",
+          "platform": "macOS-15.0-arm64-arm-64bit",
+          "device": "cpu",
+          "device_name": "arm64",
+          "precision": "fp32",
+          "versions": {
+            "torch": "2.15.0",
+            "numpy": "2.5.4",
+            "tokenizers": "0.23.3",
+            "requests": "2.34.2",
+            "PyYAML": "6.0.3",
+            "matplotlib": "3.11.2"
+          }
+        },
+        "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+        "code_identity": "43024fa4b0e8e4e0cf4c6d2c7565b1d79fa97efc7402f61a5d310775a20e93b1",
+        "parent_checkpoint": "/Users/williamjohnson/Documents/ChatGPT/DeepLearningProject/runs/D1_cpu_pilot/last.pt",
+        "run_directory": "/Users/williamjohnson/Documents/ChatGPT/DeepLearningProject/runs/D1_cpu_full"
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.352754760078337,
+          "perplexity": 4241.84994170781,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.276333201793395,
+          "perplexity": 71.97603394954525,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 500,
+          "token_exposures": 2048000,
+          "ce": 3.591746934926136,
+          "perplexity": 36.29742982068209,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 1000,
+          "token_exposures": 4096000,
+          "ce": 3.1356532682002696,
+          "perplexity": 23.00365849317387,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 1500,
+          "token_exposures": 6144000,
+          "ce": 2.9167824011160177,
+          "perplexity": 18.4817249094937,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 2000,
+          "token_exposures": 8192000,
+          "ce": 2.766517463435138,
+          "perplexity": 15.903154144730943,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 2500,
+          "token_exposures": 10240000,
+          "ce": 2.673334315733809,
+          "perplexity": 14.488196967911172,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 3000,
+          "token_exposures": 12288000,
+          "ce": 2.5916362281647998,
+          "perplexity": 13.351600004175516,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 3500,
+          "token_exposures": 14336000,
+          "ce": 2.5281493711074954,
+          "perplexity": 12.530295739049999,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 4000,
+          "token_exposures": 16384000,
+          "ce": 2.4837407205475497,
+          "perplexity": 11.986017002291572,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 4500,
+          "token_exposures": 18432000,
+          "ce": 2.454589076173359,
+          "perplexity": 11.641648735003187,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        },
+        {
+          "step": 5000,
+          "token_exposures": 20480000,
+          "ce": 2.437512498441905,
+          "perplexity": 11.444537002318096,
+          "target_tokens": 200064,
+          "routing_counts": {}
+        }
+      ]
+    },
+    {
+      "directory": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\runs\\M6_cpu_smoke_20261105T012208Z",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1
+        },
+        "moe": {
+          "balance_policy": "scheduled",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp32",
+          "output_dir": "runs"
+        }
+      },
+      "results": {
+        "status": "partial",
+        "source": "roneneldan/TinyStories",
+        "seed": 0,
+        "model_type": "moe",
+        "parameters": 4367624,
+        "planned_steps": 5000,
+        "completed_steps": 2,
+        "token_exposures": 8192,
+        "selected_checkpoint_step": 2,
+        "dev_ce": 8.326877796566036,
+        "dev_perplexity": 4133.4917820864775,
+        "final_dev_ce": 8.326877796566036,
+        "final_dev_perplexity": 4133.4917820864775,
+        "forward_matmul_flops_per_token": 5508096,
+        "selected_checkpoint_routing_metrics": {
+          "layer_2": {
+            "fractions": [
+              0.2518544065898912,
+              0.315064179462572,
+              0.34574436180422263,
+              0.08733705214331414
+            ],
+            "normalized_entropy": 0.9314770130172562,
+            "max_share": 0.34574436180422263,
+            "inactive_experts": [],
+            "assignments": 200064,
+            "target_tokens": 200064
+          },
+          "layer_4": {
+            "fractions": [
+              0.26355066378758796,
+              0.3160588611644274,
+              0.11262895873320537,
+              0.30776151631477927
+            ],
+            "normalized_entropy": 0.9551440472425144,
+            "max_share": 0.3160588611644274,
+            "inactive_experts": [],
+            "assignments": 200064,
+            "target_tokens": 200064
+          }
+        },
+        "final_routing_metrics": {
+          "layer_2": {
+            "fractions": [
+              0.2518544065898912,
+              0.315064179462572,
+              0.34574436180422263,
+              0.08733705214331414
+            ],
+            "normalized_entropy": 0.9314770130172562,
+            "max_share": 0.34574436180422263,
+            "inactive_experts": [],
+            "assignments": 200064,
+            "target_tokens": 200064
+          },
+          "layer_4": {
+            "fractions": [
+              0.26355066378758796,
+              0.3160588611644274,
+              0.11262895873320537,
+              0.30776151631477927
+            ],
+            "normalized_entropy": 0.9551440472425144,
+            "max_share": 0.3160588611644274,
+            "inactive_experts": [],
+            "assignments": 200064,
+            "target_tokens": 200064
+          }
+        },
+        "training_seconds": 8.837485100026242,
+        "elapsed_seconds": 64.91837610001676,
+        "session_profile_tokens_per_second": null,
+        "session_profile_seconds": 0.0,
+        "session_profile_tokens": 0,
+        "profile_warmup_updates": 20,
+        "peak_training_cuda_memory_bytes": null,
+        "environment": {
+          "python": "3.11.5",
+          "platform": "Windows-10-10.0.26200-SP0",
+          "device": "cpu",
+          "device_name": "AMD64",
+          "precision": "fp32",
+          "versions": {
+            "torch": "2.15.0+cpu",
+            "numpy": "2.4.6",
+            "tokenizers": "0.23.3",
+            "requests": "2.34.2",
+            "PyYAML": "6.0.3",
+            "matplotlib": "3.11.2"
+          }
+        },
+        "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+        "code_identity": "ab0a7f64df4aecd1bcb199155f74bc1e25f96f67da844a96bd9da3c3047f692e",
+        "parent_checkpoint": null,
+        "run_directory": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\runs\\M6_cpu_smoke_20261105T012208Z"
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.347894899218188,
+          "perplexity": 4221.285152683457,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              48163,
+              60122,
+              75590,
+              16189
+            ],
+            "layer_4": [
+              51673,
+              64878,
+              22714,
+              60799
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.2407379638515675,
+                0.30051383557261674,
+                0.3778290946896993,
+                0.08091910588611645
+              ],
+              "normalized_entropy": 0.9199486496475068,
+              "max_share": 0.3778290946896993,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.2582823496481126,
+                0.3242862284069098,
+                0.11353366922584773,
+                0.3038977527191299
+              ],
+              "normalized_entropy": 0.9549178320608265,
+              "max_share": 0.3242862284069098,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        },
+        {
+          "step": 2,
+          "token_exposures": 8192,
+          "ce": 8.326877796566036,
+          "perplexity": 4133.4917820864775,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              50387,
+              63033,
+              69171,
+              17473
+            ],
+            "layer_4": [
+              52727,
+              63232,
+              22533,
+              61572
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.2518544065898912,
+                0.315064179462572,
+                0.34574436180422263,
+                0.08733705214331414
+              ],
+              "normalized_entropy": 0.9314770130172562,
+              "max_share": 0.34574436180422263,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.26355066378758796,
+                0.3160588611644274,
+                0.11262895873320537,
+                0.30776151631477927
+              ],
+              "normalized_entropy": 0.9551440472425144,
+              "max_share": 0.3160588611644274,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

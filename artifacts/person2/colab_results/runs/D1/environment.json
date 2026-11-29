@@ -1,0 +1,15 @@
+{
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "precision": "fp16",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "numpy": "2.4.6",
+    "tokenizers": "0.23.3",
+    "requests": "2.32.4",
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.10.0"
+  }
+}

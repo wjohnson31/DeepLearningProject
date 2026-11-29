@@ -1,0 +1,52 @@
+{
+  "ce": 2.382155665509303,
+  "perplexity": 10.82821974303318,
+  "target_tokens": 200064,
+  "routing_counts": {
+    "layer_2": [
+      53447,
+      44194,
+      49757,
+      52666
+    ],
+    "layer_4": [
+      45914,
+      56804,
+      53351,
+      43995
+    ]
+  },
+  "routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.26714951215611005,
+        0.22089931222008957,
+        0.24870541426743442,
+        0.26324576135636596
+      ],
+      "normalized_entropy": 0.9980617706885401,
+      "max_share": 0.26714951215611005,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.22949656110044786,
+        0.2839291426743442,
+        0.26666966570697376,
+        0.21990463051823417
+      ],
+      "normalized_entropy": 0.9960310125108953,
+      "max_share": 0.2839291426743442,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "step": 5000,
+  "checkpoint": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/M1/attempt_20261105T023202929215Z_b13ba7/best.pt",
+  "precision": "fp16",
+  "device": "cuda",
+  "split": "dev"
+}

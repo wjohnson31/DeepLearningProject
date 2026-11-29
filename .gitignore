@@ -6,7 +6,7 @@ __pycache__/
 
 # Large/generated experiment artifacts
 data/processed/
-runs/
+/runs/
 artifacts/figures/*.png
 tmp/
 output/

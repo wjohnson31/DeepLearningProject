@@ -1,0 +1,137 @@
+{
+  "status": "passed",
+  "purpose": "implementation-check",
+  "run_directory": "runs\\M6_cpu_smoke_20261105T012208Z",
+  "elapsed_seconds": 130.35718300007284,
+  "updates": [
+    {
+      "step": 1,
+      "token_exposures": 4096,
+      "ce": 8.350942611694336,
+      "balance_loss": 1.0244524478912354,
+      "router_z_loss": 2.0175890922546387,
+      "total_loss": 8.363204956054688,
+      "alpha": 0.01,
+      "learning_rate": 5e-06,
+      "gradient_norm": 2.537529230117798,
+      "update_seconds": 4.412689200020395,
+      "training_seconds": 4.412689200020395,
+      "fp16_overflow_retries": 0
+    },
+    {
+      "step": 2,
+      "token_exposures": 8192,
+      "ce": 8.342941284179688,
+      "balance_loss": 1.0219274759292603,
+      "router_z_loss": 2.0483765602111816,
+      "total_loss": 8.355205535888672,
+      "alpha": 0.0099964,
+      "learning_rate": 1e-05,
+      "gradient_norm": 2.4152417182922363,
+      "update_seconds": 4.424795900005847,
+      "training_seconds": 8.837485100026242,
+      "fp16_overflow_retries": 0
+    }
+  ],
+  "results": {
+    "status": "partial",
+    "source": "roneneldan/TinyStories",
+    "seed": 0,
+    "model_type": "moe",
+    "parameters": 4367624,
+    "planned_steps": 5000,
+    "completed_steps": 2,
+    "token_exposures": 8192,
+    "selected_checkpoint_step": 2,
+    "dev_ce": 8.326877796566036,
+    "dev_perplexity": 4133.4917820864775,
+    "final_dev_ce": 8.326877796566036,
+    "final_dev_perplexity": 4133.4917820864775,
+    "forward_matmul_flops_per_token": 5508096,
+    "selected_checkpoint_routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.2518544065898912,
+          0.315064179462572,
+          0.34574436180422263,
+          0.08733705214331414
+        ],
+        "normalized_entropy": 0.9314770130172562,
+        "max_share": 0.34574436180422263,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.26355066378758796,
+          0.3160588611644274,
+          0.11262895873320537,
+          0.30776151631477927
+        ],
+        "normalized_entropy": 0.9551440472425144,
+        "max_share": 0.3160588611644274,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    },
+    "final_routing_metrics": {
+      "layer_2": {
+        "fractions": [
+          0.2518544065898912,
+          0.315064179462572,
+          0.34574436180422263,
+          0.08733705214331414
+        ],
+        "normalized_entropy": 0.9314770130172562,
+        "max_share": 0.34574436180422263,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      },
+      "layer_4": {
+        "fractions": [
+          0.26355066378758796,
+          0.3160588611644274,
+          0.11262895873320537,
+          0.30776151631477927
+        ],
+        "normalized_entropy": 0.9551440472425144,
+        "max_share": 0.3160588611644274,
+        "inactive_experts": [],
+        "assignments": 200064,
+        "target_tokens": 200064
+      }
+    },
+    "training_seconds": 8.837485100026242,
+    "elapsed_seconds": 64.91837610001676,
+    "session_profile_tokens_per_second": null,
+    "session_profile_seconds": 0.0,
+    "session_profile_tokens": 0,
+    "profile_warmup_updates": 20,
+    "peak_training_cuda_memory_bytes": null,
+    "environment": {
+      "python": "3.11.5",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "device": "cpu",
+      "device_name": "AMD64",
+      "precision": "fp32",
+      "versions": {
+        "torch": "2.15.0+cpu",
+        "numpy": "2.4.6",
+        "tokenizers": "0.23.3",
+        "requests": "2.34.2",
+        "PyYAML": "6.0.3",
+        "matplotlib": "3.11.2"
+      }
+    },
+    "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+    "code_identity": "ab0a7f64df4aecd1bcb199155f74bc1e25f96f67da844a96bd9da3c3047f692e",
+    "parent_checkpoint": null,
+    "run_directory": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\runs\\M6_cpu_smoke_20261105T012208Z"
+  },
+  "cuda_execution_tested": false,
+  "final_test_evaluated": false,
+  "interpretation": "Two real-data updates verify scheduled auxiliary losses in the shared trainer; not a quality comparison."
+}

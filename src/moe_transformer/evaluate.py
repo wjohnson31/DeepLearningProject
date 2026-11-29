@@ -11,6 +11,7 @@ from .config import _construct
 from .data import TokenWindows, sha256_file, validate_processed_data
 from .model import build_model
 from .runtime import autocast_context, load_checkpoint, select_device, write_json
+from .routing_stats import summarize_counts
 
 
 @torch.no_grad()
@@ -28,8 +29,7 @@ def evaluate(model, windows, batch_size, device, precision="fp32"):
                                        y.to(device).reshape(-1), reduction="sum")
             nll += float(loss)
             count += y.numel()
-            # Future MoE stats contract: one detached count tensor per layer,
-            # or a dict containing an assignment_counts tensor.
+            # Sum raw counts before normalization, including the final short batch.
             for layer, stats in auxiliary["routing_stats"].items():
                 tensor = stats["assignment_counts"] if isinstance(stats, dict) else stats
                 tensor = tensor.detach().cpu().long()
@@ -39,8 +39,13 @@ def evaluate(model, windows, batch_size, device, precision="fp32"):
     ce = nll / count
     if not math.isfinite(ce):
         raise FloatingPointError("non-finite evaluation CE")
+    routing_counts = {key: value.tolist() for key, value in counts.items()}
     return {"ce": ce, "perplexity": math.exp(ce), "target_tokens": count,
-            "routing_counts": {k: v.tolist() for k, v in counts.items()}}
+            "routing_counts": routing_counts,
+            "routing_metrics": {
+                layer: summarize_counts(values, count, model.config.top_k)
+                for layer, values in routing_counts.items()
+            }}
 
 
 def main():

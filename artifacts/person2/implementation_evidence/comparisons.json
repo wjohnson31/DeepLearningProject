@@ -1,0 +1,25 @@
+[
+  {
+    "dense_run": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\runs\\D1_cpu_full",
+    "moe_run": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\runs\\M6_cpu_smoke_20261105T012208Z",
+    "protocol_mismatches": [
+      {
+        "field": "environment.device_name",
+        "dense": "arm64",
+        "moe": "AMD64"
+      },
+      {
+        "field": "trained_evaluation_exposures_within_prefix",
+        "dense": [],
+        "moe": [
+          8192
+        ]
+      }
+    ],
+    "relative_forward_flops_difference": 0.0005580357142858094,
+    "forward_flops_within_five_percent": true,
+    "matched_prefix": null,
+    "controlled_prefix_available": false,
+    "controlled_completed_endpoint": false
+  }
+]

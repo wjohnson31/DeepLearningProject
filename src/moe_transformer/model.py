@@ -26,6 +26,56 @@ class DenseFFN(nn.Module):
         return self.down(F.gelu(self.up(inputs)))
 
 
+class MoEFFN(nn.Module):
+    """Dropless token-choice routing with unnormalized full-softmax gates.
+
+    Only selected experts execute. Routing and both auxiliary losses remain
+    float32 under autocast; statistics are detached tensors on the same device.
+    """
+
+    def __init__(self, config: ModelConfig) -> None:
+        super().__init__()
+        if not 1 <= config.top_k <= config.num_experts:
+            raise ValueError("top_k must be between 1 and num_experts")
+        self.num_experts = config.num_experts
+        self.top_k = config.top_k
+        self.router = nn.Linear(config.d_model, config.num_experts)
+        self.experts = nn.ModuleList(
+            DenseFFN(config.d_model, config.d_ff, config.dropout)
+            for _ in range(config.num_experts)
+        )
+
+    def forward(self, inputs: Tensor) -> tuple[Tensor, Auxiliary]:
+        # Flatten [B,S,d] to independent tokens; no capacity limit or dropping.
+        flat = inputs.reshape(-1, inputs.shape[-1])
+        if flat.shape[0] == 0:
+            raise ValueError("MoE inputs must contain at least one token")
+        with torch.autocast(device_type=inputs.device.type, enabled=False):
+            logits = F.linear(flat.float(), self.router.weight.float(), self.router.bias.float())
+            probabilities = logits.softmax(dim=-1)
+            gates, selected = probabilities.topk(self.top_k, dim=-1)
+            counts = torch.bincount(selected.reshape(-1), minlength=self.num_experts)
+            fractions = counts.float() / (flat.shape[0] * self.top_k)
+            balance = self.num_experts * (fractions * probabilities.mean(dim=0)).sum()
+            z_loss = logits.logsumexp(dim=-1).square().mean()
+
+        combined = torch.zeros_like(flat)
+        for index, expert in enumerate(self.experts):
+            token_indices, slots = torch.where(selected == index)
+            if token_indices.numel() == 0:
+                continue
+            expert_output = expert(flat.index_select(0, token_indices))
+            # In top-1 mode the gate stays p(selected), retaining CE gradients
+            # into the router. Casting to float32 also avoids FP16 gate rounding.
+            weighted = expert_output.float() * gates[token_indices, slots, None]
+            combined.index_add_(0, token_indices, weighted.to(combined.dtype))
+        return combined.reshape_as(inputs), {
+            "balance_loss": balance,
+            "router_z_loss": z_loss,
+            "routing_stats": counts.detach(),
+        }
+
+
 class CausalSelfAttention(nn.Module):
     def __init__(self, d_model: int, n_heads: int, dropout: float) -> None:
         super().__init__()
@@ -88,6 +138,10 @@ class TransformerBlock(nn.Module):
 
 def _dense_ffn_factory(_: int, config: ModelConfig) -> nn.Module:
     return DenseFFN(config.d_model, config.d_ff, config.dropout)
+
+
+def _moe_ffn_factory(layer_index: int, config: ModelConfig) -> nn.Module:
+    return MoEFFN(config) if layer_index in config.moe_layers else _dense_ffn_factory(layer_index, config)
 
 
 class LanguageModel(nn.Module):
@@ -170,8 +224,7 @@ class LanguageModel(nn.Module):
 
 
 def build_model(config):
-    """Single construction point shared by training, evaluation and checks.
-
-    Person 2 supplies an ffn_factory here for config.model.model_type == "moe".
-    """
-    return LanguageModel(config.model, config.data.vocab_size, config.data.context_length)
+    """Single construction point shared by training, evaluation and checks."""
+    config.validate()
+    factory = _moe_ffn_factory if config.model.model_type == "moe" else None
+    return LanguageModel(config.model, config.data.vocab_size, config.data.context_length, factory)

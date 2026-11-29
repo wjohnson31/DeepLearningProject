@@ -1,0 +1,20 @@
+[
+  {
+    "dense_run": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\artifacts\\person2\\colab_results\\runs\\D1",
+    "moe_run": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\artifacts\\person2\\colab_results\\runs\\M1",
+    "protocol_mismatches": [],
+    "relative_forward_flops_difference": 0.0005580357142858094,
+    "forward_flops_within_five_percent": true,
+    "matched_prefix": {
+      "token_exposure_budget": 20480000,
+      "dense_selected_step": 5000,
+      "dense_ce": 2.4414044964107577,
+      "moe_selected_step": 5000,
+      "moe_ce": 2.382155665509303,
+      "moe_minus_dense_ce": -0.05924883090145494,
+      "selection": "lowest trained development CE within the common prefix; step 0 excluded"
+    },
+    "controlled_prefix_available": true,
+    "controlled_completed_endpoint": true
+  }
+]

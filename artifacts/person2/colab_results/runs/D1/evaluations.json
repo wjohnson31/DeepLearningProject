@@ -1,0 +1,110 @@
+[
+  {
+    "step": 0,
+    "token_exposures": 0,
+    "ce": 8.35274386024597,
+    "perplexity": 4241.803706506501,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 200,
+    "token_exposures": 819200,
+    "ce": 4.281996104020151,
+    "perplexity": 72.38478345438173,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 500,
+    "token_exposures": 2048000,
+    "ce": 3.5924502913950347,
+    "perplexity": 36.322968833212826,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 1000,
+    "token_exposures": 4096000,
+    "ce": 3.134749353351459,
+    "perplexity": 22.982874539562214,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 1500,
+    "token_exposures": 6144000,
+    "ce": 2.920920976674183,
+    "perplexity": 18.55837141876295,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 2000,
+    "token_exposures": 8192000,
+    "ce": 2.767683174392007,
+    "perplexity": 15.921703435221287,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 2500,
+    "token_exposures": 10240000,
+    "ce": 2.673363925399341,
+    "perplexity": 14.48862596492875,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 3000,
+    "token_exposures": 12288000,
+    "ce": 2.59526733427725,
+    "perplexity": 13.400169207161465,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 3500,
+    "token_exposures": 14336000,
+    "ce": 2.5337710926644097,
+    "perplexity": 12.600935946467931,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 4000,
+    "token_exposures": 16384000,
+    "ce": 2.490042702936623,
+    "perplexity": 12.061791183351753,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 4500,
+    "token_exposures": 18432000,
+    "ce": 2.459066067608365,
+    "perplexity": 11.693885140399125,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  },
+  {
+    "step": 5000,
+    "token_exposures": 20480000,
+    "ce": 2.4414044964107577,
+    "perplexity": 11.489165908556561,
+    "target_tokens": 200064,
+    "routing_counts": {},
+    "routing_metrics": {}
+  }
+]

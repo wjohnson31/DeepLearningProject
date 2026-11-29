@@ -65,6 +65,8 @@ def test_batches_and_integrity(config):
     expected = first.next()[0]
     second.load_state_dict(state)
     assert torch.equal(expected, second.next()[0])
+    # Windows cannot replace a file while these readers keep it memory-mapped.
+    del windows, first, second
     path = f"{config.data.output_dir}/train.npy"
     values = np.load(path)
     values[0] = 0 if values[0] != 0 else 1

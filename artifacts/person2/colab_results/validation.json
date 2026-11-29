@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "archive": "output\\person2_results_20261105T024341018357Z.zip",
+  "archive_sha256": "8bdb7809abc0d573082dd660179c16f79952f5d7d427d29705acf730ea2b5f81",
+  "archive_entries": 126,
+  "original_evidence_manifest_files_verified": 10,
+  "source_snapshot_files_verified": 75,
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "5a0930bfd18bb09cb7113dd4a4d6d0bf963b11febd99aa9d4f9400c2661d18b1",
+  "gpu": "Tesla T4",
+  "precision": "fp16",
+  "colab_tests": {
+    "passed": 27,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "cuda_test_executed": true
+  },
+  "controlled_completed_endpoint": true,
+  "protocol_mismatches": [],
+  "ce_difference_moe_minus_dense": -0.05924883090145494,
+  "perplexity_reduction_percent": 5.752777623579631,
+  "final_session_throughput_ratio_moe_over_dense": 0.508844453106829,
+  "training_time_ratio_moe_over_dense": 1.978629696629849,
+  "relative_forward_matmul_flops_difference": 0.0005580357142858094,
+  "runs": [
+    {
+      "model_id": "D1",
+      "logged_updates": 5000,
+      "evaluation_steps": [
+        0,
+        200,
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000
+      ],
+      "selected_checkpoint_step": 5000,
+      "dev_ce": 2.4414044964107577,
+      "dev_perplexity": 11.489165908556561,
+      "training_seconds": 124.68855864299655,
+      "final_session_tokens_per_second": 164111.55796719866,
+      "maximum_loss_accounting_absolute_error": 0.0,
+      "fp16_overflow_retries": 0,
+      "colab_reported_checkpoint_ce_difference": 0.0,
+      "peak_cuda_allocated_bytes_across_segments": 249403392,
+      "attempts": [
+        {
+          "archive_directory": "paired/D1/attempt_20261105T022234071315Z_391f98",
+          "colab_directory": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/D1/attempt_20261105T022234071315Z_391f98",
+          "completed_steps": 200,
+          "log_sha256": "cd994287db5a4bd642417a98767f838794d9c7cc12d2ec736a6667e56d3e1d9e"
+        },
+        {
+          "archive_directory": "paired/D1/attempt_20261105T022518209520Z_39c5ee",
+          "colab_directory": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/D1/attempt_20261105T022518209520Z_39c5ee",
+          "completed_steps": 5000,
+          "log_sha256": "eb6a435c663d263c7b2c3967dd566fb5b44d6a1bafaeb648f43930c13531bc33"
+        }
+      ]
+    },
+    {
+      "model_id": "M1",
+      "logged_updates": 5000,
+      "evaluation_steps": [
+        0,
+        200,
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000
+      ],
+      "selected_checkpoint_step": 5000,
+      "dev_ce": 2.382155665509303,
+      "dev_perplexity": 10.82821974303318,
+      "training_seconds": 246.71248496100543,
+      "final_session_tokens_per_second": 83507.25596232887,
+      "maximum_loss_accounting_absolute_error": 1.0356903086261582e-06,
+      "fp16_overflow_retries": 0,
+      "colab_reported_checkpoint_ce_difference": 0.0,
+      "peak_cuda_allocated_bytes_across_segments": 291939840,
+      "attempts": [
+        {
+          "archive_directory": "paired/M1/attempt_20261105T023114178705Z_38d07f",
+          "colab_directory": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/M1/attempt_20261105T023114178705Z_38d07f",
+          "completed_steps": 200,
+          "log_sha256": "f99c42e6e1d3b657927c6a692217539f93258ef4b88773ec88d8407f9d26e784"
+        },
+        {
+          "archive_directory": "paired/M1/attempt_20261105T023202929215Z_b13ba7",
+          "colab_directory": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/M1/attempt_20261105T023202929215Z_b13ba7",
+          "completed_steps": 5000,
+          "log_sha256": "1c6ef8c684df39ac1914948839bcc98c005bcd0b29b1cdf20cda52a790131a57"
+        }
+      ]
+    }
+  ],
+  "m6_evidence": "two-update CUDA FP16 implementation check only",
+  "checkpoint_files_imported": false,
+  "local_checkpoint_evaluation_performed": false,
+  "checkpoint_reproduction_basis": "Colab reproduced_dev.json records; inspected locally, not rerun locally",
+  "final_test_metrics_present": false,
+  "notes": [
+    "Merged logs contain pilot updates 1-200 and continuation updates 201-5000.",
+    "Training seconds are cumulative across segments; do not add the pilot again.",
+    "Throughput and exported evidence memory are from the final resumed session.",
+    "Across-segment peak memory is recorded separately in this audit.",
+    "Single seed; no full M6, balancing-control, top-2, or repeated-seed results."
+  ]
+}

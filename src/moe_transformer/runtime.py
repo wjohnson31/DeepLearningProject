@@ -120,15 +120,20 @@ def load_checkpoint(path):
 
 
 def forward_flops(config):
-    """Analytical dense matmul estimate; 2 FLOPs per multiply-add.
+    """Analytical forward matmul estimate; 2 FLOPs per multiply-add.
 
     Includes QKV/output projections, full square QK/AV attention, FFNs and
     vocabulary head. Excludes scalar activations/norm/softmax/embedding lookup.
     This is an explicit arithmetic convention, not measured hardware FLOPs.
-    Person 2 must extend this formula to include routing and active experts.
+    MoE counts router projections and k active experts per token, not all stored
+    experts. Dispatch/indexing and scalar gating operations are excluded.
     """
-    if config.model.model_type != "dense":
-        raise ValueError("Add the MoE/router FLOP formula before reporting MoE costs")
+    config.validate()
     m, s, v = config.model, config.data.context_length, config.data.vocab_size
     per_block = 8 * m.d_model**2 + 4 * s * m.d_model + 4 * m.d_model * m.d_ff
-    return m.n_layers * per_block + 2 * m.d_model * v
+    total = m.n_layers * per_block + 2 * m.d_model * v
+    if m.model_type == "moe":
+        total += len(m.moe_layers) * (
+            4 * m.d_model * m.d_ff * (m.top_k - 1) + 2 * m.d_model * m.num_experts
+        )
+    return total

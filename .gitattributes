@@ -1,0 +1,20 @@
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.py text eol=lf
+*.md text eol=lf whitespace=-blank-at-eol
+*.bib text eol=lf
+*.ipynb text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+
+# Preserve the byte-level source identity recorded by the milestone experiments.
+# The original files use CRLF; the three modules added for MoE evidence use LF.
+/src/moe_transformer/*.py text eol=crlf
+/src/moe_transformer/evidence.py text eol=lf
+/src/moe_transformer/experiment.py text eol=lf
+/src/moe_transformer/routing_stats.py text eol=lf
+
+# Saved evidence manifests hash the original bytes, including CSV/JSON line endings.
+/artifacts/person2/** -text !eol whitespace=cr-at-eol
+*.pdf binary
+*.png binary

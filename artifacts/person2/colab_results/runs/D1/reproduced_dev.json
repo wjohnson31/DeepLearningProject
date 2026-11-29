@@ -1,0 +1,12 @@
+{
+  "ce": 2.4414044964107577,
+  "perplexity": 11.489165908556561,
+  "target_tokens": 200064,
+  "routing_counts": {},
+  "routing_metrics": {},
+  "step": 5000,
+  "checkpoint": "/content/drive/MyDrive/MoE_Person2/milestone_seed0/paired/D1/attempt_20261105T022518209520Z_39c5ee/best.pt",
+  "precision": "fp16",
+  "device": "cuda",
+  "split": "dev"
+}

@@ -1,0 +1,51 @@
+{
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "5a0930bfd18bb09cb7113dd4a4d6d0bf963b11febd99aa9d4f9400c2661d18b1",
+  "common_config": {
+    "seed": 0,
+    "data": {
+      "dataset_id": "roneneldan/TinyStories",
+      "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+      "target_train_tokens": 10000000,
+      "target_dev_tokens": 200000,
+      "target_test_tokens": 200000,
+      "vocab_size": 4096,
+      "context_length": 128
+    },
+    "model": {
+      "d_model": 192,
+      "n_heads": 4,
+      "n_layers": 4,
+      "d_ff": 768,
+      "dropout": 0.1,
+      "moe_layers": [
+        1,
+        3
+      ],
+      "num_experts": 4,
+      "top_k": 1
+    },
+    "training": {
+      "max_steps": 5000,
+      "micro_batch_size": 16,
+      "gradient_accumulation_steps": 2,
+      "peak_learning_rate": 0.001,
+      "min_learning_rate": 0.0001,
+      "warmup_steps": 200,
+      "weight_decay": 0.1,
+      "beta1": 0.9,
+      "beta2": 0.95,
+      "epsilon": 1e-08,
+      "gradient_clip_norm": 1.0,
+      "eval_interval": 500,
+      "log_interval": 10,
+      "precision": "fp16"
+    }
+  },
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "precision": "fp16",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.4.6"
+}
