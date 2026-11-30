@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "source_imported_from_extracted_bundle": true,
+  "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "model_variants_checked": 8,
+  "scope_cells": 18,
+  "synthetic_dense_moe_state_roundtrips": true,
+  "real_test_scored": false,
+  "experimental_acceptance": "pending",
+  "archive_files_verified": 190
+}

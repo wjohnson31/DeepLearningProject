@@ -1,0 +1,11 @@
+{
+  "comparisons.json": "cd22be95eb204759d1d5254a750b8824fca9ba900be55f21a9d0d93ca1f5de5b",
+  "completion.json": "12545322ebd63b5aa424b6651f0b8cb5c8c52c0239c725670414becf01b3a458",
+  "dev_reproduction.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+  "findings.md": "7b002744213a15256eb1b5b5a97cb1d264280cf9c1f80495b61aeafe5c558ab3",
+  "inputs.json": "ef61da0e3ee0b777f2f7caa82c5a33d29c86e030652887a6fc1f42be3f3171b2",
+  "preliminary_hypotheses.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+  "resource_report.json": "81977a502b6685a795abcdf6906e9e5c20c32c563ed67f697cdfa40dd4256cd1",
+  "results.csv": "8303e1019160e3481f47e1ea91340b8d49ce394de341bebc7d0b8e2c2b58f800",
+  "runs.json": "cb854d507d314591de4d3ceefe7702cb2264f5ee7d116d64e01835745ba25cc8"
+}

@@ -1,0 +1,2240 @@
+{
+  "schema_version": 1,
+  "protocol_id": "final_v1",
+  "root": "../..",
+  "plan": "configs/final/study.yaml",
+  "automatic_scope_reduction": false,
+  "runs": [
+    {
+      "run_id": "D1_seed0",
+      "model_id": "D1",
+      "seed": 0,
+      "owner": "person1",
+      "group": "core_seed0",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "dense",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed0/D1/attempt_20261129T031111714023Z_8cce95"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed0/D1/attempt_20261129T031111714023Z_8cce95/last.pt",
+          "sha256": "f004cf6df3ca615a4f1e4bd0ee92100fb0bf3e57bcbe2e5668f2bca672104c60",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed0/D1/attempt_20261129T031111714023Z_8cce95/best.pt",
+          "sha256": "663cb805c4b2bac3b01e1327e4316b03c872058867a9db4ded2f4f5d51f7c59f",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.35274386024597,
+          "perplexity": 4241.803706506501,
+          "target_tokens": 200064,
+          "routing_counts": {},
+          "routing_metrics": {}
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.281996104020151,
+          "perplexity": 72.38478345438173,
+          "target_tokens": 200064,
+          "routing_counts": {},
+          "routing_metrics": {}
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed0/D1/attempt_20261129T031111714023Z_8cce95",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 2590848,
+      "forward_matmul_flops_per_token": 5505024,
+      "endpoint_dev_ce": 4.281996104020151,
+      "endpoint_dev_perplexity": 72.38478345438173,
+      "best_dev_ce": 4.281996104020151,
+      "best_dev_perplexity": 72.38478345438173,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 4.846151385999178,
+      "elapsed_seconds": 5.338368927000033,
+      "session_profile_tokens_per_second": 181275.5667242717,
+      "peak_allocated_cuda_memory_bytes": 248354816
+    },
+    {
+      "run_id": "M1_seed0",
+      "model_id": "M1",
+      "seed": 0,
+      "owner": "person1",
+      "group": "core_seed0",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed0/M1/attempt_20261129T031123640299Z_bb6413"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed0/M1/attempt_20261129T031123640299Z_bb6413/last.pt",
+          "sha256": "f6c147c26889f675b3f876ad6f358c485cf25fe95cc15981bc2c8e94932b4c65",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed0/M1/attempt_20261129T031123640299Z_bb6413/best.pt",
+          "sha256": "e069783f183c0fb2299dab9b0cac17be2b702c2db954d4f3ea37c6e3c355857b",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.347884458223369,
+          "perplexity": 4221.241078497139,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              48169,
+              60118,
+              75587,
+              16190
+            ],
+            "layer_4": [
+              51637,
+              64889,
+              22705,
+              60833
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.2407679542546385,
+                0.30049384197056944,
+                0.3778140994881638,
+                0.08092410428662827
+              ],
+              "normalized_entropy": 0.9199606526345014,
+              "max_share": 0.3778140994881638,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.2581024072296865,
+                0.32434121081253997,
+                0.1134886836212412,
+                0.3040676983365323
+              ],
+              "normalized_entropy": 0.9548621065214709,
+              "max_share": 0.32434121081253997,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.246046108995121,
+          "perplexity": 69.82877045376395,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              48630,
+              52272,
+              51791,
+              47371
+            ],
+            "layer_4": [
+              54425,
+              53117,
+              56839,
+              35683
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.24307221689059502,
+                0.2612763915547025,
+                0.2588721609085093,
+                0.23677923064619322
+              ],
+              "normalized_entropy": 0.9993803838644951,
+              "max_share": 0.2612763915547025,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.27203794785668584,
+                0.2655000399872041,
+                0.28410408669225845,
+                0.17835792546385157
+              ],
+              "normalized_entropy": 0.9891378422844259,
+              "max_share": 0.28410408669225845,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed0/M1/attempt_20261129T031123640299Z_bb6413",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 4367624,
+      "forward_matmul_flops_per_token": 5508096,
+      "endpoint_dev_ce": 4.246046108995121,
+      "endpoint_dev_perplexity": 69.82877045376395,
+      "best_dev_ce": 4.246046108995121,
+      "best_dev_perplexity": 69.82877045376395,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 10.814655805000143,
+      "elapsed_seconds": 11.82983640100008,
+      "session_profile_tokens_per_second": 78691.65723133137,
+      "peak_allocated_cuda_memory_bytes": 290891264
+    },
+    {
+      "run_id": "M4_seed0",
+      "model_id": "M4",
+      "seed": 0,
+      "owner": "person1",
+      "group": "core_seed0",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "zero",
+          "alpha_start": 0.0,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed0/M4/attempt_20261129T031144194592Z_fc1dbe"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed0/M4/attempt_20261129T031144194592Z_fc1dbe/last.pt",
+          "sha256": "2b23b45c99aba4f2c35fc0a257e7ba3d4e735635eb8efff0e1cf621b12116022",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed0/M4/attempt_20261129T031144194592Z_fc1dbe/best.pt",
+          "sha256": "7e7b58bb22f4339b6054c5d50b7823b8214b877c6d9903980e961d278a3fe576",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.347884458223369,
+          "perplexity": 4221.241078497139,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              48169,
+              60118,
+              75587,
+              16190
+            ],
+            "layer_4": [
+              51637,
+              64889,
+              22705,
+              60833
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.2407679542546385,
+                0.30049384197056944,
+                0.3778140994881638,
+                0.08092410428662827
+              ],
+              "normalized_entropy": 0.9199606526345014,
+              "max_share": 0.3778140994881638,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.2581024072296865,
+                0.32434121081253997,
+                0.1134886836212412,
+                0.3040676983365323
+              ],
+              "normalized_entropy": 0.9548621065214709,
+              "max_share": 0.32434121081253997,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.247749894838339,
+          "perplexity": 69.94784513438495,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              49518,
+              116857,
+              16746,
+              16943
+            ],
+            "layer_4": [
+              58416,
+              66375,
+              58965,
+              16308
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.24751079654510558,
+                0.5840980886116443,
+                0.08370321497120921,
+                0.08468789987204095
+              ],
+              "normalized_entropy": 0.7764304424513969,
+              "max_share": 0.5840980886116443,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.2919865642994242,
+                0.3317688339731286,
+                0.29473068618042225,
+                0.08151391554702495
+              ],
+              "normalized_entropy": 0.9304804804736552,
+              "max_share": 0.3317688339731286,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed0/M4/attempt_20261129T031144194592Z_fc1dbe",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 4367624,
+      "forward_matmul_flops_per_token": 5508096,
+      "endpoint_dev_ce": 4.247749894838339,
+      "endpoint_dev_perplexity": 69.94784513438495,
+      "best_dev_ce": 4.247749894838339,
+      "best_dev_perplexity": 69.94784513438495,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 10.893391186998997,
+      "elapsed_seconds": 11.866359737000039,
+      "session_profile_tokens_per_second": 77983.813838773,
+      "peak_allocated_cuda_memory_bytes": 291173888
+    },
+    {
+      "run_id": "M5_seed0",
+      "model_id": "M5",
+      "seed": 0,
+      "owner": "person1",
+      "group": "core_seed0",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.001,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed0/M5/attempt_20261129T031204144021Z_52588a"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed0/M5/attempt_20261129T031204144021Z_52588a/last.pt",
+          "sha256": "b536164d7c90c98800ef83d0e8d8379bb25ed8f049c9f716c75d4bc3568c3169",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed0/M5/attempt_20261129T031204144021Z_52588a/best.pt",
+          "sha256": "dbc72001c08baa0c321ce76c2b7bbee51d5e9f12f27e9aa930a4448b15fe68b2",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.347884458223369,
+          "perplexity": 4221.241078497139,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              48169,
+              60118,
+              75587,
+              16190
+            ],
+            "layer_4": [
+              51637,
+              64889,
+              22705,
+              60833
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.2407679542546385,
+                0.30049384197056944,
+                0.3778140994881638,
+                0.08092410428662827
+              ],
+              "normalized_entropy": 0.9199606526345014,
+              "max_share": 0.3778140994881638,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.2581024072296865,
+                0.32434121081253997,
+                0.1134886836212412,
+                0.3040676983365323
+              ],
+              "normalized_entropy": 0.9548621065214709,
+              "max_share": 0.32434121081253997,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.256963352781797,
+          "perplexity": 70.59528466222613,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              108080,
+              64407,
+              11715,
+              15862
+            ],
+            "layer_4": [
+              57605,
+              79122,
+              24972,
+              38365
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.5402271273192578,
+                0.32193198176583493,
+                0.05855626199616123,
+                0.079284628918746
+              ],
+              "normalized_entropy": 0.7679959761860764,
+              "max_share": 0.5402271273192578,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.287932861484325,
+                0.3954834452975048,
+                0.1248200575815739,
+                0.1917636356365963
+              ],
+              "normalized_entropy": 0.9390394669084448,
+              "max_share": 0.3954834452975048,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed0/M5/attempt_20261129T031204144021Z_52588a",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 4367624,
+      "forward_matmul_flops_per_token": 5508096,
+      "endpoint_dev_ce": 4.256963352781797,
+      "endpoint_dev_perplexity": 70.59528466222613,
+      "best_dev_ce": 4.256963352781797,
+      "best_dev_perplexity": 70.59528466222613,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 10.576158972999451,
+      "elapsed_seconds": 11.784346399000015,
+      "session_profile_tokens_per_second": 83955.53786454113,
+      "peak_allocated_cuda_memory_bytes": 291162624
+    },
+    {
+      "run_id": "M6_seed0",
+      "model_id": "M6",
+      "seed": 0,
+      "owner": "person1",
+      "group": "core_seed0",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "scheduled",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed0/M6/attempt_20261129T031225848569Z_6a6af7"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed0/M6/attempt_20261129T031225848569Z_6a6af7/last.pt",
+          "sha256": "b7ea5e03565f8263bf3b6adaba6b805488123bbb9ec21f2884b6dd2ec796144a",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed0/M6/attempt_20261129T031225848569Z_6a6af7/best.pt",
+          "sha256": "ad6bda2143e43105daa67413f877c0f4b8d3fa9e4db76ce8034220a1bdf0315f",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.347884458223369,
+          "perplexity": 4221.241078497139,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              48169,
+              60118,
+              75587,
+              16190
+            ],
+            "layer_4": [
+              51637,
+              64889,
+              22705,
+              60833
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.2407679542546385,
+                0.30049384197056944,
+                0.3778140994881638,
+                0.08092410428662827
+              ],
+              "normalized_entropy": 0.9199606526345014,
+              "max_share": 0.3778140994881638,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.2581024072296865,
+                0.32434121081253997,
+                0.1134886836212412,
+                0.3040676983365323
+              ],
+              "normalized_entropy": 0.9548621065214709,
+              "max_share": 0.32434121081253997,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.24595283317932,
+          "perplexity": 69.8222574219924,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              50748,
+              51142,
+              51128,
+              47046
+            ],
+            "layer_4": [
+              55203,
+              54829,
+              53412,
+              36620
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.2536588291746641,
+                0.25562819897632755,
+                0.25555822136916184,
+                0.23515475047984644
+              ],
+              "normalized_entropy": 0.9995667456313858,
+              "max_share": 0.25562819897632755,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.27592670345489445,
+                0.2740573016634677,
+                0.26697456813819576,
+                0.1830414267434421
+              ],
+              "normalized_entropy": 0.9907078860755948,
+              "max_share": 0.27592670345489445,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed0/M6/attempt_20261129T031225848569Z_6a6af7",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 4367624,
+      "forward_matmul_flops_per_token": 5508096,
+      "endpoint_dev_ce": 4.24595283317932,
+      "endpoint_dev_perplexity": 69.8222574219924,
+      "best_dev_ce": 4.24595283317932,
+      "best_dev_perplexity": 69.8222574219924,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 11.208275183000183,
+      "elapsed_seconds": 12.186795848000088,
+      "session_profile_tokens_per_second": 76012.61546803497,
+      "peak_allocated_cuda_memory_bytes": 290891264
+    },
+    {
+      "run_id": "D1_seed1",
+      "model_id": "D1",
+      "seed": 1,
+      "owner": "person1",
+      "group": "core_seed1",
+      "config": {
+        "seed": 1,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "dense",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed1/D1/attempt_20261129T031246966442Z_64d99d"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed1/D1/attempt_20261129T031246966442Z_64d99d/last.pt",
+          "sha256": "5b302af2fee0c526ed76627e47bdd40a13a80ccf4d2583fddceb8e7dd84bd7fe",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed1/D1/attempt_20261129T031246966442Z_64d99d/best.pt",
+          "sha256": "288a16357048e57632dc3b03e77a9e23117906816273012b6a72e16711d4703e",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.326752265446933,
+          "perplexity": 4132.972932803816,
+          "target_tokens": 200064,
+          "routing_counts": {},
+          "routing_metrics": {}
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.27086562280539,
+          "perplexity": 71.58357318150573,
+          "target_tokens": 200064,
+          "routing_counts": {},
+          "routing_metrics": {}
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed1/D1/attempt_20261129T031246966442Z_64d99d",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 2590848,
+      "forward_matmul_flops_per_token": 5505024,
+      "endpoint_dev_ce": 4.27086562280539,
+      "endpoint_dev_perplexity": 71.58357318150573,
+      "best_dev_ce": 4.27086562280539,
+      "best_dev_perplexity": 71.58357318150573,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 4.899457576000373,
+      "elapsed_seconds": 5.607320575000017,
+      "session_profile_tokens_per_second": 179948.71360613566,
+      "peak_allocated_cuda_memory_bytes": 248354816
+    },
+    {
+      "run_id": "M1_seed1",
+      "model_id": "M1",
+      "seed": 1,
+      "owner": "person1",
+      "group": "core_seed1",
+      "config": {
+        "seed": 1,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed1/M1/attempt_20261129T031302464564Z_59bfd6"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed1/M1/attempt_20261129T031302464564Z_59bfd6/last.pt",
+          "sha256": "fd451e0382fe3ee6a6ea7ff48e6983ace1606dc5927a3ce5b116e7bedf123477",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed1/M1/attempt_20261129T031302464564Z_59bfd6/best.pt",
+          "sha256": "3b3381dab819cb30f246c3b43bc6e0658cf5d5500c80484aa407bbcceb759430",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.352727859506833,
+          "perplexity": 4241.735835054919,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              46740,
+              46155,
+              48904,
+              58265
+            ],
+            "layer_4": [
+              7951,
+              52394,
+              56889,
+              82830
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.23362523992322456,
+                0.23070117562380038,
+                0.24444177863083813,
+                0.2912318058221369
+              ],
+              "normalized_entropy": 0.9966798575354715,
+              "max_share": 0.2912318058221369,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.03974228246960972,
+                0.2618861964171465,
+                0.28435400671785027,
+                0.41401751439539347
+              ],
+              "normalized_entropy": 0.8668827287429095,
+              "max_share": 0.41401751439539347,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.2319830188519365,
+          "perplexity": 68.85363494063031,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              42451,
+              48543,
+              54599,
+              54471
+            ],
+            "layer_4": [
+              52949,
+              62528,
+              44363,
+              40224
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.21218710012795905,
+                0.24263735604606526,
+                0.27290766954574536,
+                0.2722678742802303
+              ],
+              "normalized_entropy": 0.9963155851451427,
+              "max_share": 0.27290766954574536,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.2646603087012156,
+                0.3125399872040947,
+                0.2217440419065899,
+                0.2010556621880998
+              ],
+              "normalized_entropy": 0.9895678121593299,
+              "max_share": 0.3125399872040947,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed1/M1/attempt_20261129T031302464564Z_59bfd6",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 4367624,
+      "forward_matmul_flops_per_token": 5508096,
+      "endpoint_dev_ce": 4.2319830188519365,
+      "endpoint_dev_perplexity": 68.85363494063031,
+      "best_dev_ce": 4.2319830188519365,
+      "best_dev_perplexity": 68.85363494063031,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 10.58398983699874,
+      "elapsed_seconds": 11.800933312000097,
+      "session_profile_tokens_per_second": 79805.29195620303,
+      "peak_allocated_cuda_memory_bytes": 290028544
+    },
+    {
+      "run_id": "D1_seed2",
+      "model_id": "D1",
+      "seed": 2,
+      "owner": "person1",
+      "group": "core_seed2",
+      "config": {
+        "seed": 2,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "dense",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed2/D1/attempt_20261129T031325211686Z_c1affe"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed2/D1/attempt_20261129T031325211686Z_c1affe/last.pt",
+          "sha256": "c0e5d7668d339da0b49eb607a4932a7d04d007507f10dcbce265d5b75c826d3a",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed2/D1/attempt_20261129T031325211686Z_c1affe/best.pt",
+          "sha256": "a4929be28bb92a8755fe2e89c8c30134eb6e432745281a62a96a80ae0e72e28a",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.334935418322386,
+          "perplexity": 4166.932440559695,
+          "target_tokens": 200064,
+          "routing_counts": {},
+          "routing_metrics": {}
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.2700949563327235,
+          "perplexity": 71.52842737390297,
+          "target_tokens": 200064,
+          "routing_counts": {},
+          "routing_metrics": {}
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed2/D1/attempt_20261129T031325211686Z_c1affe",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 2590848,
+      "forward_matmul_flops_per_token": 5505024,
+      "endpoint_dev_ce": 4.2700949563327235,
+      "endpoint_dev_perplexity": 71.52842737390297,
+      "best_dev_ce": 4.2700949563327235,
+      "best_dev_perplexity": 71.52842737390297,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 6.090757312000278,
+      "elapsed_seconds": 6.811035801999992,
+      "session_profile_tokens_per_second": 138863.18823736347,
+      "peak_allocated_cuda_memory_bytes": 248354816
+    },
+    {
+      "run_id": "M1_seed2",
+      "model_id": "M1",
+      "seed": 2,
+      "owner": "person1",
+      "group": "core_seed2",
+      "config": {
+        "seed": 2,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "partial",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 200,
+      "token_exposures": 819200,
+      "attempts": [
+        "runs/final/final_v1/core_seed2/M1/attempt_20261129T031341352467Z_751402"
+      ],
+      "checkpoints": {
+        "endpoint": {
+          "path": "runs/final/final_v1/core_seed2/M1/attempt_20261129T031341352467Z_751402/last.pt",
+          "sha256": "6addf58cd3f2971c8e44e5b167273a13904ebee2c559081ac22a12d0fadd2fea",
+          "step": 200
+        },
+        "best_dev": {
+          "path": "runs/final/final_v1/core_seed2/M1/attempt_20261129T031341352467Z_751402/best.pt",
+          "sha256": "9ca22c53c9b2100e845a471db655d8c96207b60636d6cc8fb62afc54f8358f37",
+          "step": 200
+        }
+      },
+      "evaluations": [
+        {
+          "step": 0,
+          "token_exposures": 0,
+          "ce": 8.34294590184266,
+          "perplexity": 4200.445633438934,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              36023,
+              96717,
+              28606,
+              38718
+            ],
+            "layer_4": [
+              95597,
+              43888,
+              30229,
+              30350
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.18005738163787588,
+                0.48343030230326295,
+                0.1429842450415867,
+                0.19352807101727448
+              ],
+              "normalized_entropy": 0.9060340897430226,
+              "max_share": 0.48343030230326295,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.4778320937300064,
+                0.2193698016634677,
+                0.15109664907229686,
+                0.15170145553422903
+              ],
+              "normalized_entropy": 0.9069450759034462,
+              "max_share": 0.4778320937300064,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        },
+        {
+          "step": 200,
+          "token_exposures": 819200,
+          "ce": 4.243611685373962,
+          "perplexity": 69.65898439498274,
+          "target_tokens": 200064,
+          "routing_counts": {
+            "layer_2": [
+              51049,
+              51480,
+              59711,
+              37824
+            ],
+            "layer_4": [
+              44158,
+              73696,
+              46186,
+              36024
+            ]
+          },
+          "routing_metrics": {
+            "layer_2": {
+              "fractions": [
+                0.2551633477287268,
+                0.25731765834932824,
+                0.2984594929622521,
+                0.1890595009596929
+              ],
+              "normalized_entropy": 0.9908417550889654,
+              "max_share": 0.2984594929622521,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            },
+            "layer_4": {
+              "fractions": [
+                0.22071936980166346,
+                0.3683621241202815,
+                0.23085612603966732,
+                0.1800623800383877
+              ],
+              "normalized_entropy": 0.9727300461720528,
+              "max_share": 0.3683621241202815,
+              "inactive_experts": [],
+              "assignments": 200064,
+              "target_tokens": 200064
+            }
+          }
+        }
+      ],
+      "latest_attempt": "runs/final/final_v1/core_seed2/M1/attempt_20261129T031341352467Z_751402",
+      "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "parameters": 4367624,
+      "forward_matmul_flops_per_token": 5508096,
+      "endpoint_dev_ce": 4.243611685373962,
+      "endpoint_dev_perplexity": 69.65898439498274,
+      "best_dev_ce": 4.243611685373962,
+      "best_dev_perplexity": 69.65898439498274,
+      "selected_checkpoint_step": 200,
+      "evaluated_target_tokens": 200064,
+      "training_seconds": 10.467546869999524,
+      "elapsed_seconds": 11.405267695999896,
+      "session_profile_tokens_per_second": 84687.45805352597,
+      "peak_allocated_cuda_memory_bytes": 288993280
+    },
+    {
+      "run_id": "M4_seed1",
+      "model_id": "M4",
+      "seed": 1,
+      "owner": "person2",
+      "group": "core_seed1",
+      "config": {
+        "seed": 1,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "zero",
+          "alpha_start": 0.0,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    },
+    {
+      "run_id": "M5_seed1",
+      "model_id": "M5",
+      "seed": 1,
+      "owner": "person2",
+      "group": "core_seed1",
+      "config": {
+        "seed": 1,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.001,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    },
+    {
+      "run_id": "M6_seed1",
+      "model_id": "M6",
+      "seed": 1,
+      "owner": "person2",
+      "group": "core_seed1",
+      "config": {
+        "seed": 1,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "scheduled",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    },
+    {
+      "run_id": "M4_seed2",
+      "model_id": "M4",
+      "seed": 2,
+      "owner": "person2",
+      "group": "core_seed2",
+      "config": {
+        "seed": 2,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "zero",
+          "alpha_start": 0.0,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    },
+    {
+      "run_id": "M5_seed2",
+      "model_id": "M5",
+      "seed": 2,
+      "owner": "person2",
+      "group": "core_seed2",
+      "config": {
+        "seed": 2,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.001,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    },
+    {
+      "run_id": "M6_seed2",
+      "model_id": "M6",
+      "seed": 2,
+      "owner": "person2",
+      "group": "core_seed2",
+      "config": {
+        "seed": 2,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "scheduled",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    },
+    {
+      "run_id": "D2_seed0",
+      "model_id": "D2",
+      "seed": 0,
+      "owner": "person2",
+      "group": "dense2_seed0",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "dense",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 1,
+          "dense_ffn_widths": [
+            768,
+            1536,
+            768,
+            1536
+          ]
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    },
+    {
+      "run_id": "M2_seed0",
+      "model_id": "M2",
+      "seed": 0,
+      "owner": "person2",
+      "group": "experts8_seed0",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 8,
+          "top_k": 1,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    },
+    {
+      "run_id": "M3_seed0",
+      "model_id": "M3",
+      "seed": 0,
+      "owner": "person2",
+      "group": "top2_seed0",
+      "config": {
+        "seed": 0,
+        "data": {
+          "dataset_id": "roneneldan/TinyStories",
+          "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+          "output_dir": "data/processed/tinystories_10m_bpe4096",
+          "target_train_tokens": 10000000,
+          "target_dev_tokens": 200000,
+          "target_test_tokens": 200000,
+          "vocab_size": 4096,
+          "context_length": 128
+        },
+        "model": {
+          "model_type": "moe",
+          "d_model": 192,
+          "n_heads": 4,
+          "n_layers": 4,
+          "d_ff": 768,
+          "dropout": 0.1,
+          "moe_layers": [
+            1,
+            3
+          ],
+          "num_experts": 4,
+          "top_k": 2,
+          "dense_ffn_widths": null
+        },
+        "moe": {
+          "balance_policy": "fixed",
+          "alpha_start": 0.01,
+          "alpha_end": 0.001,
+          "z_loss_coefficient": 0.001
+        },
+        "training": {
+          "max_steps": 5000,
+          "micro_batch_size": 16,
+          "gradient_accumulation_steps": 2,
+          "peak_learning_rate": 0.001,
+          "min_learning_rate": 0.0001,
+          "warmup_steps": 200,
+          "weight_decay": 0.1,
+          "beta1": 0.9,
+          "beta2": 0.95,
+          "epsilon": 1e-08,
+          "gradient_clip_norm": 1.0,
+          "eval_interval": 500,
+          "log_interval": 10,
+          "precision": "fp16",
+          "output_dir": "runs/final"
+        }
+      },
+      "status": "missing",
+      "issues": [],
+      "planned_steps": 5000,
+      "completed_steps": 0,
+      "token_exposures": 0,
+      "attempts": [],
+      "checkpoints": {},
+      "evaluations": []
+    }
+  ]
+}

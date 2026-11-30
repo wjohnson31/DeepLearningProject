@@ -11,3 +11,7 @@ artifacts/figures/*.png
 tmp/
 output/
 
+# Partner receives these ignored experiment files separately from GitHub.
+/handoff/*.zip
+/handoff/*.zip.tmp
+

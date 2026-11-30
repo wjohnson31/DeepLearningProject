@@ -1,0 +1,2048 @@
+[
+  {
+    "run_id": "D1_seed0",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.4414044964107577,
+    "actual": {
+      "ce": 2.4414044964107577,
+      "perplexity": 11.489165908556561,
+      "target_tokens": 200064,
+      "routing_counts": {},
+      "routing_metrics": {},
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/D1/attempt_20261129T031429699491Z_bb2950/last.pt",
+      "checkpoint_sha256": "6f5ff728a8c4b546f8fcf3f4704f130ad2691dfd5671d6daa99d81b8e3fcf087",
+      "model_state_sha256": "2aaec0b004286f9c94e120a575ad70c5eecadec6e89a2b2c0d1422cef1018ad4",
+      "config_sha256": "0a26f3f351e5fab388dbe9870d58d1f2d523ef851aea05e98cfae114fc84964c",
+      "model_id": "D1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "D1_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "D1_seed0",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.4414044964107577,
+    "actual": {
+      "ce": 2.4414044964107577,
+      "perplexity": 11.489165908556561,
+      "target_tokens": 200064,
+      "routing_counts": {},
+      "routing_metrics": {},
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/D1/attempt_20261129T031429699491Z_bb2950/best.pt",
+      "checkpoint_sha256": "2afc27f71f7faec596676eb4495c1fa36ce9811ec444aeb797f50825e6cc2781",
+      "model_state_sha256": "2aaec0b004286f9c94e120a575ad70c5eecadec6e89a2b2c0d1422cef1018ad4",
+      "config_sha256": "0a26f3f351e5fab388dbe9870d58d1f2d523ef851aea05e98cfae114fc84964c",
+      "model_id": "D1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "D1_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M1_seed0",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.382155665509303,
+    "actual": {
+      "ce": 2.382155665509303,
+      "perplexity": 10.82821974303318,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          53447,
+          44194,
+          49757,
+          52666
+        ],
+        "layer_4": [
+          45914,
+          56804,
+          53351,
+          43995
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.26714951215611005,
+            0.22089931222008957,
+            0.24870541426743442,
+            0.26324576135636596
+          ],
+          "normalized_entropy": 0.9980617706885401,
+          "max_share": 0.26714951215611005,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.22949656110044786,
+            0.2839291426743442,
+            0.26666966570697376,
+            0.21990463051823417
+          ],
+          "normalized_entropy": 0.9960310125108953,
+          "max_share": 0.2839291426743442,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M1/attempt_20261129T031654597208Z_cf4d36/last.pt",
+      "checkpoint_sha256": "da4536a587f59a92813e1262cdfc96d1400ba2af5f6a3fe677b5a1f503f36741",
+      "model_state_sha256": "9566b10a181c7fc3892ad9a5a9242996f8e795aaffcf590e680ed70112f8a02d",
+      "config_sha256": "d37a55a6f89de5afa6842d8fab3b2a9b5e3c42141740c621b5d5274d288ad085",
+      "model_id": "M1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "M1_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M1_seed0",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.382155665509303,
+    "actual": {
+      "ce": 2.382155665509303,
+      "perplexity": 10.82821974303318,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          53447,
+          44194,
+          49757,
+          52666
+        ],
+        "layer_4": [
+          45914,
+          56804,
+          53351,
+          43995
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.26714951215611005,
+            0.22089931222008957,
+            0.24870541426743442,
+            0.26324576135636596
+          ],
+          "normalized_entropy": 0.9980617706885401,
+          "max_share": 0.26714951215611005,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.22949656110044786,
+            0.2839291426743442,
+            0.26666966570697376,
+            0.21990463051823417
+          ],
+          "normalized_entropy": 0.9960310125108953,
+          "max_share": 0.2839291426743442,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M1/attempt_20261129T031654597208Z_cf4d36/best.pt",
+      "checkpoint_sha256": "14543033add43b24e6d93b9d334204447aedd2670984145836ff9c34277ab909",
+      "model_state_sha256": "9566b10a181c7fc3892ad9a5a9242996f8e795aaffcf590e680ed70112f8a02d",
+      "config_sha256": "d37a55a6f89de5afa6842d8fab3b2a9b5e3c42141740c621b5d5274d288ad085",
+      "model_id": "M1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "M1_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M4_seed0",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.392952086142981,
+    "actual": {
+      "ce": 2.392952086142981,
+      "perplexity": 10.945759118639549,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          34998,
+          74674,
+          44608,
+          45784
+        ],
+        "layer_4": [
+          28574,
+          66148,
+          78297,
+          27045
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.17493402111324377,
+            0.3732505598208573,
+            0.22296865003198976,
+            0.22884676903390916
+          ],
+          "normalized_entropy": 0.9701448791584003,
+          "max_share": 0.3732505598208573,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.14282429622520793,
+            0.3306341970569418,
+            0.39135976487523993,
+            0.13518174184261036
+          ],
+          "normalized_entropy": 0.9244397143017979,
+          "max_share": 0.39135976487523993,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M4/attempt_20261129T032125261135Z_3b86a3/last.pt",
+      "checkpoint_sha256": "e5e9cdf983c86efce0f669d4597f17cb92fee67ede5c8901505816bf71d232ab",
+      "model_state_sha256": "f463ef46778db63cbbcc65f4ece22b65a3e72cea40231f377ac568c41e9fab60",
+      "config_sha256": "cde172e936f1f6b8a43fded2d5e92d1e361819038e7d662cf2f2328491e26ab9",
+      "model_id": "M4",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "M4_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M4_seed0",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.392952086142981,
+    "actual": {
+      "ce": 2.392952086142981,
+      "perplexity": 10.945759118639549,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          34998,
+          74674,
+          44608,
+          45784
+        ],
+        "layer_4": [
+          28574,
+          66148,
+          78297,
+          27045
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.17493402111324377,
+            0.3732505598208573,
+            0.22296865003198976,
+            0.22884676903390916
+          ],
+          "normalized_entropy": 0.9701448791584003,
+          "max_share": 0.3732505598208573,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.14282429622520793,
+            0.3306341970569418,
+            0.39135976487523993,
+            0.13518174184261036
+          ],
+          "normalized_entropy": 0.9244397143017979,
+          "max_share": 0.39135976487523993,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M4/attempt_20261129T032125261135Z_3b86a3/best.pt",
+      "checkpoint_sha256": "240d8c09ccb4e94143d8e6c8305791ea4298c410b904352fb6c65ea4ff80856c",
+      "model_state_sha256": "f463ef46778db63cbbcc65f4ece22b65a3e72cea40231f377ac568c41e9fab60",
+      "config_sha256": "cde172e936f1f6b8a43fded2d5e92d1e361819038e7d662cf2f2328491e26ab9",
+      "model_id": "M4",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "M4_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M5_seed0",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.399282719031863,
+    "actual": {
+      "ce": 2.399282719031863,
+      "perplexity": 11.015272501005441,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          68225,
+          43596,
+          45380,
+          42863
+        ],
+        "layer_4": [
+          47181,
+          67633,
+          42758,
+          42492
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.3410158749200256,
+            0.2179102687140115,
+            0.22682741522712732,
+            0.21424644113883556
+          ],
+          "normalized_entropy": 0.9849893102580274,
+          "max_share": 0.3410158749200256,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.23582953454894434,
+            0.33805682181701857,
+            0.21372160908509277,
+            0.21239203454894434
+          ],
+          "normalized_entropy": 0.9854906158595453,
+          "max_share": 0.33805682181701857,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M5/attempt_20261129T032558117023Z_9c7773/last.pt",
+      "checkpoint_sha256": "b332fb12b902a6bd027fde463d8e538862312f2d4b99839cd9f9bcb5a0595d83",
+      "model_state_sha256": "a3e44684a005b347def4fa9f0453cb71aef88f925112445c55d913591e8260a7",
+      "config_sha256": "38ffad691a2d4e86c5a46175674612dfbfcccd2b54af3086cf951403555a2da5",
+      "model_id": "M5",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "M5_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M5_seed0",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.399282719031863,
+    "actual": {
+      "ce": 2.399282719031863,
+      "perplexity": 11.015272501005441,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          68225,
+          43596,
+          45380,
+          42863
+        ],
+        "layer_4": [
+          47181,
+          67633,
+          42758,
+          42492
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.3410158749200256,
+            0.2179102687140115,
+            0.22682741522712732,
+            0.21424644113883556
+          ],
+          "normalized_entropy": 0.9849893102580274,
+          "max_share": 0.3410158749200256,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.23582953454894434,
+            0.33805682181701857,
+            0.21372160908509277,
+            0.21239203454894434
+          ],
+          "normalized_entropy": 0.9854906158595453,
+          "max_share": 0.33805682181701857,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M5/attempt_20261129T032558117023Z_9c7773/best.pt",
+      "checkpoint_sha256": "b497f325796969d203b501a68ca45b08c003c3db2a0c2e14ab34ff48e9ecc30e",
+      "model_state_sha256": "a3e44684a005b347def4fa9f0453cb71aef88f925112445c55d913591e8260a7",
+      "config_sha256": "38ffad691a2d4e86c5a46175674612dfbfcccd2b54af3086cf951403555a2da5",
+      "model_id": "M5",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "M5_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M6_seed0",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.382321846462257,
+    "actual": {
+      "ce": 2.382321846462257,
+      "perplexity": 10.830019336433805,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          55055,
+          43981,
+          46909,
+          54119
+        ],
+        "layer_4": [
+          45442,
+          57473,
+          56077,
+          41072
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.2751869401791427,
+            0.21983465291106846,
+            0.23446996960972488,
+            0.27050843730006396
+          ],
+          "normalized_entropy": 0.9967988031755168,
+          "max_share": 0.2751869401791427,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.22713731605886117,
+            0.28727307261676266,
+            0.2802953055022393,
+            0.20529430582213692
+          ],
+          "normalized_entropy": 0.9929641462093656,
+          "max_share": 0.28727307261676266,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M6/attempt_20261129T033040143314Z_645d3d/last.pt",
+      "checkpoint_sha256": "9e5b9ed9a3a233d9b2c8f704ca3873e9b382429a99c4f6129d64948f717ed081",
+      "model_state_sha256": "86d7b534c2232629f60e9b39fdb53fac660360270cf6b3cb9bcf4b0e8a34e568",
+      "config_sha256": "0b7289711dfa50b41e3c9b0d5c41df43aa82373addc40e3ba9ea1339d75135be",
+      "model_id": "M6",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "M6_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M6_seed0",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.382321846462257,
+    "actual": {
+      "ce": 2.382321846462257,
+      "perplexity": 10.830019336433805,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          55055,
+          43981,
+          46909,
+          54119
+        ],
+        "layer_4": [
+          45442,
+          57473,
+          56077,
+          41072
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.2751869401791427,
+            0.21983465291106846,
+            0.23446996960972488,
+            0.27050843730006396
+          ],
+          "normalized_entropy": 0.9967988031755168,
+          "max_share": 0.2751869401791427,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.22713731605886117,
+            0.28727307261676266,
+            0.2802953055022393,
+            0.20529430582213692
+          ],
+          "normalized_entropy": 0.9929641462093656,
+          "max_share": 0.28727307261676266,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 0,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M6/attempt_20261129T033040143314Z_645d3d/best.pt",
+      "checkpoint_sha256": "8c6c2bfed2ca3149e68ef762ce897c903ee89304cd42c22b3b02be3896efb4b0",
+      "model_state_sha256": "86d7b534c2232629f60e9b39fdb53fac660360270cf6b3cb9bcf4b0e8a34e568",
+      "config_sha256": "0b7289711dfa50b41e3c9b0d5c41df43aa82373addc40e3ba9ea1339d75135be",
+      "model_id": "M6",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "M6_seed0",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "D1_seed1",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.440298580772512,
+    "actual": {
+      "ce": 2.440298580772512,
+      "perplexity": 11.476466883627316,
+      "target_tokens": 200064,
+      "routing_counts": {},
+      "routing_metrics": {},
+      "step": 5000,
+      "seed": 1,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed1/D1/attempt_20261129T033513312501Z_735def/last.pt",
+      "checkpoint_sha256": "de9b1382355b0a10ed45e01b7d3f9d769339d44c625f5415059538f4cdef3eef",
+      "model_state_sha256": "c6888631d88d0140ee0a30abb5f77b7f7def7e718b5efd042b34547d4887eb27",
+      "config_sha256": "76d6946841d78adb9baa3bea1eb6d9d872ba4c9753a769c2e82e4cadd0cd14e7",
+      "model_id": "D1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "D1_seed1",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "D1_seed1",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.440298580772512,
+    "actual": {
+      "ce": 2.440298580772512,
+      "perplexity": 11.476466883627316,
+      "target_tokens": 200064,
+      "routing_counts": {},
+      "routing_metrics": {},
+      "step": 5000,
+      "seed": 1,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed1/D1/attempt_20261129T033513312501Z_735def/best.pt",
+      "checkpoint_sha256": "5b46c61530e4d90491e95f42fa6d23615e9012996e7364c1341af703ab3e18a7",
+      "model_state_sha256": "c6888631d88d0140ee0a30abb5f77b7f7def7e718b5efd042b34547d4887eb27",
+      "config_sha256": "76d6946841d78adb9baa3bea1eb6d9d872ba4c9753a769c2e82e4cadd0cd14e7",
+      "model_id": "D1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "D1_seed1",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M1_seed1",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.3993738849271358,
+    "actual": {
+      "ce": 2.3993738849271358,
+      "perplexity": 11.01627676396124,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          49706,
+          48292,
+          48681,
+          53385
+        ],
+        "layer_4": [
+          40632,
+          44343,
+          63478,
+          51611
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.24845049584133078,
+            0.24138275751759436,
+            0.24332713531669867,
+            0.2668396113243762
+          ],
+          "normalized_entropy": 0.9994231076319652,
+          "max_share": 0.2668396113243762,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.20309500959692897,
+            0.22164407389635316,
+            0.3172884676903391,
+            0.25797244881637876
+          ],
+          "normalized_entropy": 0.9892950091800153,
+          "max_share": 0.3172884676903391,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 1,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed1/M1/attempt_20261129T033742702624Z_d59709/last.pt",
+      "checkpoint_sha256": "8032e8803fdfe1a1a752015a9373c6c9c2bea44d3dd8b495c3080fbd0e21e3d3",
+      "model_state_sha256": "b6e329b160c7e34d45057318e53205275f185b4dafdec42334fe9f6e81b70fd4",
+      "config_sha256": "85b3585e7122ed9567f3b936ba7b0168dd083165d4444dad48846cfb0403d552",
+      "model_id": "M1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "M1_seed1",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M1_seed1",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.3993738849271358,
+    "actual": {
+      "ce": 2.3993738849271358,
+      "perplexity": 11.01627676396124,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          49706,
+          48292,
+          48681,
+          53385
+        ],
+        "layer_4": [
+          40632,
+          44343,
+          63478,
+          51611
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.24845049584133078,
+            0.24138275751759436,
+            0.24332713531669867,
+            0.2668396113243762
+          ],
+          "normalized_entropy": 0.9994231076319652,
+          "max_share": 0.2668396113243762,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.20309500959692897,
+            0.22164407389635316,
+            0.3172884676903391,
+            0.25797244881637876
+          ],
+          "normalized_entropy": 0.9892950091800153,
+          "max_share": 0.3172884676903391,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 1,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed1/M1/attempt_20261129T033742702624Z_d59709/best.pt",
+      "checkpoint_sha256": "bd378ef82e6ecee0986ffc35ed141885d34414d7d05c278c5a2b21719380b885",
+      "model_state_sha256": "b6e329b160c7e34d45057318e53205275f185b4dafdec42334fe9f6e81b70fd4",
+      "config_sha256": "85b3585e7122ed9567f3b936ba7b0168dd083165d4444dad48846cfb0403d552",
+      "model_id": "M1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "M1_seed1",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "D1_seed2",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.438619824761545,
+    "actual": {
+      "ce": 2.438619824761545,
+      "perplexity": 11.457216858430417,
+      "target_tokens": 200064,
+      "routing_counts": {},
+      "routing_metrics": {},
+      "step": 5000,
+      "seed": 2,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed2/D1/attempt_20261129T034223740684Z_227ded/last.pt",
+      "checkpoint_sha256": "7703c8858da4ff7e21a30c7c50d32e417d60ddfa2319bee63c7a98cda9b80752",
+      "model_state_sha256": "5e0aabbd8c4aaa6f9f2dfa4cd67bfed796dead4acba519bc9260b12a8fa3a444",
+      "config_sha256": "601de5701717ebb38fc94cd5dde24a1da259c8d336dc141e76d101c9adcc429f",
+      "model_id": "D1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "D1_seed2",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "D1_seed2",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.438619824761545,
+    "actual": {
+      "ce": 2.438619824761545,
+      "perplexity": 11.457216858430417,
+      "target_tokens": 200064,
+      "routing_counts": {},
+      "routing_metrics": {},
+      "step": 5000,
+      "seed": 2,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed2/D1/attempt_20261129T034223740684Z_227ded/best.pt",
+      "checkpoint_sha256": "b6f38882da109c488ade13ff50fb2de0fba061712f613da099c8e97f0c3734e9",
+      "model_state_sha256": "5e0aabbd8c4aaa6f9f2dfa4cd67bfed796dead4acba519bc9260b12a8fa3a444",
+      "config_sha256": "601de5701717ebb38fc94cd5dde24a1da259c8d336dc141e76d101c9adcc429f",
+      "model_id": "D1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "D1_seed2",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M1_seed2",
+    "role": "endpoint",
+    "passed": true,
+    "expected_ce": 2.3885074732628526,
+    "actual": {
+      "ce": 2.3885074732628526,
+      "perplexity": 10.897217411137332,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          43740,
+          52292,
+          57414,
+          46618
+        ],
+        "layer_4": [
+          48360,
+          52256,
+          47460,
+          51988
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.21863003838771594,
+            0.2613763595649392,
+            0.2869781669865643,
+            0.23301543506078054
+          ],
+          "normalized_entropy": 0.9960249117051345,
+          "max_share": 0.2869781669865643,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.24172264875239924,
+            0.2611964171465131,
+            0.23722408829174665,
+            0.259856845809341
+          ],
+          "normalized_entropy": 0.9993438689532875,
+          "max_share": 0.2611964171465131,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 2,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed2/M1/attempt_20261129T034500679217Z_4cac94/last.pt",
+      "checkpoint_sha256": "1f5b0c5e7255344fe70c1bf48f68aadc497082df5f5b2330690b17d7993f029f",
+      "model_state_sha256": "b34e0db5e611463a71a142f851cfb44d6d10ba81787c6bed8d7f819884008435",
+      "config_sha256": "952353af6a319082a549631ce6b1933949b3f42ee2648d1cf918c191e122553f",
+      "model_id": "M1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "endpoint",
+      "run_id": "M1_seed2",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  },
+  {
+    "run_id": "M1_seed2",
+    "role": "best_dev",
+    "passed": true,
+    "expected_ce": 2.3885074732628526,
+    "actual": {
+      "ce": 2.3885074732628526,
+      "perplexity": 10.897217411137332,
+      "target_tokens": 200064,
+      "routing_counts": {
+        "layer_2": [
+          43740,
+          52292,
+          57414,
+          46618
+        ],
+        "layer_4": [
+          48360,
+          52256,
+          47460,
+          51988
+        ]
+      },
+      "routing_metrics": {
+        "layer_2": {
+          "fractions": [
+            0.21863003838771594,
+            0.2613763595649392,
+            0.2869781669865643,
+            0.23301543506078054
+          ],
+          "normalized_entropy": 0.9960249117051345,
+          "max_share": 0.2869781669865643,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        },
+        "layer_4": {
+          "fractions": [
+            0.24172264875239924,
+            0.2611964171465131,
+            0.23722408829174665,
+            0.259856845809341
+          ],
+          "normalized_entropy": 0.9993438689532875,
+          "max_share": 0.2611964171465131,
+          "inactive_experts": [],
+          "assignments": 200064,
+          "target_tokens": 200064
+        }
+      },
+      "step": 5000,
+      "seed": 2,
+      "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed2/M1/attempt_20261129T034500679217Z_4cac94/best.pt",
+      "checkpoint_sha256": "2f89eec0760bf639c64696554c5ebef6e954aa96261c16a9ae537834372a8513",
+      "model_state_sha256": "b34e0db5e611463a71a142f851cfb44d6d10ba81787c6bed8d7f819884008435",
+      "config_sha256": "952353af6a319082a549631ce6b1933949b3f42ee2648d1cf918c191e122553f",
+      "model_id": "M1",
+      "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+      "code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "evaluation_code_identity": {
+        "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+        "files": {
+          "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+          "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+          "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+          "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+          "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+          "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+          "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+          "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+          "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+          "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+          "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+          "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+          "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+          "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+          "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+        },
+        "git_commit": null
+      },
+      "precision": "fp16",
+      "device": "cuda",
+      "environment": {
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "device": "cuda",
+        "device_name": "Tesla T4",
+        "precision": "fp16",
+        "versions": {
+          "torch": "2.14.1+cu130",
+          "numpy": "2.4.6",
+          "tokenizers": "0.23.3",
+          "requests": "2.32.4",
+          "PyYAML": "6.0.3",
+          "matplotlib": "3.10.0"
+        }
+      },
+      "split": "dev",
+      "role": "best_dev",
+      "run_id": "M1_seed2",
+      "windows": 1563,
+      "batch_size": 16,
+      "freeze_manifest_sha256": null,
+      "protocol_id": null
+    }
+  }
+]

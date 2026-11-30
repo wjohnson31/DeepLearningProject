@@ -1,0 +1,33 @@
+{
+  "source_loaded_from_extracted_copy": true,
+  "data_checksums": "passed",
+  "complete_cells": 9,
+  "queued_cells": 9,
+  "comparison_audit": "passed",
+  "checkpoints": [
+    {
+      "run_id": "D1_seed0",
+      "strict_state_load": "passed",
+      "model_state_hash": "matched",
+      "scope": "4 dev windows; CPU fp32 portability only",
+      "target_tokens": 512,
+      "ce": 2.374075770378113
+    },
+    {
+      "run_id": "M1_seed0",
+      "strict_state_load": "passed",
+      "model_state_hash": "matched",
+      "scope": "4 dev windows; CPU fp32 portability only",
+      "target_tokens": 512,
+      "ce": 2.2939475774765015
+    }
+  ],
+  "representative_table_regenerated": true,
+  "gpu_acceptance_preserved_without_cpu_rescoring": true,
+  "real_test_scored": false,
+  "status": "passed",
+  "archive": "output/final_person1_handoff.zip",
+  "archive_sha256": "237b5fbc955eefa700cfdd0b5807589bf3f197d55e947aca9a16ff4a20c9561b",
+  "verified_files": 692,
+  "status_and_partner_dry_run": "passed"
+}

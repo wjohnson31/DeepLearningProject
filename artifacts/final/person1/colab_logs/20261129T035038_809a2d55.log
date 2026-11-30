@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "owner": "person1",
+  "implementation_acceptance": "passed",
+  "experimental_acceptance": "passed",
+  "status": "passed",
+  "complete_assigned_cells": 9,
+  "assigned_cells": 9,
+  "total_scope_cells": 18,
+  "remaining_assigned_cells": [],
+  "real_test_scored_by_this_command": false,
+  "automatic_scope_reduction": false,
+  "bundle_verified_files": null
+}

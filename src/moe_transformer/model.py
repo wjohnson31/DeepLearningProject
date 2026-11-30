@@ -136,8 +136,9 @@ class TransformerBlock(nn.Module):
         return hidden, auxiliary
 
 
-def _dense_ffn_factory(_: int, config: ModelConfig) -> nn.Module:
-    return DenseFFN(config.d_model, config.d_ff, config.dropout)
+def _dense_ffn_factory(layer_index: int, config: ModelConfig) -> nn.Module:
+    width = config.d_ff if config.dense_ffn_widths is None else config.dense_ffn_widths[layer_index]
+    return DenseFFN(config.d_model, width, config.dropout)
 
 
 def _moe_ffn_factory(layer_index: int, config: ModelConfig) -> nn.Module:

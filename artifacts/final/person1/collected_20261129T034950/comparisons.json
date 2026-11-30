@@ -1,0 +1,205 @@
+[
+  {
+    "first": "M1",
+    "second": "D1",
+    "seed": 0,
+    "intentional_config_differences": [
+      "model.model_type"
+    ],
+    "issues": [],
+    "completed_pair": true,
+    "controlled_completed_pair": true,
+    "relative_forward_flops_difference": 0.0005580357142858094,
+    "first_minus_second_endpoint_dev_ce": -0.05924883090145494
+  },
+  {
+    "first": "M1",
+    "second": "D1",
+    "seed": 1,
+    "intentional_config_differences": [
+      "model.model_type"
+    ],
+    "issues": [],
+    "completed_pair": true,
+    "controlled_completed_pair": true,
+    "relative_forward_flops_difference": 0.0005580357142858094,
+    "first_minus_second_endpoint_dev_ce": -0.04092469584537639
+  },
+  {
+    "first": "M1",
+    "second": "D1",
+    "seed": 2,
+    "intentional_config_differences": [
+      "model.model_type"
+    ],
+    "issues": [],
+    "completed_pair": true,
+    "controlled_completed_pair": true,
+    "relative_forward_flops_difference": 0.0005580357142858094,
+    "first_minus_second_endpoint_dev_ce": -0.05011235149869231
+  },
+  {
+    "first": "M1",
+    "second": "M4",
+    "seed": 0,
+    "intentional_config_differences": [
+      "moe.balance_policy",
+      "moe.alpha_start"
+    ],
+    "issues": [],
+    "completed_pair": true,
+    "controlled_completed_pair": true,
+    "relative_forward_flops_difference": 0.0,
+    "first_minus_second_endpoint_dev_ce": -0.010796420633678139
+  },
+  {
+    "first": "M1",
+    "second": "M4",
+    "seed": 1,
+    "intentional_config_differences": [
+      "moe.balance_policy",
+      "moe.alpha_start"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  },
+  {
+    "first": "M1",
+    "second": "M4",
+    "seed": 2,
+    "intentional_config_differences": [
+      "moe.balance_policy",
+      "moe.alpha_start"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  },
+  {
+    "first": "M6",
+    "second": "M1",
+    "seed": 0,
+    "intentional_config_differences": [
+      "moe.balance_policy"
+    ],
+    "issues": [],
+    "completed_pair": true,
+    "controlled_completed_pair": true,
+    "relative_forward_flops_difference": 0.0,
+    "first_minus_second_endpoint_dev_ce": 0.00016618095295406476
+  },
+  {
+    "first": "M6",
+    "second": "M1",
+    "seed": 1,
+    "intentional_config_differences": [
+      "moe.balance_policy"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  },
+  {
+    "first": "M6",
+    "second": "M1",
+    "seed": 2,
+    "intentional_config_differences": [
+      "moe.balance_policy"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  },
+  {
+    "first": "M6",
+    "second": "M5",
+    "seed": 0,
+    "intentional_config_differences": [
+      "moe.balance_policy",
+      "moe.alpha_start"
+    ],
+    "issues": [],
+    "completed_pair": true,
+    "controlled_completed_pair": true,
+    "relative_forward_flops_difference": 0.0,
+    "first_minus_second_endpoint_dev_ce": -0.01696087256960599
+  },
+  {
+    "first": "M6",
+    "second": "M5",
+    "seed": 1,
+    "intentional_config_differences": [
+      "moe.balance_policy",
+      "moe.alpha_start"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  },
+  {
+    "first": "M6",
+    "second": "M5",
+    "seed": 2,
+    "intentional_config_differences": [
+      "moe.balance_policy",
+      "moe.alpha_start"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  },
+  {
+    "first": "M2",
+    "second": "M1",
+    "seed": 0,
+    "intentional_config_differences": [
+      "model.num_experts"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  },
+  {
+    "first": "M3",
+    "second": "M1",
+    "seed": 0,
+    "intentional_config_differences": [
+      "model.top_k"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  },
+  {
+    "first": "M3",
+    "second": "D2",
+    "seed": 0,
+    "intentional_config_differences": [
+      "model.model_type",
+      "model.top_k",
+      "model.dense_ffn_widths"
+    ],
+    "issues": [],
+    "completed_pair": false,
+    "controlled_completed_pair": false,
+    "relative_forward_flops_difference": null,
+    "first_minus_second_endpoint_dev_ce": null
+  }
+]

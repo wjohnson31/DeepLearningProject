@@ -1,0 +1,11 @@
+{
+  "archive": "handoff/final_person1_files.zip",
+  "sha256": "f00f9b5c16cfcd479c2e6d0e4492f305fe76e931b2b4e245309c8d92acfbc9d4",
+  "bytes": 1274449519,
+  "payload_files": 440,
+  "included_paths": [
+    "data/processed/tinystories_10m_bpe4096/",
+    "runs/final/final_v1/"
+  ],
+  "restore_command": "python scripts/restore_final_handoff.py handoff/final_person1_files.zip"
+}

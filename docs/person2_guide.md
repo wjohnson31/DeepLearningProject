@@ -1,8 +1,14 @@
 # Person 2: MoE implementation and Colab runs
 
+**Milestone reproduction guide.** For the current final sprint, start with
+[the final handoff guide](final_handoff.md) and
+[Part B of the final roadmap](../MoE_Final_Roadmap.md#5-part-b-william-completes-the-experiments-and-project-evidence).
+The notebook, run paths and conditional M6 instructions below describe the
+earlier milestone; they do not govern the final study's fixed 18-cell scope.
+
 ## Current scope
 
-The first paired Colab experiment is complete and audited. See [`../artifacts/person2/colab_results/summary.md`](../artifacts/person2/colab_results/summary.md): both D1 and M1 reached 5,000 updates on Tesla T4/FP16, all 27 Colab tests passed, and M1 reduced development perplexity by 5.75% in seed 0 while taking about twice the training time. Use those saved results for the midpoint report; the workflow below documents reproduction and later runs.
+The first paired Colab experiment is complete and audited. See [`../artifacts/person2/colab_results/summary.md`](../artifacts/person2/colab_results/summary.md): both D1 and M1 reached 5,000 updates on Tesla T4/FP16, all 27 Colab tests passed, and M1 reduced development perplexity by 5.75% in seed 0 while taking about twice the training time. The proposal, supplied midterm report, and final guidelines are linked from the [repository README](../README.md#project-documents). The workflow below documents reproduction and later runs.
 
 B1 handoff acceptance is complete. The shared model/trainer now supports dropless token-choice MoE in blocks 2 and 4, four independent experts per MoE layer, and top-1 routing. Selected experts retain their original full-softmax gate weights. Router probabilities, load balancing, and z-loss use FP32 under autocast. Auxiliary losses are calculated per microbatch and averaged over contributing MoE layers.
 
@@ -49,7 +55,13 @@ Checkpoints contain the result snapshot and evaluation history, allowing JSON ex
 
 ## Bring evidence back
 
-The final cell downloads a small `person2_results_*.zip` containing raw logs, metrics, configurations, code snapshots, tests, and figures. Put it in the local project's `output/` folder for inspection. Large `.pt` checkpoints remain in Drive. Download those separately if needed; saving the notebook alone does not save its runtime files.
+Use the local project folder as the working copy for code, frozen inputs, and saved training state. Keep full training and intensive profiling in Colab; Drive provides persistent storage during those runs. After a run, retrieve its outputs locally so continuing development does not depend on browsing Drive.
+
+The notebook's final cell currently downloads a small `person2_results_*.zip` containing raw logs, metrics, configurations, code snapshots, tests, and figures. It excludes `.pt` files. The small ZIP can be placed in `output/` for inspection, or retrieved through the connected Drive integration. Retrieve `best.pt` and `last.pt` separately for each run and preserve its parent attempts. Saving the notebook alone does not save its runtime files.
+
+The milestone GPU study is restored locally under `runs/colab/milestone_seed0/paired/`, preserving the original D1/M1 attempt names. Each model has a 200-update pilot and a completed 5,000-update run, with both checkpoints, raw logs, configuration, environment, code identity, and source snapshot. `runs/colab/milestone_seed0/local_checkpoint_manifest.json` records file hashes and local validation. The frozen data/tokenizer is already in `data/processed/tinystories_10m_bpe4096/`. These large local files remain ignored by Git.
+
+`best.pt` contains the selected model for evaluation. `last.pt` also preserves optimizer, scaler, RNG, and batcher state for compatible training resumption. D1 and M1 already reached their frozen horizons; continuing project development does not require extending or repeating them. New controls and full M6 training start as new experiments. Exact continuation of an interrupted GPU attempt still requires its recorded code, configuration, hardware, and numeric environment.
 
 Evidence exports include unrounded CSV/JSON, learning curves, early/late development expert-use plots, and a vector PDF architecture figure. `comparisons.json` checks protocol compatibility and selects checkpoints only within a shared exposure prefix. Partial trials are labeled; no final-test data is evaluated. A single seed or smoke run does not establish robustness or a scheduling benefit.
 
@@ -60,4 +72,4 @@ Evidence exports include unrounded CSV/JSON, learning curves, early/late develop
 .\.venv\Scripts\python.exe -m moe_transformer.checks --config configs/m1.yaml --device cpu --output artifacts/person2/m1_real_data_checks.json
 ```
 
-Keep intensive profiles and full training in Colab. Flag the run and measured estimate before starting it. The returned `person2_results_20261105T024341018357Z.zip` has been audited and its report evidence is preserved under `artifacts/person2/colab_results/`. Checkpoints remain in Drive; they were not downloaded or reevaluated locally.
+Keep intensive profiles and full training in Colab. Flag the run and measured estimate before starting it. The returned `person2_results_20261105T024341018357Z.zip` has been audited and its report evidence is preserved under `artifacts/person2/colab_results/`. Downloaded GPU checkpoints are checked locally by loading their model state on CPU and matching their saved identities and metrics to that evidence. This is an integrity check, not a new full development evaluation or a GPU timing measurement.

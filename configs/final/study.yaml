@@ -1,0 +1,120 @@
+# Full scope is fixed. Calendar/runtime estimates never remove cells.
+schema_version: 1
+protocol_id: final_v1
+study_kind: final
+project_root: ../..
+artifacts_dir: artifacts/final
+runs_dir: runs/final/final_v1
+pilot_steps: 200
+data_identity: 6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809
+automatic_scope_reduction: false
+human_scope_decision: null
+runs:
+- run_id: D1_seed0
+  model_id: D1
+  seed: 0
+  owner: person1
+  group: core_seed0
+  config: configs/final/d1.yaml
+- run_id: M1_seed0
+  model_id: M1
+  seed: 0
+  owner: person1
+  group: core_seed0
+  config: configs/final/m1.yaml
+- run_id: M4_seed0
+  model_id: M4
+  seed: 0
+  owner: person1
+  group: core_seed0
+  config: configs/final/m4.yaml
+- run_id: M5_seed0
+  model_id: M5
+  seed: 0
+  owner: person1
+  group: core_seed0
+  config: configs/final/m5.yaml
+- run_id: M6_seed0
+  model_id: M6
+  seed: 0
+  owner: person1
+  group: core_seed0
+  config: configs/final/m6.yaml
+- run_id: D1_seed1
+  model_id: D1
+  seed: 1
+  owner: person1
+  group: core_seed1
+  config: configs/final/d1.yaml
+- run_id: M1_seed1
+  model_id: M1
+  seed: 1
+  owner: person1
+  group: core_seed1
+  config: configs/final/m1.yaml
+- run_id: D1_seed2
+  model_id: D1
+  seed: 2
+  owner: person1
+  group: core_seed2
+  config: configs/final/d1.yaml
+- run_id: M1_seed2
+  model_id: M1
+  seed: 2
+  owner: person1
+  group: core_seed2
+  config: configs/final/m1.yaml
+- run_id: M4_seed1
+  model_id: M4
+  seed: 1
+  owner: person2
+  group: core_seed1
+  config: configs/final/m4.yaml
+- run_id: M5_seed1
+  model_id: M5
+  seed: 1
+  owner: person2
+  group: core_seed1
+  config: configs/final/m5.yaml
+- run_id: M6_seed1
+  model_id: M6
+  seed: 1
+  owner: person2
+  group: core_seed1
+  config: configs/final/m6.yaml
+- run_id: M4_seed2
+  model_id: M4
+  seed: 2
+  owner: person2
+  group: core_seed2
+  config: configs/final/m4.yaml
+- run_id: M5_seed2
+  model_id: M5
+  seed: 2
+  owner: person2
+  group: core_seed2
+  config: configs/final/m5.yaml
+- run_id: M6_seed2
+  model_id: M6
+  seed: 2
+  owner: person2
+  group: core_seed2
+  config: configs/final/m6.yaml
+- run_id: D2_seed0
+  model_id: D2
+  seed: 0
+  owner: person2
+  group: dense2_seed0
+  config: configs/final/d2.yaml
+- run_id: M2_seed0
+  model_id: M2
+  seed: 0
+  owner: person2
+  group: experts8_seed0
+  config: configs/final/m2.yaml
+- run_id: M3_seed0
+  model_id: M3
+  seed: 0
+  owner: person2
+  group: top2_seed0
+  config: configs/final/m3.yaml

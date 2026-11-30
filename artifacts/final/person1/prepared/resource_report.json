@@ -1,0 +1,144 @@
+{
+  "scope_cells": 18,
+  "automatic_scope_reduction": false,
+  "estimate_only": true,
+  "observed_seconds_per_update": {},
+  "remaining": [
+    {
+      "run_id": "D1_seed0",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 134.278246,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M1_seed0",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M4_seed0",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M5_seed0",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M6_seed0",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "D1_seed1",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 134.278246,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M1_seed1",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "D1_seed2",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 134.278246,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M1_seed2",
+      "owner": "person1",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M4_seed1",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M5_seed1",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M6_seed1",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M4_seed2",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M5_seed2",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M6_seed2",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "D2_seed0",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M2_seed0",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    },
+    {
+      "run_id": "M3_seed0",
+      "owner": "person2",
+      "remaining_updates": 5000,
+      "estimated_internal_seconds": 262.29543,
+      "rate_source": "historical_or_reference_proxy"
+    }
+  ],
+  "remaining_internal_seconds_with_25_percent_margin": 5421.582735000001,
+  "excluded_or_unmeasured": [
+    "installation",
+    "uploads/downloads",
+    "initial evaluation",
+    "some checkpoint overhead",
+    "debugging",
+    "analysis/profiling"
+  ],
+  "warning": "Eight-expert/top-2 runtime may exceed the reference proxy. No work is cut automatically."
+}

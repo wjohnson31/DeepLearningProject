@@ -30,6 +30,7 @@ class ModelConfig:
     moe_layers: list[int] = field(default_factory=lambda: [1, 3])
     num_experts: int = 4
     top_k: int = 1
+    dense_ffn_widths: list[int] | None = None
 
 
 @dataclass
@@ -70,6 +71,13 @@ class ExperimentConfig:
     def validate(self) -> None:
         if self.model.model_type not in {"dense", "moe"}:
             raise ValueError("model.model_type must be 'dense' or 'moe'")
+        widths = self.model.dense_ffn_widths
+        if widths is not None:
+            if self.model.model_type != "dense":
+                raise ValueError("dense_ffn_widths is only supported for dense models")
+            if (not isinstance(widths, list) or len(widths) != self.model.n_layers
+                    or any(type(width) is not int or width <= 0 for width in widths)):
+                raise ValueError("dense_ffn_widths must contain one positive integer per layer")
         if self.model.d_model % self.model.n_heads:
             raise ValueError("d_model must be divisible by n_heads")
         if not 1 <= self.model.top_k <= self.model.num_experts:

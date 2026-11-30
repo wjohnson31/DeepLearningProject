@@ -1,0 +1,66 @@
+[
+  {
+    "first": "M1",
+    "second": "D1",
+    "split": "dev",
+    "policy": "endpoint",
+    "paired_seeds": [
+      0,
+      1,
+      2
+    ],
+    "n": 3,
+    "mean_ce_difference": -0.05009529274850788,
+    "sample_sd_ce_difference": 0.00916207943859199,
+    "per_seed_ce_differences": [
+      -0.05924883090145494,
+      -0.04092469584537639,
+      -0.05011235149869231
+    ]
+  },
+  {
+    "first": "M1",
+    "second": "M4",
+    "split": "dev",
+    "policy": "endpoint",
+    "paired_seeds": [
+      0
+    ],
+    "n": 1,
+    "mean_ce_difference": -0.010796420633678139,
+    "sample_sd_ce_difference": null,
+    "per_seed_ce_differences": [
+      -0.010796420633678139
+    ]
+  },
+  {
+    "first": "M6",
+    "second": "M1",
+    "split": "dev",
+    "policy": "endpoint",
+    "paired_seeds": [
+      0
+    ],
+    "n": 1,
+    "mean_ce_difference": 0.00016618095295406476,
+    "sample_sd_ce_difference": null,
+    "per_seed_ce_differences": [
+      0.00016618095295406476
+    ]
+  },
+  {
+    "first": "M6",
+    "second": "M5",
+    "split": "dev",
+    "policy": "endpoint",
+    "paired_seeds": [
+      0
+    ],
+    "n": 1,
+    "mean_ce_difference": -0.01696087256960599,
+    "sample_sd_ce_difference": null,
+    "per_seed_ce_differences": [
+      -0.01696087256960599
+    ]
+  }
+]

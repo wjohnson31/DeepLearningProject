@@ -1,0 +1,927 @@
+
+D1_seed0: pilot, absolute target 200
+step 10/5000 CE=8.1499 tokens=40,960 update=0.024s
+step 20/5000 CE=7.8813 tokens=81,920 update=0.023s
+step 30/5000 CE=7.6001 tokens=122,880 update=0.022s
+step 40/5000 CE=7.3258 tokens=163,840 update=0.023s
+step 50/5000 CE=6.8852 tokens=204,800 update=0.022s
+step 60/5000 CE=6.5043 tokens=245,760 update=0.022s
+step 70/5000 CE=6.2199 tokens=286,720 update=0.023s
+step 80/5000 CE=5.8392 tokens=327,680 update=0.022s
+step 90/5000 CE=5.6221 tokens=368,640 update=0.022s
+step 100/5000 CE=5.4483 tokens=409,600 update=0.030s
+step 110/5000 CE=5.2316 tokens=450,560 update=0.022s
+step 120/5000 CE=5.0700 tokens=491,520 update=0.022s
+step 130/5000 CE=4.7642 tokens=532,480 update=0.023s
+step 140/5000 CE=4.7890 tokens=573,440 update=0.021s
+step 150/5000 CE=4.7343 tokens=614,400 update=0.024s
+step 160/5000 CE=4.6325 tokens=655,360 update=0.022s
+step 170/5000 CE=4.5631 tokens=696,320 update=0.022s
+step 180/5000 CE=4.4531 tokens=737,280 update=0.021s
+step 190/5000 CE=4.4668 tokens=778,240 update=0.025s
+step 200/5000 CE=4.4947 tokens=819,200 update=0.023s
+  dev CE=4.28200 PPL=72.385; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 0,
+  "model_type": "dense",
+  "parameters": 2590848,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.281996104020151,
+  "dev_perplexity": 72.38478345438173,
+  "final_dev_ce": 4.281996104020151,
+  "final_dev_perplexity": 72.38478345438173,
+  "forward_matmul_flops_per_token": 5505024,
+  "selected_checkpoint_routing_metrics": {},
+  "final_routing_metrics": {},
+  "training_seconds": 4.846151385999178,
+  "elapsed_seconds": 5.338368927000033,
+  "session_profile_tokens_per_second": 181275.5667242717,
+  "session_profile_seconds": 4.067178016999037,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 248354816,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/D1/attempt_20261129T031111714023Z_8cce95"
+}
+
+M1_seed0: pilot, absolute target 200
+step 10/5000 CE=8.1304 tokens=40,960 update=0.053s
+step 20/5000 CE=7.8506 tokens=81,920 update=0.046s
+step 30/5000 CE=7.5710 tokens=122,880 update=0.045s
+step 40/5000 CE=7.3061 tokens=163,840 update=0.051s
+step 50/5000 CE=6.8721 tokens=204,800 update=0.048s
+step 60/5000 CE=6.4952 tokens=245,760 update=0.048s
+step 70/5000 CE=6.2275 tokens=286,720 update=0.045s
+step 80/5000 CE=5.8394 tokens=327,680 update=0.043s
+step 90/5000 CE=5.6278 tokens=368,640 update=0.043s
+step 100/5000 CE=5.4419 tokens=409,600 update=0.044s
+step 110/5000 CE=5.2346 tokens=450,560 update=0.045s
+step 120/5000 CE=5.0745 tokens=491,520 update=0.049s
+step 130/5000 CE=4.7796 tokens=532,480 update=0.053s
+step 140/5000 CE=4.7937 tokens=573,440 update=0.077s
+step 150/5000 CE=4.7146 tokens=614,400 update=0.057s
+step 160/5000 CE=4.6245 tokens=655,360 update=0.062s
+step 170/5000 CE=4.5525 tokens=696,320 update=0.056s
+step 180/5000 CE=4.4259 tokens=737,280 update=0.054s
+step 190/5000 CE=4.4455 tokens=778,240 update=0.055s
+step 200/5000 CE=4.4644 tokens=819,200 update=0.066s
+  dev CE=4.24605 PPL=69.829; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 0,
+  "model_type": "moe",
+  "parameters": 4367624,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.246046108995121,
+  "dev_perplexity": 69.82877045376395,
+  "final_dev_ce": 4.246046108995121,
+  "final_dev_perplexity": 69.82877045376395,
+  "forward_matmul_flops_per_token": 5508096,
+  "selected_checkpoint_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.24307221689059502,
+        0.2612763915547025,
+        0.2588721609085093,
+        0.23677923064619322
+      ],
+      "normalized_entropy": 0.9993803838644951,
+      "max_share": 0.2612763915547025,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.27203794785668584,
+        0.2655000399872041,
+        0.28410408669225845,
+        0.17835792546385157
+      ],
+      "normalized_entropy": 0.9891378422844259,
+      "max_share": 0.28410408669225845,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "final_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.24307221689059502,
+        0.2612763915547025,
+        0.2588721609085093,
+        0.23677923064619322
+      ],
+      "normalized_entropy": 0.9993803838644951,
+      "max_share": 0.2612763915547025,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.27203794785668584,
+        0.2655000399872041,
+        0.28410408669225845,
+        0.17835792546385157
+      ],
+      "normalized_entropy": 0.9891378422844259,
+      "max_share": 0.28410408669225845,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "training_seconds": 10.814655805000143,
+  "elapsed_seconds": 11.82983640100008,
+  "session_profile_tokens_per_second": 78691.65723133137,
+  "session_profile_seconds": 9.369227005000084,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 290891264,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M1/attempt_20261129T031123640299Z_bb6413"
+}
+
+M4_seed0: pilot, absolute target 200
+step 10/5000 CE=8.1305 tokens=40,960 update=0.050s
+step 20/5000 CE=7.8505 tokens=81,920 update=0.053s
+step 30/5000 CE=7.5702 tokens=122,880 update=0.048s
+step 40/5000 CE=7.3035 tokens=163,840 update=0.048s
+step 50/5000 CE=6.8697 tokens=204,800 update=0.049s
+step 60/5000 CE=6.4921 tokens=245,760 update=0.044s
+step 70/5000 CE=6.2262 tokens=286,720 update=0.051s
+step 80/5000 CE=5.8402 tokens=327,680 update=0.059s
+step 90/5000 CE=5.6213 tokens=368,640 update=0.074s
+step 100/5000 CE=5.4357 tokens=409,600 update=0.047s
+step 110/5000 CE=5.2362 tokens=450,560 update=0.044s
+step 120/5000 CE=5.0721 tokens=491,520 update=0.044s
+step 130/5000 CE=4.7726 tokens=532,480 update=0.046s
+step 140/5000 CE=4.7900 tokens=573,440 update=0.044s
+step 150/5000 CE=4.7312 tokens=614,400 update=0.045s
+step 160/5000 CE=4.6320 tokens=655,360 update=0.043s
+step 170/5000 CE=4.5639 tokens=696,320 update=0.048s
+step 180/5000 CE=4.4368 tokens=737,280 update=0.045s
+step 190/5000 CE=4.4584 tokens=778,240 update=0.047s
+step 200/5000 CE=4.4732 tokens=819,200 update=0.046s
+  dev CE=4.24775 PPL=69.948; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 0,
+  "model_type": "moe",
+  "parameters": 4367624,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.247749894838339,
+  "dev_perplexity": 69.94784513438495,
+  "final_dev_ce": 4.247749894838339,
+  "final_dev_perplexity": 69.94784513438495,
+  "forward_matmul_flops_per_token": 5508096,
+  "selected_checkpoint_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.24751079654510558,
+        0.5840980886116443,
+        0.08370321497120921,
+        0.08468789987204095
+      ],
+      "normalized_entropy": 0.7764304424513969,
+      "max_share": 0.5840980886116443,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.2919865642994242,
+        0.3317688339731286,
+        0.29473068618042225,
+        0.08151391554702495
+      ],
+      "normalized_entropy": 0.9304804804736552,
+      "max_share": 0.3317688339731286,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "final_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.24751079654510558,
+        0.5840980886116443,
+        0.08370321497120921,
+        0.08468789987204095
+      ],
+      "normalized_entropy": 0.7764304424513969,
+      "max_share": 0.5840980886116443,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.2919865642994242,
+        0.3317688339731286,
+        0.29473068618042225,
+        0.08151391554702495
+      ],
+      "normalized_entropy": 0.9304804804736552,
+      "max_share": 0.3317688339731286,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "training_seconds": 10.893391186998997,
+  "elapsed_seconds": 11.866359737000039,
+  "session_profile_tokens_per_second": 77983.813838773,
+  "session_profile_seconds": 9.454269593999129,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 291173888,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M4/attempt_20261129T031144194592Z_fc1dbe"
+}
+
+M5_seed0: pilot, absolute target 200
+step 10/5000 CE=8.1306 tokens=40,960 update=0.058s
+step 20/5000 CE=7.8503 tokens=81,920 update=0.051s
+step 30/5000 CE=7.5703 tokens=122,880 update=0.039s
+step 40/5000 CE=7.3049 tokens=163,840 update=0.043s
+step 50/5000 CE=6.8712 tokens=204,800 update=0.040s
+step 60/5000 CE=6.4939 tokens=245,760 update=0.041s
+step 70/5000 CE=6.2251 tokens=286,720 update=0.047s
+step 80/5000 CE=5.8386 tokens=327,680 update=0.048s
+step 90/5000 CE=5.6314 tokens=368,640 update=0.053s
+step 100/5000 CE=5.4471 tokens=409,600 update=0.051s
+step 110/5000 CE=5.2434 tokens=450,560 update=0.047s
+step 120/5000 CE=5.0792 tokens=491,520 update=0.051s
+step 130/5000 CE=4.7783 tokens=532,480 update=0.046s
+step 140/5000 CE=4.7978 tokens=573,440 update=0.044s
+step 150/5000 CE=4.7271 tokens=614,400 update=0.049s
+step 160/5000 CE=4.6385 tokens=655,360 update=0.044s
+step 170/5000 CE=4.5641 tokens=696,320 update=0.051s
+step 180/5000 CE=4.4348 tokens=737,280 update=0.065s
+step 190/5000 CE=4.4551 tokens=778,240 update=0.059s
+step 200/5000 CE=4.4792 tokens=819,200 update=0.059s
+  dev CE=4.25696 PPL=70.595; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 0,
+  "model_type": "moe",
+  "parameters": 4367624,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.256963352781797,
+  "dev_perplexity": 70.59528466222613,
+  "final_dev_ce": 4.256963352781797,
+  "final_dev_perplexity": 70.59528466222613,
+  "forward_matmul_flops_per_token": 5508096,
+  "selected_checkpoint_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.5402271273192578,
+        0.32193198176583493,
+        0.05855626199616123,
+        0.079284628918746
+      ],
+      "normalized_entropy": 0.7679959761860764,
+      "max_share": 0.5402271273192578,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.287932861484325,
+        0.3954834452975048,
+        0.1248200575815739,
+        0.1917636356365963
+      ],
+      "normalized_entropy": 0.9390394669084448,
+      "max_share": 0.3954834452975048,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "final_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.5402271273192578,
+        0.32193198176583493,
+        0.05855626199616123,
+        0.079284628918746
+      ],
+      "normalized_entropy": 0.7679959761860764,
+      "max_share": 0.5402271273192578,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.287932861484325,
+        0.3954834452975048,
+        0.1248200575815739,
+        0.1917636356365963
+      ],
+      "normalized_entropy": 0.9390394669084448,
+      "max_share": 0.3954834452975048,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "training_seconds": 10.576158972999451,
+  "elapsed_seconds": 11.784346399000015,
+  "session_profile_tokens_per_second": 83955.53786454113,
+  "session_profile_seconds": 8.78179115699993,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 291162624,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M5/attempt_20261129T031204144021Z_52588a"
+}
+
+M6_seed0: pilot, absolute target 200
+step 10/5000 CE=8.1304 tokens=40,960 update=0.058s
+step 20/5000 CE=7.8506 tokens=81,920 update=0.050s
+step 30/5000 CE=7.5710 tokens=122,880 update=0.057s
+step 40/5000 CE=7.3061 tokens=163,840 update=0.052s
+step 50/5000 CE=6.8722 tokens=204,800 update=0.059s
+step 60/5000 CE=6.4950 tokens=245,760 update=0.057s
+step 70/5000 CE=6.2275 tokens=286,720 update=0.070s
+step 80/5000 CE=5.8396 tokens=327,680 update=0.059s
+step 90/5000 CE=5.6278 tokens=368,640 update=0.056s
+step 100/5000 CE=5.4429 tokens=409,600 update=0.074s
+step 110/5000 CE=5.2353 tokens=450,560 update=0.048s
+step 120/5000 CE=5.0754 tokens=491,520 update=0.046s
+step 130/5000 CE=4.7785 tokens=532,480 update=0.044s
+step 140/5000 CE=4.7928 tokens=573,440 update=0.047s
+step 150/5000 CE=4.7158 tokens=614,400 update=0.046s
+step 160/5000 CE=4.6284 tokens=655,360 update=0.043s
+step 170/5000 CE=4.5541 tokens=696,320 update=0.060s
+step 180/5000 CE=4.4249 tokens=737,280 update=0.045s
+step 190/5000 CE=4.4442 tokens=778,240 update=0.045s
+step 200/5000 CE=4.4656 tokens=819,200 update=0.045s
+  dev CE=4.24595 PPL=69.822; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 0,
+  "model_type": "moe",
+  "parameters": 4367624,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.24595283317932,
+  "dev_perplexity": 69.8222574219924,
+  "final_dev_ce": 4.24595283317932,
+  "final_dev_perplexity": 69.8222574219924,
+  "forward_matmul_flops_per_token": 5508096,
+  "selected_checkpoint_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.2536588291746641,
+        0.25562819897632755,
+        0.25555822136916184,
+        0.23515475047984644
+      ],
+      "normalized_entropy": 0.9995667456313858,
+      "max_share": 0.25562819897632755,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.27592670345489445,
+        0.2740573016634677,
+        0.26697456813819576,
+        0.1830414267434421
+      ],
+      "normalized_entropy": 0.9907078860755948,
+      "max_share": 0.27592670345489445,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "final_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.2536588291746641,
+        0.25562819897632755,
+        0.25555822136916184,
+        0.23515475047984644
+      ],
+      "normalized_entropy": 0.9995667456313858,
+      "max_share": 0.25562819897632755,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.27592670345489445,
+        0.2740573016634677,
+        0.26697456813819576,
+        0.1830414267434421
+      ],
+      "normalized_entropy": 0.9907078860755948,
+      "max_share": 0.27592670345489445,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "training_seconds": 11.208275183000183,
+  "elapsed_seconds": 12.186795848000088,
+  "session_profile_tokens_per_second": 76012.61546803497,
+  "session_profile_seconds": 9.69944259200031,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 290891264,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed0/M6/attempt_20261129T031225848569Z_6a6af7"
+}
+
+D1_seed1: pilot, absolute target 200
+step 10/5000 CE=8.1067 tokens=40,960 update=0.023s
+step 20/5000 CE=7.8427 tokens=81,920 update=0.024s
+step 30/5000 CE=7.6213 tokens=122,880 update=0.023s
+step 40/5000 CE=7.2384 tokens=163,840 update=0.021s
+step 50/5000 CE=6.8689 tokens=204,800 update=0.022s
+step 60/5000 CE=6.4592 tokens=245,760 update=0.022s
+step 70/5000 CE=6.0957 tokens=286,720 update=0.022s
+step 80/5000 CE=5.8728 tokens=327,680 update=0.024s
+step 90/5000 CE=5.5810 tokens=368,640 update=0.027s
+step 100/5000 CE=5.4751 tokens=409,600 update=0.022s
+step 110/5000 CE=5.1372 tokens=450,560 update=0.024s
+step 120/5000 CE=5.0844 tokens=491,520 update=0.022s
+step 130/5000 CE=4.7430 tokens=532,480 update=0.027s
+step 140/5000 CE=4.7755 tokens=573,440 update=0.021s
+step 150/5000 CE=4.4890 tokens=614,400 update=0.022s
+step 160/5000 CE=4.5491 tokens=655,360 update=0.021s
+step 170/5000 CE=4.4510 tokens=696,320 update=0.022s
+step 180/5000 CE=4.3914 tokens=737,280 update=0.022s
+step 190/5000 CE=4.3111 tokens=778,240 update=0.022s
+step 200/5000 CE=4.3282 tokens=819,200 update=0.022s
+  dev CE=4.27087 PPL=71.584; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 1,
+  "model_type": "dense",
+  "parameters": 2590848,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.27086562280539,
+  "dev_perplexity": 71.58357318150573,
+  "final_dev_ce": 4.27086562280539,
+  "final_dev_perplexity": 71.58357318150573,
+  "forward_matmul_flops_per_token": 5505024,
+  "selected_checkpoint_routing_metrics": {},
+  "final_routing_metrics": {},
+  "training_seconds": 4.899457576000373,
+  "elapsed_seconds": 5.607320575000017,
+  "session_profile_tokens_per_second": 179948.71360613566,
+  "session_profile_seconds": 4.097167383000738,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 248354816,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed1/D1/attempt_20261129T031246966442Z_64d99d"
+}
+
+M1_seed1: pilot, absolute target 200
+step 10/5000 CE=8.1469 tokens=40,960 update=0.053s
+step 20/5000 CE=7.8428 tokens=81,920 update=0.046s
+step 30/5000 CE=7.6261 tokens=122,880 update=0.049s
+step 40/5000 CE=7.2701 tokens=163,840 update=0.049s
+step 50/5000 CE=6.8776 tokens=204,800 update=0.047s
+step 60/5000 CE=6.4673 tokens=245,760 update=0.055s
+step 70/5000 CE=6.0977 tokens=286,720 update=0.049s
+step 80/5000 CE=5.8686 tokens=327,680 update=0.051s
+step 90/5000 CE=5.5792 tokens=368,640 update=0.045s
+step 100/5000 CE=5.4763 tokens=409,600 update=0.045s
+step 110/5000 CE=5.1350 tokens=450,560 update=0.045s
+step 120/5000 CE=5.0820 tokens=491,520 update=0.046s
+step 130/5000 CE=4.7252 tokens=532,480 update=0.061s
+step 140/5000 CE=4.7412 tokens=573,440 update=0.044s
+step 150/5000 CE=4.4601 tokens=614,400 update=0.042s
+step 160/5000 CE=4.5378 tokens=655,360 update=0.063s
+step 170/5000 CE=4.4081 tokens=696,320 update=0.066s
+step 180/5000 CE=4.3607 tokens=737,280 update=0.058s
+step 190/5000 CE=4.2762 tokens=778,240 update=0.055s
+step 200/5000 CE=4.2968 tokens=819,200 update=0.052s
+  dev CE=4.23198 PPL=68.854; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 1,
+  "model_type": "moe",
+  "parameters": 4367624,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.2319830188519365,
+  "dev_perplexity": 68.85363494063031,
+  "final_dev_ce": 4.2319830188519365,
+  "final_dev_perplexity": 68.85363494063031,
+  "forward_matmul_flops_per_token": 5508096,
+  "selected_checkpoint_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.21218710012795905,
+        0.24263735604606526,
+        0.27290766954574536,
+        0.2722678742802303
+      ],
+      "normalized_entropy": 0.9963155851451427,
+      "max_share": 0.27290766954574536,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.2646603087012156,
+        0.3125399872040947,
+        0.2217440419065899,
+        0.2010556621880998
+      ],
+      "normalized_entropy": 0.9895678121593299,
+      "max_share": 0.3125399872040947,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "final_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.21218710012795905,
+        0.24263735604606526,
+        0.27290766954574536,
+        0.2722678742802303
+      ],
+      "normalized_entropy": 0.9963155851451427,
+      "max_share": 0.27290766954574536,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.2646603087012156,
+        0.3125399872040947,
+        0.2217440419065899,
+        0.2010556621880998
+      ],
+      "normalized_entropy": 0.9895678121593299,
+      "max_share": 0.3125399872040947,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "training_seconds": 10.58398983699874,
+  "elapsed_seconds": 11.800933312000097,
+  "session_profile_tokens_per_second": 79805.29195620303,
+  "session_profile_seconds": 9.238485091998882,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 290028544,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed1/M1/attempt_20261129T031302464564Z_59bfd6"
+}
+
+D1_seed2: pilot, absolute target 200
+step 10/5000 CE=8.1226 tokens=40,960 update=0.024s
+step 20/5000 CE=7.8685 tokens=81,920 update=0.025s
+step 30/5000 CE=7.6094 tokens=122,880 update=0.033s
+step 40/5000 CE=7.2701 tokens=163,840 update=0.027s
+step 50/5000 CE=6.8584 tokens=204,800 update=0.027s
+step 60/5000 CE=6.4686 tokens=245,760 update=0.026s
+step 70/5000 CE=6.1074 tokens=286,720 update=0.032s
+step 80/5000 CE=5.8607 tokens=327,680 update=0.027s
+step 90/5000 CE=5.6070 tokens=368,640 update=0.035s
+step 100/5000 CE=5.3433 tokens=409,600 update=0.031s
+step 110/5000 CE=5.1881 tokens=450,560 update=0.029s
+step 120/5000 CE=5.0597 tokens=491,520 update=0.034s
+step 130/5000 CE=4.7860 tokens=532,480 update=0.028s
+step 140/5000 CE=4.7807 tokens=573,440 update=0.040s
+step 150/5000 CE=4.5716 tokens=614,400 update=0.021s
+step 160/5000 CE=4.6592 tokens=655,360 update=0.024s
+step 170/5000 CE=4.4343 tokens=696,320 update=0.024s
+step 180/5000 CE=4.3830 tokens=737,280 update=0.025s
+step 190/5000 CE=4.3537 tokens=778,240 update=0.022s
+step 200/5000 CE=4.2452 tokens=819,200 update=0.025s
+  dev CE=4.27009 PPL=71.528; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 2,
+  "model_type": "dense",
+  "parameters": 2590848,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.2700949563327235,
+  "dev_perplexity": 71.52842737390297,
+  "final_dev_ce": 4.2700949563327235,
+  "final_dev_perplexity": 71.52842737390297,
+  "forward_matmul_flops_per_token": 5505024,
+  "selected_checkpoint_routing_metrics": {},
+  "final_routing_metrics": {},
+  "training_seconds": 6.090757312000278,
+  "elapsed_seconds": 6.811035801999992,
+  "session_profile_tokens_per_second": 138863.18823736347,
+  "session_profile_seconds": 5.309398476000297,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 248354816,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed2/D1/attempt_20261129T031325211686Z_c1affe"
+}
+
+M1_seed2: pilot, absolute target 200
+step 10/5000 CE=8.1323 tokens=40,960 update=0.063s
+step 20/5000 CE=7.8735 tokens=81,920 update=0.078s
+step 30/5000 CE=7.6283 tokens=122,880 update=0.055s
+step 40/5000 CE=7.2855 tokens=163,840 update=0.054s
+step 50/5000 CE=6.8790 tokens=204,800 update=0.054s
+step 60/5000 CE=6.4790 tokens=245,760 update=0.060s
+step 70/5000 CE=6.1251 tokens=286,720 update=0.048s
+step 80/5000 CE=5.8710 tokens=327,680 update=0.046s
+step 90/5000 CE=5.6014 tokens=368,640 update=0.051s
+step 100/5000 CE=5.3370 tokens=409,600 update=0.052s
+step 110/5000 CE=5.1809 tokens=450,560 update=0.055s
+step 120/5000 CE=5.0411 tokens=491,520 update=0.044s
+step 130/5000 CE=4.7629 tokens=532,480 update=0.060s
+step 140/5000 CE=4.7695 tokens=573,440 update=0.043s
+step 150/5000 CE=4.5396 tokens=614,400 update=0.045s
+step 160/5000 CE=4.6480 tokens=655,360 update=0.042s
+step 170/5000 CE=4.4143 tokens=696,320 update=0.044s
+step 180/5000 CE=4.3465 tokens=737,280 update=0.045s
+step 190/5000 CE=4.3441 tokens=778,240 update=0.044s
+step 200/5000 CE=4.2299 tokens=819,200 update=0.045s
+  dev CE=4.24361 PPL=69.659; best step=200
+{
+  "status": "partial",
+  "source": "roneneldan/TinyStories",
+  "seed": 2,
+  "model_type": "moe",
+  "parameters": 4367624,
+  "planned_steps": 5000,
+  "completed_steps": 200,
+  "token_exposures": 819200,
+  "selected_checkpoint_step": 200,
+  "dev_ce": 4.243611685373962,
+  "dev_perplexity": 69.65898439498274,
+  "final_dev_ce": 4.243611685373962,
+  "final_dev_perplexity": 69.65898439498274,
+  "forward_matmul_flops_per_token": 5508096,
+  "selected_checkpoint_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.2551633477287268,
+        0.25731765834932824,
+        0.2984594929622521,
+        0.1890595009596929
+      ],
+      "normalized_entropy": 0.9908417550889654,
+      "max_share": 0.2984594929622521,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.22071936980166346,
+        0.3683621241202815,
+        0.23085612603966732,
+        0.1800623800383877
+      ],
+      "normalized_entropy": 0.9727300461720528,
+      "max_share": 0.3683621241202815,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "final_routing_metrics": {
+    "layer_2": {
+      "fractions": [
+        0.2551633477287268,
+        0.25731765834932824,
+        0.2984594929622521,
+        0.1890595009596929
+      ],
+      "normalized_entropy": 0.9908417550889654,
+      "max_share": 0.2984594929622521,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    },
+    "layer_4": {
+      "fractions": [
+        0.22071936980166346,
+        0.3683621241202815,
+        0.23085612603966732,
+        0.1800623800383877
+      ],
+      "normalized_entropy": 0.9727300461720528,
+      "max_share": 0.3683621241202815,
+      "inactive_experts": [],
+      "assignments": 200064,
+      "target_tokens": 200064
+    }
+  },
+  "training_seconds": 10.467546869999524,
+  "elapsed_seconds": 11.405267695999896,
+  "session_profile_tokens_per_second": 84687.45805352597,
+  "session_profile_seconds": 8.705893610999738,
+  "session_profile_tokens": 737280,
+  "profile_warmup_updates": 20,
+  "peak_training_cuda_memory_bytes": 288993280,
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "parent_checkpoint": null,
+  "run_directory": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed2/M1/attempt_20261129T031341352467Z_751402"
+}

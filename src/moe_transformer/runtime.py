@@ -130,8 +130,9 @@ def forward_flops(config):
     """
     config.validate()
     m, s, v = config.model, config.data.context_length, config.data.vocab_size
-    per_block = 8 * m.d_model**2 + 4 * s * m.d_model + 4 * m.d_model * m.d_ff
-    total = m.n_layers * per_block + 2 * m.d_model * v
+    attention_per_block = 8 * m.d_model**2 + 4 * s * m.d_model
+    widths = m.dense_ffn_widths or [m.d_ff] * m.n_layers
+    total = m.n_layers * attention_per_block + 4 * m.d_model * sum(widths) + 2 * m.d_model * v
     if m.model_type == "moe":
         total += len(m.moe_layers) * (
             4 * m.d_model * m.d_ff * (m.top_k - 1) + 2 * m.d_model * m.num_experts

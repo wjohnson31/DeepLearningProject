@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "checkpoints": [
+    {
+      "path": "runs/colab/milestone_seed0/paired/D1/attempt_20261105T022234071315Z_391f98/best.pt",
+      "sha256": "76a1a05ed70aab3689d143dd60bfdf08cba80f89acfe41a6ba85bb5a9af40e4b",
+      "bytes": 10379417
+    },
+    {
+      "path": "runs/colab/milestone_seed0/paired/D1/attempt_20261105T022234071315Z_391f98/last.pt",
+      "sha256": "5ef5a321f4ae303824ae88927219cbd277156084cd072423174ad96959e7fee3",
+      "bytes": 41536335
+    },
+    {
+      "path": "runs/colab/milestone_seed0/paired/D1/attempt_20261105T022518209520Z_39c5ee/best.pt",
+      "sha256": "112772b94a74678fe0e8c39b373e06b15decf592f26eed787be79c847185eb61",
+      "bytes": 10379417,
+      "legacy_default_state_loaded_and_cpu_forward_finite": true
+    },
+    {
+      "path": "runs/colab/milestone_seed0/paired/D1/attempt_20261105T022518209520Z_39c5ee/last.pt",
+      "sha256": "3ffb9efc16d4b548de6a8503a97c61183c20a19f8041b0440940b741bf5d8958",
+      "bytes": 41537551
+    },
+    {
+      "path": "runs/colab/milestone_seed0/paired/M1/attempt_20261105T023114178705Z_38d07f/best.pt",
+      "sha256": "bc57472ed5e25d939fb736babe21e1ca1e5c2eed0fe141d826521f72870eab37",
+      "bytes": 17493425
+    },
+    {
+      "path": "runs/colab/milestone_seed0/paired/M1/attempt_20261105T023114178705Z_38d07f/last.pt",
+      "sha256": "305bfafdf4204602f398546a0052a03fd90f8ddbb87cdbf1efee0108befcc8ca",
+      "bytes": 70000531
+    },
+    {
+      "path": "runs/colab/milestone_seed0/paired/M1/attempt_20261105T023202929215Z_b13ba7/best.pt",
+      "sha256": "818b1365b2ccb6a5d83cfc286a30bd658558a2bc2e31a48424129b636ff3f34a",
+      "bytes": 17493425,
+      "legacy_default_state_loaded_and_cpu_forward_finite": true
+    },
+    {
+      "path": "runs/colab/milestone_seed0/paired/M1/attempt_20261105T023202929215Z_b13ba7/last.pt",
+      "sha256": "498c9c7d33c70c0251f3ae83e66f15c35473031b94c351a211b2a1a4de4696a1",
+      "bytes": 70005139
+    }
+  ],
+  "milestone_reused_as_final_cells": false,
+  "historical_files_modified": false,
+  "real_test_scored": false
+}

@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "workflow": "GitHub checkout plus ignored-files ZIP",
+  "archive": "handoff/final_person1_files.zip",
+  "archive_sha256": "f00f9b5c16cfcd479c2e6d0e4492f305fe76e931b2b4e245309c8d92acfbc9d4",
+  "payload_files": 440,
+  "all_payload_files_ignored_by_git": true,
+  "repository_files_copied": 257,
+  "repository_files_unchanged_after_restore": true,
+  "frozen_source_checkout_bytes": "passed",
+  "experimental_acceptance": "passed",
+  "complete_person1_cells": 9,
+  "queued_person2_cells": 9,
+  "data_checksums": "passed",
+  "checkpoints": [
+    {
+      "run_id": "D1_seed0",
+      "strict_state_load": "passed",
+      "model_state_hash": "matched",
+      "scope": "4 dev windows; CPU fp32 portability only",
+      "target_tokens": 512,
+      "ce": 2.374075770378113
+    },
+    {
+      "run_id": "M1_seed0",
+      "strict_state_load": "passed",
+      "model_state_hash": "matched",
+      "scope": "4 dev windows; CPU fp32 portability only",
+      "target_tokens": 512,
+      "ce": 2.2939475774765015
+    }
+  ],
+  "table_regeneration": true,
+  "status_and_partner_dry_run": "passed",
+  "real_test_scored": false
+}

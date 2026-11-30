@@ -1,52 +1,73 @@
-# TinyStories dense and MoE milestone
+# TinyStories dense and MoE project
 
 This repository contains the dense TinyStories baseline and the second-half
 MoE implementation: dropless expert routing, balancing/z-loss, a scheduled
 balancing coefficient, shared training/evaluation, and experiment evidence exports.
 
-**Person 2:** read `docs/person2_guide.md`. Use `notebooks/Person2_Colab.ipynb`
-with `output/person2_colab_bundle.zip` for the paired GPU D1/M1 experiment.
-The paired Tesla T4/FP16 runs are complete: M1 development perplexity is 10.8282
-versus D1's 11.4892 at 5,000 updates each. All 27 Colab tests passed. See
-[`artifacts/person2/colab_results/summary.md`](artifacts/person2/colab_results/summary.md)
-for the audited results, compute trade-offs, and report figures.
+**Current status:** final sprint Part A has passed local acceptance: all nine
+assigned T4/FP16 runs completed 5,000 updates, all 18 development checkpoint
+evaluations reproduced exactly, and all 65 Colab tests passed. Across three
+seeds, M1 mean dev perplexity is 10.9139 versus D1's 11.4743. See the
+[Part A findings](artifacts/final/person1/findings.md) and
+[acceptance record](artifacts/final/validation/person1_acceptance.json).
+William's nine training cells and Part B analyses/test evaluation remain.
+The [milestone results](artifacts/person2/colab_results/summary.md) are preserved.
 
-**Midpoint report preparation:** comprehensive [writing notes](docs/midterm_report_notes.md),
-a [printable PDF](artifacts/person2/midterm_report_notes.pdf), and
-[BibTeX references](docs/midterm_references.bib) cover the supplied rubric and verified evidence.
+Use the [final handoff guide](docs/final_handoff.md) for the current workflow.
+The [milestone development guide](docs/person2_guide.md) explains the original
+model implementation and paired experiment.
 
-**Continuing toward the final project:** use the completed results above and the
-next steps below. `handoff.md` and `docs/person1_guide.md` preserve the original
-CPU baseline and first-half workflow. `docs/person2_guide.md` describes the
-completed GPU experiment and its reproducible Colab workflow.
+## Project documents
 
-## Continue from the milestone
+| Document | Purpose |
+|---|---|
+| [Project proposal](docs/course/project_proposal.md) | Original research direction and planned experiments. |
+| [Midterm report](docs/course/midterm_report.md) | The team's supplied milestone report and stated next steps. |
+| [Final report guidelines](docs/course/final_report_guidelines.md) | Course requirements and grading rubrics for the final deliverable. |
+| [Milestone roadmap](MoE_Milestone_Roadmap.md) | Historical plan for the first sprint; its task labels and dates are not a final-sprint assignment. |
+| [Final sprint roadmap](MoE_Final_Roadmap.md) | Sequential project work: Karan completes Part A, hands over the complete working copy, then William completes Part B and the final evidence. |
 
-The saved experiments cover D1 and fixed-balancing M1, seed 0. Full scheduled
-M6 training, balancing controls, repeated seeds, and final-test evaluation are
-still pending in the available records. The repository contains writing notes;
-the submitted milestone PDF and final-report instructions are not present.
+Use the [final sprint roadmap](MoE_Final_Roadmap.md) for the next implementation
+conversation. It defines both consecutive work blocks, the experiment matrix,
+acceptance checks, portable handoff, and evidence needed for the final report.
+Report writing will be divided separately after both implementation blocks.
 
-Recommended next work:
+**Final sprint handoff:** use [the final handoff guide](docs/final_handoff.md)
+after cloning this GitHub repository. Karan supplies
+`handoff/final_person1_files.zip` separately; it contains the frozen inputs
+and saved final runs that Git ignores. Restore it with
+`python scripts/restore_final_handoff.py handoff/final_person1_files.zip`.
+Code, documentation, results tables, plots, and environment records come from
+GitHub. William can use `notebooks/Final_Colab.ipynb` with `OWNER="person2"`
+and his own Drive after following the guide's Colab preparation commands.
+Actual completion is recorded in `artifacts/final/person1/completion.json`.
+Dates and runtime estimates never reduce the study automatically.
 
-1. Preserve the seed-0 results and their original code/data identities. The
-   complete merged logs, configurations, evaluation histories, exact tables,
-   and figures are under `artifacts/person2/colab_results/`.
-2. Add configurations for M4 (zero balancing) and M5 (fixed alpha 0.001), then
-   compare them with M1 and full M6 under the same frozen budget and z-loss.
-   M4 tests whether balancing changes expert use; M5 distinguishes scheduling
-   from simply using a lower fixed coefficient.
-3. Repeat the comparisons supporting the final claims with additional seeds.
-   Keep prediction quality, analytical forward FLOPs, measured time, and memory
-   as separate measurements. Top-2/eight-expert training is a later priority.
-4. Run intensive jobs in Colab after inspecting pilot estimates. Retain all
-   parent attempts in Drive. The study helper rejects changed code, hardware,
-   numeric environment, or common settings; start a new matched study when the
-   protocol changes instead of relaxing that guard.
-5. Freeze model decisions before final-test evaluation. The current evaluation
-   CLI intentionally evaluates development data only; explicit final-test
-   support and checks remain part of the final phase. Use the actual course
-   final-report instructions when organizing the final deliverables.
+`handoff.md`, `docs/person1_guide.md`, and `docs/person2_review.md` preserve the
+original CPU baseline and takeover history. The [midterm writing notes](docs/midterm_report_notes.md),
+[notes PDF](artifacts/person2/midterm_report_notes.pdf), and
+[references](docs/midterm_references.bib) are preparation material, separate from
+the report above. Earlier statements in those historical records about missing
+documents or Drive-only checkpoints describe the checkout at that time; use the
+document links and local artifact paths in this README for the current state.
+
+## Continue from Part A
+
+The final study now contains D1/M1 at seeds 0, 1, 2 and M4/M5/M6 at seed 0.
+These are fresh final-study runs; the original milestone evidence is unchanged.
+William continues with Part B in the [final roadmap](MoE_Final_Roadmap.md):
+
+1. Accept the complete handoff and preserve its frozen source, inputs,
+   environment, checkpoint parents, and study horizon.
+2. Run M4/M5/M6 at seeds 1 and 2, then D2/M2/M3 at seed 0, using the prepared
+   configurations and the same T4/FP16 protocol.
+3. Complete statistical/routing analysis, practical profiling, qualitative
+   examples, and the final evidence export. Current balancing/schedule findings
+   are single-seed observations; scheduling has not yet beaten strong fixed
+   balancing.
+4. Freeze checkpoint roles before real test evaluation. The evaluator now
+   supports `--split test` with a required `--freeze-manifest`; no real test
+   inference has occurred in Part A. Both authors write the report afterward.
 
 The historical writing plan in `docs/midterm_report_notes.md` supplies H1–H3,
 the result interpretation, references, and proposed controls. Adjust its dates
@@ -58,18 +79,48 @@ Git contains source, tests, notebooks, configurations, documentation, and the
 small experiment records/figures, including the curated training logs. Large
 token arrays, checkpoints, local environments, and generated ZIPs are ignored.
 
-On a fresh clone, recover the **existing frozen data** from
-`MyDrive/MoE_Person2/person2_colab_bundle.zip` or the original partner handoff
-archive. Extract only `DeepLearningProject/data/processed/` into the matching
-local `data/processed/` directory; keep the current Git source. Verify its
-metadata identity against `artifacts/person2/colab_results/protocol.json` with
-`moe_transformer.data.validate_processed_data` before training. Preparing data
-again creates a new artifact set unless the recorded identities match.
+Keep experiment inputs and checkpoints inside the local project folder, while
+leaving them ignored by Git. Use this checkout as a self-contained working
+copy: after Colab runs, retrieve the required results, checkpoints, and parent
+attempts locally so continued development does not depend on Drive-only files.
+The current development copy uses:
 
-The original GPU checkpoints and parent attempts remain under
-`MyDrive/MoE_Person2/milestone_seed0/`. The Drive files must be made available
-separately to the person continuing the experiments; this Git push does not
-change Drive sharing. Local copies of the bundles remain in ignored `output/`.
+| Local path | Contents |
+|---|---|
+| `data/processed/tinystories_10m_bpe4096/` | Frozen tokenizer, metadata, and train/dev/test token arrays. |
+| `runs/D1_cpu_full/`, `runs/D1_cpu_pilot/` | Original inherited CPU baseline and pilot. |
+| `runs/colab/milestone_seed0/paired/` | GPU D1/M1 pilots and completed runs, including `best.pt`, `last.pt`, raw logs, configurations, and source snapshots. |
+| `runs/colab/milestone_seed0/local_checkpoint_manifest.json` | Local checkpoint hashes and validation against the saved code, data, and results. |
+| `artifacts/person2/colab_results/` | Curated GPU results and report evidence, tracked in Git. |
+| `runs/final/final_v1/` | Nine completed final-study cells, including every pilot/resume parent and best/last checkpoint. |
+| `artifacts/final/` | Frozen protocol, final registry, collected dev results, plots, environment, tests, and handoff acceptance. |
+
+Continue development from this local copy; there is no need to rebuild the
+frozen inputs or repeat completed final-study cells. Their 5,000-update budgets
+are finished. Use saved models for evaluation and continue the nine remaining
+cells assigned to William.
+The [final sprint roadmap](MoE_Final_Roadmap.md) specifies the new matched study
+and the checks required to reuse milestone results under its final protocol.
+
+A fresh Git clone needs `handoff/final_person1_files.zip`, supplied separately
+by Karan. The restore command above verifies the archive and rejects local
+conflicts before copying its data and final runs. It never replaces GitHub
+code, documentation, or evidence. The original Colab return,
+`output/final_person1_handoff.zip`, can be passed to that same restore command
+if needed; only its data and final runs are copied. Preparing data again
+creates a new artifact set unless the recorded identities match.
+
+Drive retains the original GPU study under
+`MyDrive/MoE_Person2/milestone_seed0/` for Colab persistence and backup. Keep
+Drive copies until local downloads are verified; routine local development
+should use the files in this checkout.
+
+**Partner handoff:** commit and push the repository, then send
+`handoff/final_person1_files.zip`. Its checksum and contents are recorded in
+`handoff/final_person1_files.json`. The ZIP is ignored by Git; all handoff
+instructions are in this repository. No shared Drive access is needed.
+The saved `runs/**/source/` snapshots inside the ZIP preserve training
+provenance; the partner works on the current source from GitHub.
 
 Source line endings and saved evidence bytes are pinned in `.gitattributes`
 so a fresh checkout preserves the recorded hashes. Keep those conventions when
@@ -145,15 +196,14 @@ memory measurements are not CUDA measurements.
 
 ## Artifacts to hand over
 
-- Source code, exact chosen config, environment.json, code_identity.json.
-- The entire processed-data directory, including tokenizer and metadata.
-- Run directory containing best.pt, last.pt, train.jsonl, evaluations.json,
-  results.json and a snapshot of the source used.
-- Reproduced development evaluation, learning curve, and correctness records.
-- handoff.md, updated with the completed GPU run's metrics and paths.
+| Supplied through GitHub | Supplied in `handoff/final_person1_files.zip` |
+| --- | --- |
+| Source, configs, tests, notebooks and documentation | Frozen processed-data directory, including tokenizer and metadata |
+| Protocol, environments, run registry, dev reproductions, tables, plots and acceptance records | Final run folders with best/last checkpoints, every resume parent, raw logs and saved training-source snapshots |
 
-See docs/person1_guide.md for the data/model/training explanation and
-handoff.md for the current measured status.
+Start with [the final handoff guide](docs/final_handoff.md). The original
+data/model explanation and milestone results remain in `docs/person1_guide.md`
+and `artifacts/person2/colab_results/summary.md` as historical context.
 
 ## Quick synthetic check (optional)
 
@@ -165,21 +215,24 @@ python -m moe_transformer.train --config configs/smoke.yaml --device cpu \
 
 Synthetic and repeated-batch checks are implementation checks only.
 
-## Build a portable bundle
+## Build handoff and Colab bundles
+
+To regenerate the ignored-files ZIP and its checksum inventory:
 
 ~~~bash
-python scripts/build_bundle.py
-# To include a particular run in a handoff archive:
-python scripts/build_bundle.py --output output/person1_handoff.zip \
-  --include-run runs/D1_cuda_full
+python scripts/build_bundle.py --files-only --require-data \
+  --include-run runs/final/final_v1 --output handoff/final_person1_files.zip
 ~~~
 
-For the current Person 2 workflow, include the frozen inputs and current code:
+After restoring that ZIP into the GitHub checkout, William prepares the full
+source/input/run upload bundle for his Colab notebook:
 
-~~~powershell
-.\.venv\Scripts\python.exe scripts/build_bundle.py --require-data --output output/person2_colab_bundle.zip
+~~~bash
+python scripts/build_bundle.py --require-data --include-run runs/final/final_v1 \
+  --output output/final_person2_colab_bundle.zip
 ~~~
 
-`configs/m1.yaml` is the fixed-balancing reference; `configs/m6.yaml` uses
-the proposed schedule. `configs/smoke_moe.yaml` is a synthetic CPU check only.
-Export measured evidence with `python -m moe_transformer.evidence RUN_DIR... --output NEW_DIRECTORY`.
+The current matrix uses `configs/final/study.yaml` and its eight final base
+configs. `configs/m1.yaml`, `configs/m6.yaml`, and `notebooks/Person2_Colab.ipynb`
+belong to the earlier milestone workflow. `configs/smoke_moe.yaml` is a
+synthetic CPU implementation check.
