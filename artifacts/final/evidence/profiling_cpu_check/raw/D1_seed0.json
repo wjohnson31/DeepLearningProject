@@ -1,0 +1,60 @@
+{
+  "checkpoint": "/Users/williamjohnson/Documents/ChatGPT/DeepLearningProject/runs/final/final_v1/core_seed0/D1/attempt_20261129T031429699491Z_bb2950/last.pt",
+  "checkpoint_sha256": "6f5ff728a8c4b546f8fcf3f4704f130ad2691dfd5671d6daa99d81b8e3fcf087",
+  "checkpoint_unchanged": true,
+  "controls": {
+    "update_index": 4999,
+    "learning_rate": 0.00010000009638285205,
+    "alpha": 0.01
+  },
+  "warmup_updates": 0,
+  "timed_updates_per_repeat": 1,
+  "repeats": 1,
+  "overflow_retries": 0,
+  "target_tokens_per_update": 4096,
+  "target_tokens_per_second": 7496.426000758676,
+  "mean_update_seconds": 0.5463937080930918,
+  "peak_allocated_cuda_bytes": null,
+  "excluded": [
+    "evaluation",
+    "checkpoint writes",
+    "data preparation",
+    "profiler instrumentation"
+  ],
+  "batcher": "fresh deterministic train order, not the saved training cursor",
+  "optimizer": "in-memory copy of saved Adam state with learning rate fixed at update index 4999",
+  "raw": [
+    {
+      "repeat": 0,
+      "updates": 1,
+      "seconds": 0.5463937080930918,
+      "update_seconds": [
+        0.5463937080930918
+      ],
+      "tokens_per_second": 7496.426000758676,
+      "overflow_retries": 0,
+      "peak_allocated_cuda_bytes": null
+    }
+  ],
+  "environment": {
+    "python": "3.12.11",
+    "platform": "macOS-15.0-arm64-arm-64bit",
+    "device": "cpu",
+    "device_name": "arm64",
+    "precision": "fp32",
+    "versions": {
+      "torch": "2.15.0",
+      "numpy": "2.5.4",
+      "tokenizers": "0.23.3",
+      "requests": "2.34.2",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "parameters": 2590848,
+  "run_id": "D1_seed0",
+  "model_id": "D1",
+  "seed": 0,
+  "counts_as_study_evidence": false,
+  "precision": "fp32"
+}

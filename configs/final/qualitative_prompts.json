@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "selection": "Authored story openings written before any generated comparison. None are taken from the test split or chosen after scoring.",
+  "decoding": {
+    "method": "greedy",
+    "max_new_tokens": 64,
+    "stop": "<eos>",
+    "context": 128,
+    "positions": "Each forward uses positions 0..length-1 on the current rolling window. Absolute training positions are not replayed."
+  },
+  "error_windows": {
+    "split": "dev",
+    "rule": "16 windows at indices 0, 97, 194, ... stepping by 97. The rule does not use model scores.",
+    "count": 16,
+    "stride": 97
+  },
+  "prompts": [
+    {"id": "rabbit", "text": "Once upon a time there was a little rabbit who"},
+    {"id": "park", "text": "Lily and Tom went to the park to"},
+    {"id": "train", "text": "The little blue train wanted to"},
+    {"id": "mia", "text": "A girl named Mia found a shiny"},
+    {"id": "puppy", "text": "On a rainy day, the puppy"},
+    {"id": "turtle", "text": "The old turtle told the children"}
+  ]
+}

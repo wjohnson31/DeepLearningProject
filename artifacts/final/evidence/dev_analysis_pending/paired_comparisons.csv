@@ -1,0 +1,15 @@
+declared_seeds,first,mean_ce_difference,mean_perplexity_difference,mean_perplexity_first,mean_perplexity_second,missing_seeds,n,negative_ce_difference_means,paired_seeds,per_seed_ce_differences,per_seed_relative_perplexity_change,policy,replicated,sample_sd_ce_difference,sample_sd_perplexity_first,sample_sd_perplexity_second,second,single_seed_only,split
+"[0, 1, 2]",M1,-0.05009529274850788,-0.5603785774941805,10.91390463937725,11.47428321687143,[],3,M1 has lower CE than D1,"[0, 1, 2]","[-0.05924883090145494, -0.04092469584537639, -0.05011235149869231]","[-0.05752777623579627, -0.04009858820945989, -0.048877441547336024]",endpoint,True,0.00916207943859199,0.09513258363900644,0.01608607321151694,D1,False,dev
+"[0, 1, 2]",M1,-0.05009529274850788,-0.5603785774941805,10.91390463937725,11.47428321687143,[],3,M1 has lower CE than D1,"[0, 1, 2]","[-0.05924883090145494, -0.04092469584537639, -0.05011235149869231]","[-0.05752777623579627, -0.04009858820945989, -0.048877441547336024]",best_dev,True,0.00916207943859199,0.09513258363900644,0.01608607321151694,D1,False,dev
+"[0, 1, 2]",M1,-0.010796420633678139,-0.11753937560636807,10.82821974303318,10.945759118639549,"[1, 2]",1,M1 has lower CE than M4,[0],[-0.010796420633678139],[-0.010738348462849882],endpoint,False,,,,M4,True,dev
+"[0, 1, 2]",M1,-0.010796420633678139,-0.11753937560636807,10.82821974303318,10.945759118639549,"[1, 2]",1,M1 has lower CE than M4,[0],[-0.010796420633678139],[-0.010738348462849882],best_dev,False,,,,M4,True,dev
+"[0, 1, 2]",M6,0.00016618095295406476,0.0017995934006247438,10.830019336433805,10.82821974303318,"[1, 2]",1,M6 has lower CE than M1,[0],[0.00016618095295406476],[0.0001661947617735217],endpoint,False,,,,M1,True,dev
+"[0, 1, 2]",M6,0.00016618095295406476,0.0017995934006247438,10.830019336433805,10.82821974303318,"[1, 2]",1,M6 has lower CE than M1,[0],[0.00016618095295406476],[0.0001661947617735217],best_dev,False,,,,M1,True,dev
+"[0, 1, 2]",M6,-0.01696087256960599,-0.18525316457163576,10.830019336433805,11.015272501005441,"[1, 2]",1,M6 has lower CE than M5,[0],[-0.01696087256960599],[-0.016817846726417927],endpoint,False,,,,M5,True,dev
+"[0, 1, 2]",M6,-0.01696087256960599,-0.18525316457163576,10.830019336433805,11.015272501005441,"[1, 2]",1,M6 has lower CE than M5,[0],[-0.01696087256960599],[-0.016817846726417927],best_dev,False,,,,M5,True,dev
+[0],M2,,,,,[0],0,M2 has lower CE than M1,[],[],[],endpoint,False,,,,M1,False,dev
+[0],M2,,,,,[0],0,M2 has lower CE than M1,[],[],[],best_dev,False,,,,M1,False,dev
+[0],M3,,,,,[0],0,M3 has lower CE than M1,[],[],[],endpoint,False,,,,M1,False,dev
+[0],M3,,,,,[0],0,M3 has lower CE than M1,[],[],[],best_dev,False,,,,M1,False,dev
+[0],M3,,,,,[0],0,M3 has lower CE than D2,[],[],[],endpoint,False,,,,D2,False,dev
+[0],M3,,,,,[0],0,M3 has lower CE than D2,[],[],[],best_dev,False,,,,D2,False,dev

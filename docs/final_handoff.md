@@ -124,3 +124,31 @@ To recollect without replacing existing evidence, choose a new output directory.
 ```
 
 Both authors divide and write the report after the implementation blocks. Report prose and submission are not William's sole responsibility.
+
+## William continuation, December 1, 2026
+
+The extracted partner drop matched all 440 manifest hashes. Its final runs are
+restored in this checkout, and `scripts/verify_final_person1.py --require-experiments`
+passed for Karan's nine cells. Part B code is in place and
+`scripts/validate_final_packet.py --stage code` passes. The complete packet does
+not: nine cells, the CUDA benchmark, and test evaluation are still absent.
+Nothing in the tooling removes those cells.
+
+After the T4 notebook returns the nine cells into `runs/final/final_v1/`:
+
+```bash
+python scripts/run_final_study.py --status
+python scripts/analyze_final_results.py --split dev --output artifacts/final/evidence/dev_analysis
+python scripts/profile_final_models.py --plan configs/final/study.yaml --device cuda --output artifacts/final/evidence/profiling
+python scripts/final_qualitative.py --registry artifacts/final/run_registry.json --prompts configs/final/qualitative_prompts.json --device cuda --output artifacts/final/evidence/qualitative
+python scripts/run_final_evaluation.py --write-freeze
+python scripts/run_final_evaluation.py --freeze artifacts/final/evaluation_freeze.json --device cuda --output artifacts/final/evidence/test
+python scripts/analyze_final_results.py --split test --output artifacts/final/evidence/test_analysis
+python scripts/export_final_evidence.py --sources artifacts/final/evidence --output artifacts/final/evidence/release_v1
+python scripts/validate_final_packet.py --root . --stage complete
+python scripts/build_bundle.py --require-data --include-run runs/final/final_v1 --output output/final_project_complete.zip
+```
+
+`--allow-partial` can refresh a labeled development table before the matrix is
+complete. It does not change the study. CPU `--allow-cpu` profiling is an
+implementation check and is rejected as study timing evidence.

@@ -10,7 +10,8 @@ evaluations reproduced exactly, and all 65 Colab tests passed. Across three
 seeds, M1 mean dev perplexity is 10.9139 versus D1's 11.4743. See the
 [Part A findings](artifacts/final/person1/findings.md) and
 [acceptance record](artifacts/final/validation/person1_acceptance.json).
-William's nine training cells and Part B analyses/test evaluation remain.
+William's nine training cells, the CUDA benchmark, and real test evaluation remain.
+Part B's analysis and export scripts are implemented; `validate_final_packet.py --stage code` passes.
 The [milestone results](artifacts/person2/colab_results/summary.md) are preserved.
 
 Use the [final handoff guide](docs/final_handoff.md) for the current workflow.
@@ -55,19 +56,28 @@ document links and local artifact paths in this README for the current state.
 
 The final study now contains D1/M1 at seeds 0, 1, 2 and M4/M5/M6 at seed 0.
 These are fresh final-study runs; the original milestone evidence is unchanged.
+Part B's analysis, profiling, qualitative, test-evaluation, export, and packet
+validation scripts are in `scripts/`. The nine Person 2 cells are still missing,
+CUDA profiling has not been measured, and the real test split has not been scored.
+A labeled development analysis of the finished cells is in
+`artifacts/final/evidence/dev_analysis_pending/`. Seed-0 greedy continuations and
+the fixed 16-window development sample are in
+`artifacts/final/evidence/qualitative_seed0/` from a CPU evaluation of the saved
+checkpoints. That CPU pass is not the T4 timing study.
+
 William continues with Part B in the [final roadmap](MoE_Final_Roadmap.md):
 
-1. Accept the complete handoff and preserve its frozen source, inputs,
-   environment, checkpoint parents, and study horizon.
-2. Run M4/M5/M6 at seeds 1 and 2, then D2/M2/M3 at seed 0, using the prepared
-   configurations and the same T4/FP16 protocol.
-3. Complete statistical/routing analysis, practical profiling, qualitative
-   examples, and the final evidence export. Current balancing/schedule findings
-   are single-seed observations; scheduling has not yet beaten strong fixed
-   balancing.
-4. Freeze checkpoint roles before real test evaluation. The evaluator now
-   supports `--split test` with a required `--freeze-manifest`; no real test
-   inference has occurred in Part A. Both authors write the report afterward.
+1. The handoff runs are restored under `runs/final/final_v1/`. Keep the frozen
+   source bytes: several package files are CRLF so the training hash still matches.
+2. On a Colab T4, build `output/final_person2_colab_bundle.zip`, open
+   `notebooks/Final_Colab.ipynb` with `OWNER="person2"`, and finish M4/M5/M6 at
+   seeds 1 and 2, then D2/M2/M3 at seed 0.
+3. Bring those attempts and checkpoints back, then run the commands in
+   [the handoff guide](docs/final_handoff.md). Profiling and test scoring stay on
+   the T4. `scripts/validate_final_packet.py --stage complete` rejects the packet
+   until those results exist.
+4. Freeze checkpoint roles before real test evaluation. No real test inference
+   has occurred. Both authors write the report afterward.
 
 The historical writing plan in `docs/midterm_report_notes.md` supplies H1–H3,
 the result interpretation, references, and proposed controls. Adjust its dates

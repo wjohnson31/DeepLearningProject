@@ -1,0 +1,3 @@
+checkpoint_sha256,counts_as_study_evidence,mean_update_seconds,model_id,overflow_retries,peak_allocated_cuda_bytes,run_id,target_tokens_per_second
+6f5ff728a8c4b546f8fcf3f4704f130ad2691dfd5671d6daa99d81b8e3fcf087,False,0.5463937080930918,D1,0,,D1_seed0,7496.426000758676
+da4536a587f59a92813e1262cdfc96d1400ba2af5f6a3fe677b5a1f503f36741,False,0.3327789169270545,M1,0,,M1_seed0,12308.472056533099

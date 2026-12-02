@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "split": "dev",
+  "primary_policy": "endpoint",
+  "secondary_policy": "best_dev",
+  "matrix_complete": false,
+  "missing_runs": [
+    "D2_seed0",
+    "M2_seed0",
+    "M3_seed0",
+    "M4_seed1",
+    "M4_seed2",
+    "M5_seed1",
+    "M5_seed2",
+    "M6_seed1",
+    "M6_seed2"
+  ],
+  "automatic_scope_reduction": false,
+  "hypotheses": [
+    {
+      "id": "H1",
+      "question": "conditional capacity",
+      "split": "dev",
+      "policy": "endpoint",
+      "quality": {
+        "first": "M1",
+        "second": "D1",
+        "split": "dev",
+        "policy": "endpoint",
+        "declared_seeds": [
+          0,
+          1,
+          2
+        ],
+        "paired_seeds": [
+          0,
+          1,
+          2
+        ],
+        "missing_seeds": [],
+        "n": 3,
+        "negative_ce_difference_means": "M1 has lower CE than D1",
+        "per_seed": [
+          {
+            "seed": 0,
+            "first_ce": 2.382155665509303,
+            "second_ce": 2.4414044964107577,
+            "ce_difference": -0.05924883090145494,
+            "first_perplexity": 10.82821974303318,
+            "second_perplexity": 11.489165908556561,
+            "perplexity_difference": -0.6609461655233808,
+            "relative_perplexity_change": -0.05752777623579627
+          },
+          {
+            "seed": 1,
+            "first_ce": 2.3993738849271358,
+            "second_ce": 2.440298580772512,
+            "ce_difference": -0.04092469584537639,
+            "first_perplexity": 11.01627676396124,
+            "second_perplexity": 11.476466883627316,
+            "perplexity_difference": -0.46019011966607515,
+            "relative_perplexity_change": -0.04009858820945989
+          },
+          {
+            "seed": 2,
+            "first_ce": 2.3885074732628526,
+            "second_ce": 2.438619824761545,
+            "ce_difference": -0.05011235149869231,
+            "first_perplexity": 10.897217411137332,
+            "second_perplexity": 11.457216858430417,
+            "perplexity_difference": -0.5599994472930856,
+            "relative_perplexity_change": -0.048877441547336024
+          }
+        ],
+        "mean_ce_difference": -0.05009529274850788,
+        "sample_sd_ce_difference": 0.00916207943859199,
+        "mean_perplexity_first": 10.91390463937725,
+        "sample_sd_perplexity_first": 0.09513258363900644,
+        "mean_perplexity_second": 11.47428321687143,
+        "sample_sd_perplexity_second": 0.01608607321151694,
+        "mean_perplexity_difference": -0.5603785774941805,
+        "per_seed_relative_perplexity_change": [
+          -0.05752777623579627,
+          -0.04009858820945989,
+          -0.048877441547336024
+        ],
+        "replicated": true,
+        "single_seed_only": false
+      },
+      "interpretation": "M1 minus D1 endpoint CE mean -0.050095 across 3 seed(s) (sample SD 0.009162). Negative means M1 has lower CE.",
+      "cost_note": "Quality and wall-clock time are separate. Analytical forward FLOPs are not measured speed."
+    },
+    {
+      "id": "H2",
+      "question": "balancing",
+      "split": "dev",
+      "policy": "endpoint",
+      "quality": {
+        "first": "M1",
+        "second": "M4",
+        "split": "dev",
+        "policy": "endpoint",
+        "declared_seeds": [
+          0,
+          1,
+          2
+        ],
+        "paired_seeds": [
+          0
+        ],
+        "missing_seeds": [
+          1,
+          2
+        ],
+        "n": 1,
+        "negative_ce_difference_means": "M1 has lower CE than M4",
+        "per_seed": [
+          {
+            "seed": 0,
+            "first_ce": 2.382155665509303,
+            "second_ce": 2.392952086142981,
+            "ce_difference": -0.010796420633678139,
+            "first_perplexity": 10.82821974303318,
+            "second_perplexity": 10.945759118639549,
+            "perplexity_difference": -0.11753937560636807,
+            "relative_perplexity_change": -0.010738348462849882
+          }
+        ],
+        "mean_ce_difference": -0.010796420633678139,
+        "sample_sd_ce_difference": null,
+        "mean_perplexity_first": 10.82821974303318,
+        "sample_sd_perplexity_first": null,
+        "mean_perplexity_second": 10.945759118639549,
+        "sample_sd_perplexity_second": null,
+        "mean_perplexity_difference": -0.11753937560636807,
+        "per_seed_relative_perplexity_change": [
+          -0.010738348462849882
+        ],
+        "replicated": false,
+        "single_seed_only": true
+      },
+      "routing_separate": true,
+      "interpretation": "M1 minus M4 endpoint CE mean -0.010796 across 1 seed(s) (sample SD unavailable for one pair). Negative means M1 has lower CE."
+    },
+    {
+      "id": "H3",
+      "question": "schedule",
+      "split": "dev",
+      "policy": "endpoint",
+      "versus_m1": {
+        "first": "M6",
+        "second": "M1",
+        "split": "dev",
+        "policy": "endpoint",
+        "declared_seeds": [
+          0,
+          1,
+          2
+        ],
+        "paired_seeds": [
+          0
+        ],
+        "missing_seeds": [
+          1,
+          2
+        ],
+        "n": 1,
+        "negative_ce_difference_means": "M6 has lower CE than M1",
+        "per_seed": [
+          {
+            "seed": 0,
+            "first_ce": 2.382321846462257,
+            "second_ce": 2.382155665509303,
+            "ce_difference": 0.00016618095295406476,
+            "first_perplexity": 10.830019336433805,
+            "second_perplexity": 10.82821974303318,
+            "perplexity_difference": 0.0017995934006247438,
+            "relative_perplexity_change": 0.0001661947617735217
+          }
+        ],
+        "mean_ce_difference": 0.00016618095295406476,
+        "sample_sd_ce_difference": null,
+        "mean_perplexity_first": 10.830019336433805,
+        "sample_sd_perplexity_first": null,
+        "mean_perplexity_second": 10.82821974303318,
+        "sample_sd_perplexity_second": null,
+        "mean_perplexity_difference": 0.0017995934006247438,
+        "per_seed_relative_perplexity_change": [
+          0.0001661947617735217
+        ],
+        "replicated": false,
+        "single_seed_only": true
+      },
+      "versus_m5": {
+        "first": "M6",
+        "second": "M5",
+        "split": "dev",
+        "policy": "endpoint",
+        "declared_seeds": [
+          0,
+          1,
+          2
+        ],
+        "paired_seeds": [
+          0
+        ],
+        "missing_seeds": [
+          1,
+          2
+        ],
+        "n": 1,
+        "negative_ce_difference_means": "M6 has lower CE than M5",
+        "per_seed": [
+          {
+            "seed": 0,
+            "first_ce": 2.382321846462257,
+            "second_ce": 2.399282719031863,
+            "ce_difference": -0.01696087256960599,
+            "first_perplexity": 10.830019336433805,
+            "second_perplexity": 11.015272501005441,
+            "perplexity_difference": -0.18525316457163576,
+            "relative_perplexity_change": -0.016817846726417927
+          }
+        ],
+        "mean_ce_difference": -0.01696087256960599,
+        "sample_sd_ce_difference": null,
+        "mean_perplexity_first": 10.830019336433805,
+        "sample_sd_perplexity_first": null,
+        "mean_perplexity_second": 11.015272501005441,
+        "sample_sd_perplexity_second": null,
+        "mean_perplexity_difference": -0.18525316457163576,
+        "per_seed_relative_perplexity_change": [
+          -0.016817846726417927
+        ],
+        "replicated": false,
+        "single_seed_only": true
+      },
+      "interpretation": "M6 minus M1 endpoint CE mean 0.000166 across 1 seed(s) (sample SD unavailable for one pair). Negative means M6 has lower CE. M6 minus M5 endpoint CE mean -0.016961 across 1 seed(s) (sample SD unavailable for one pair). Negative means M6 has lower CE. Beating only the strong fixed coefficient does not establish a schedule advantage."
+    }
+  ],
+  "perplexity_definition": "Perplexity is exp(CE) for each run. Means are means of those values, not exp(mean CE).",
+  "logged_alpha_check": {
+    "rows": 0,
+    "max_abs_error": null
+  },
+  "allow_partial": true,
+  "human_scope_decision": null
+}

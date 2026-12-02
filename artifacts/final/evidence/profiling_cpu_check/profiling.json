@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "counts_as_study_evidence": false,
+  "device": "cpu",
+  "missing_pairs": [
+    "D2/M3",
+    "M2/M1"
+  ],
+  "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "runs": [
+    {
+      "run_id": "D1_seed0",
+      "model_id": "D1",
+      "target_tokens_per_second": 7496.426000758676,
+      "mean_update_seconds": 0.5463937080930918,
+      "peak_allocated_cuda_bytes": null,
+      "overflow_retries": 0,
+      "checkpoint_sha256": "6f5ff728a8c4b546f8fcf3f4704f130ad2691dfd5671d6daa99d81b8e3fcf087",
+      "counts_as_study_evidence": false
+    },
+    {
+      "run_id": "M1_seed0",
+      "model_id": "M1",
+      "target_tokens_per_second": 12308.472056533099,
+      "mean_update_seconds": 0.3327789169270545,
+      "peak_allocated_cuda_bytes": null,
+      "overflow_retries": 0,
+      "checkpoint_sha256": "da4536a587f59a92813e1262cdfc96d1400ba2af5f6a3fe677b5a1f503f36741",
+      "counts_as_study_evidence": false
+    }
+  ]
+}
