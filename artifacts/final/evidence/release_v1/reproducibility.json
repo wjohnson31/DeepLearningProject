@@ -1,0 +1,17 @@
+{
+  "protocol_id": "final_v1",
+  "code_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "hardware": "Tesla T4",
+  "precision": "fp16",
+  "primary_checkpoint": "endpoint",
+  "commands": [
+    "python scripts/analyze_final_results.py --split dev --output artifacts/final/evidence/dev_analysis",
+    "python scripts/analyze_final_results.py --split test --output artifacts/final/evidence/test_analysis",
+    "python scripts/profile_final_models.py --device cuda --output artifacts/final/evidence/profiling",
+    "python scripts/final_qualitative.py --device cuda --output artifacts/final/evidence/qualitative",
+    "python scripts/run_final_evaluation.py --write-freeze",
+    "python scripts/run_final_evaluation.py --device cuda --output artifacts/final/evidence/test",
+    "python scripts/export_final_evidence.py --sources artifacts/final/evidence --output artifacts/final/evidence/release_v1"
+  ]
+}

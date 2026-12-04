@@ -1,0 +1,5 @@
+{
+  "wrote": "artifacts/final/evaluation_freeze.json",
+  "checkpoints": 36,
+  "real_test_scored": false
+}

@@ -1,0 +1,22 @@
+{
+  "owner": "person2",
+  "implementation_ready": true,
+  "experimental_acceptance": "pending",
+  "complete_assigned_cells": 0,
+  "assigned_cells": 9,
+  "real_test_scored": false,
+  "remaining_cells": [
+    "M4_seed1",
+    "M5_seed1",
+    "M6_seed1",
+    "M4_seed2",
+    "M5_seed2",
+    "M6_seed2",
+    "D2_seed0",
+    "M2_seed0",
+    "M3_seed0"
+  ],
+  "automatic_scope_reduction": false,
+  "dev_reproduction_mode": "pending",
+  "collection": "artifacts/final/person2/pilot_20261202T055606"
+}

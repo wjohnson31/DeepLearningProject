@@ -1,0 +1,25 @@
+{
+  "records": 36,
+  "runs": [
+    "D1_seed0",
+    "D1_seed1",
+    "D1_seed2",
+    "D2_seed0",
+    "M1_seed0",
+    "M1_seed1",
+    "M1_seed2",
+    "M2_seed0",
+    "M3_seed0",
+    "M4_seed0",
+    "M4_seed1",
+    "M4_seed2",
+    "M5_seed0",
+    "M5_seed1",
+    "M5_seed2",
+    "M6_seed0",
+    "M6_seed1",
+    "M6_seed2"
+  ],
+  "real_test_scored": true,
+  "device": "cuda"
+}

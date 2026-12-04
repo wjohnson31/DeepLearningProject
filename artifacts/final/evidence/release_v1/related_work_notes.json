@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "lines": [
+    "Vaswani et al. 2017 supply the causal Transformer backbone used in every block.",
+    "Shazeer et al. 2017 and Fedus et al. 2022 supply token-choice expert routing and load balancing; this study keeps full-softmax gate weights for the selected experts.",
+    "Zoph et al. 2022 motivate the router z-loss used on every MoE variant, including the zero-balance control.",
+    "Zhou et al. 2022 describe expert-choice routing, which this project does not implement.",
+    "Eldan and Li 2023 supply the TinyStories setting and the reason a small decoder can be studied on one T4."
+  ]
+}

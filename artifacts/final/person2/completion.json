@@ -1,0 +1,12 @@
+{
+  "owner": "person2",
+  "implementation_ready": true,
+  "experimental_acceptance": "passed",
+  "complete_assigned_cells": 9,
+  "assigned_cells": 9,
+  "real_test_scored": false,
+  "remaining_cells": [],
+  "automatic_scope_reduction": false,
+  "dev_reproduction_mode": "fresh",
+  "collection": "artifacts/final/person2/collected_20261202T064026"
+}

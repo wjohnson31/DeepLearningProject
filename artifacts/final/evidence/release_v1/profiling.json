@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "counts_as_study_evidence": true,
+  "device": "cuda",
+  "missing_pairs": [],
+  "source_identity": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "runs": [
+    {
+      "run_id": "D1_seed0",
+      "model_id": "D1",
+      "target_tokens_per_second": 161171.56859775019,
+      "mean_update_seconds": 0.02541391162000006,
+      "peak_allocated_cuda_bytes": 245234688,
+      "overflow_retries": 0,
+      "checkpoint_sha256": "6f5ff728a8c4b546f8fcf3f4704f130ad2691dfd5671d6daa99d81b8e3fcf087",
+      "counts_as_study_evidence": true
+    },
+    {
+      "run_id": "M1_seed0",
+      "model_id": "M1",
+      "target_tokens_per_second": 80230.47449567198,
+      "mean_update_seconds": 0.05105292004998622,
+      "peak_allocated_cuda_bytes": 288381440,
+      "overflow_retries": 0,
+      "checkpoint_sha256": "da4536a587f59a92813e1262cdfc96d1400ba2af5f6a3fe677b5a1f503f36741",
+      "counts_as_study_evidence": true
+    },
+    {
+      "run_id": "D2_seed0",
+      "model_id": "D2",
+      "target_tokens_per_second": 145154.50134095256,
+      "mean_update_seconds": 0.028218208613310102,
+      "peak_allocated_cuda_bytes": 270687232,
+      "overflow_retries": 0,
+      "checkpoint_sha256": "745ad2888fee1dabb89f17d6e0c858314a3664e4fe04391fc42119d2816a6226",
+      "counts_as_study_evidence": true
+    },
+    {
+      "run_id": "M3_seed0",
+      "model_id": "M3",
+      "target_tokens_per_second": 79409.04838261347,
+      "mean_update_seconds": 0.05158102361665897,
+      "peak_allocated_cuda_bytes": 309598208,
+      "overflow_retries": 0,
+      "checkpoint_sha256": "2840680bf2843813fb82d389a9598f358cc161993f0b40cb20abd4454629d8d5",
+      "counts_as_study_evidence": true
+    },
+    {
+      "run_id": "M2_seed0",
+      "model_id": "M2",
+      "target_tokens_per_second": 52940.72567686102,
+      "mean_update_seconds": 0.07736954769001689,
+      "peak_allocated_cuda_bytes": 331160576,
+      "overflow_retries": 0,
+      "checkpoint_sha256": "45e0325dba4b8722d2d3fcd90bff0831912a3c8f8427358d28bf68484a86a9c9",
+      "counts_as_study_evidence": true
+    }
+  ]
+}

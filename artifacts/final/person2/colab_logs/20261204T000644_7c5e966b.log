@@ -1,0 +1,7 @@
+{
+  "generations": 30,
+  "windows": 80,
+  "device": "cuda",
+  "success_window": 485,
+  "failure_window": 1358
+}

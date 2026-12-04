@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "people": [
+    {
+      "name": "Karan",
+      "role": "Part A",
+      "work": [
+        "Froze the 18-cell protocol, D2 widths, and guarded test evaluation.",
+        "Trained D1/M1 at seeds 0, 1, and 2 and M4/M5/M6 at seed 0 on T4/FP16.",
+        "Collected development reproductions in artifacts/final/person1/."
+      ]
+    },
+    {
+      "name": "William",
+      "role": "Part B",
+      "work": [
+        "Restored the Part A runs and added the analysis, profiling, qualitative, test, export, and validation scripts.",
+        "The nine remaining training cells, CUDA profiling, and real test scores stay pending until a T4 run is returned."
+      ]
+    }
+  ]
+}

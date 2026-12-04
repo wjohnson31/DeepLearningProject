@@ -1,0 +1,7 @@
+{
+  "registry_sha256": "474a61a4673674986a8ba379a053ae06b91c7b71fd2b96ac81241fece3852bbc",
+  "source_logs_sha256": "635b7b28679972c27bdfd84918fb2da13daeb7381a1c3c2a00ba9f92c6f3d199",
+  "verify_dev": true,
+  "verification_owner": "person2",
+  "verification_device": "cuda"
+}

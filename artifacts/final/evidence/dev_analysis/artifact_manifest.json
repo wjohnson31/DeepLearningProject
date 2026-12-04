@@ -1,0 +1,26 @@
+{
+  "files": {
+    "alpha_schedule.json": "722f4ba96952811c735097d61bdc76d28f79d162dbeda78bb31ec987f0712367",
+    "figures/dev_ce_versus_exposures.pdf": "ff2aa112d8fbd486bb8fb9cfd6bb6bb532a462dbd545321757c8a5e700b51788",
+    "figures/dev_ce_versus_exposures.png": "4c91e6f090048dab63f4599c852cb7db52b1f9c29db825c8febc8053b2cbc59f",
+    "figures/dev_ce_versus_forward_work.pdf": "03790483e5c750af7afa95e83b7f3f8df749a6d3038a89c84e4c2feac7910bd6",
+    "figures/dev_ce_versus_forward_work.png": "3d3bf0aef0672f7e755a6069101617e4c7a7f98d4c9b12711983ad898f3ed03e",
+    "figures/m6_alpha_schedule.pdf": "1950a93c3d069b33d7abded5544709bf3118026bf8d2ea038a0a14a5f52c7e17",
+    "figures/m6_alpha_schedule.png": "9b49032f5fa48955a4301a83f96a29160869d78f5d24989f1bcff33b90928bb7",
+    "figures/routing_entropy.pdf": "34ec6df615bcac04568769271d669644236d2be5c7de7b14785dec4cd8930836",
+    "figures/routing_entropy.png": "d0cc68adbe5677d29d1ec1bd9770977ef21b5f8c92ea73870ec275d5b8b34ccb",
+    "findings.md": "49a2bd6de67d39bea9ae49dc3b34a0b4346e37711723c99ca894272b5cde8619",
+    "hypotheses.json": "7f2bb98d723e6cbb3aff60ebae70c4a6d15ea2656a0eb1331750c43709ce99c2",
+    "paired_comparisons.csv": "1abeb3b90230532f0f29ef8cbb9ab7e2e4dabd7d53805c615d6a61dd02a9b85a",
+    "results.csv": "96fd16397f92af3f8bb617c2f6972ee03a4252efb18445c3b91ceb1bb5ff2b72",
+    "routing_metrics.json": "995addfb960c1a697c14ed8d5a34b39741578414c4e4b1337adcb5ba295621aa"
+  },
+  "figures": [
+    "dev_ce_versus_exposures",
+    "dev_ce_versus_forward_work",
+    "m6_alpha_schedule",
+    "routing_entropy"
+  ],
+  "split": "dev",
+  "matrix_complete": true
+}
