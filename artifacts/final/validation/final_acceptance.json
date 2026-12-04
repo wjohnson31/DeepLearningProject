@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "date": "2026-12-04",
+  "scope": "Completed experimental evidence and report-facing project closeout under the user scope",
+  "report_evidence_ready": true,
+  "manuscript_written": false,
+  "submitted": false,
+  "planned_runs": 18,
+  "completed_steps_per_run": 5000,
+  "frozen_test_checkpoint_roles": 36,
+  "frozen_training_source_sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "training_data_checkpoints_test_scores_changed": false,
+  "release": "artifacts/final/evidence/release_v2",
+  "release_manifest_sha256": "f746e2b8a478394c08552ea7d3ab37ec9cf6fd82bd745589a18e3416ee4a8336",
+  "report_figures": [
+    "quality_cost_teaser",
+    "architecture",
+    "learning_curves",
+    "routing_analysis"
+  ],
+  "recommended_main_figure_count": 4,
+  "report_check": {
+    "status": "passed",
+    "release": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\artifacts\\final\\evidence\\release_v2",
+    "manifest_files": 134,
+    "recommended_main_figures": 4,
+    "training_or_test_scoring_performed": false,
+    "report_evidence_ready": true,
+    "manuscript_written": false
+  },
+  "input_reconciliation": {
+    "matrix_runs": 18,
+    "completed_steps_per_run": 5000,
+    "matched_frozen_test_roles": 36,
+    "benchmark_models": 5,
+    "frozen_training_source_unchanged": true
+  },
+  "local_tests": {
+    "tests": 81,
+    "passed": 80,
+    "skipped": [
+      {
+        "test": "tests.test_moe.test_cuda_fp16_experts_preserve_fp32_routing",
+        "reason": "CUDA validation runs in Colab"
+      }
+    ],
+    "failures": 0,
+    "errors": 0,
+    "seconds": 95.601,
+    "record": "artifacts/final/validation/report_closeout_tests.xml"
+  },
+  "reproduction": {
+    "status": "passed",
+    "artifacts_matched": 15,
+    "record": "artifacts/final/validation/report_reproduction.json"
+  },
+  "latex_assets": {
+    "status": "passed",
+    "compiler": "pdfTeX / TeX Live 2024",
+    "scope": "Compilation of all seven table fragments and inclusion of the four vector PDF figures in a verification document; not an ICLR manuscript",
+    "preview_pdf": "output/final_report_assets_preview.pdf",
+    "preview_sha256": "4d440145f83a5db2b8e994105df00b030b54f1ff459c1e62c852556cde6c1485",
+    "pages": 6
+  },
+  "full_handoff_portability": {
+    "archive": "handoff/final_person2_handoff (1).zip",
+    "verified_payload_files": 1355,
+    "fresh_complete_validator": "passed",
+    "dev_and_test_artifacts_regenerated": {
+      "test": {
+        "results.csv": true,
+        "paired_comparisons.csv": true,
+        "hypotheses.json": true
+      },
+      "dev": {
+        "results.csv": true,
+        "paired_comparisons.csv": true,
+        "hypotheses.json": true
+      }
+    },
+    "small_cpu_dev_portability": "passed"
+  },
+  "required_result_deliverables_deferred": [],
+  "optional_engineering_work": "docs/deferred_work.md",
+  "remaining_report_work": [
+    "Write and edit manuscript sections",
+    "Add final captions and consistent in-text citations/references",
+    "Include both authors and actual writing contributions",
+    "Compile ICLR PDF; check 6-8 main-text pages and <=300-word abstract",
+    "Submit group report"
+  ]
+}

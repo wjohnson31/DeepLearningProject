@@ -1,0 +1,29 @@
+{
+  "scope": "One separate profiler-instrumented copied optimizer update per model",
+  "models": [
+    {
+      "run_id": "D1_seed0",
+      "selected_event_counts": {
+        "aten::linear": 68,
+        "aten::topk": 0,
+        "aten::nonzero": 0,
+        "aten::index": 0,
+        "aten::index_add_": 0,
+        "cudaLaunchKernel": 640
+      }
+    },
+    {
+      "run_id": "M1_seed0",
+      "selected_event_counts": {
+        "aten::linear": 120,
+        "aten::topk": 4,
+        "aten::nonzero": 16,
+        "aten::index": 16,
+        "aten::index_add_": 32,
+        "cudaLaunchKernel": 1546
+      }
+    }
+  ],
+  "interpretation": "M1 exhibits additional router/indexing operations, more linear calls and more CUDA launches. These are consistent with implementation overhead, but are not an isolated causal attribution of the clean timing gap.",
+  "duration_limit": "Inclusive CPU ranges and overlapping GPU events must not be added as a wall-clock decomposition. Use clean repeated benchmarks for speed claims."
+}

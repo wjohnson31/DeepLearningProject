@@ -240,7 +240,7 @@ def hypotheses(registry, plan, split, pairs, missing):
     items.append({"id": "H3", "question": "schedule", "split": split, "policy": "endpoint",
                   "versus_m1": h3_m1, "versus_m5": h3_m5,
                   "interpretation": " ".join((_quality_text("M6", "M1", h3_m1), _quality_text("M6", "M5", h3_m5),
-                                              "Beating only the strong fixed coefficient does not establish a schedule advantage."))})
+                                              "Beating only the weak fixed coefficient does not establish a schedule advantage."))})
     return {"schema_version": 1, "split": split, "primary_policy": "endpoint",
             "secondary_policy": "best_dev", "matrix_complete": not missing, "missing_runs": missing,
             "automatic_scope_reduction": False, "hypotheses": items,
@@ -301,17 +301,24 @@ def save_figures(registry, output):
     if not complete:
         return []
     written = []
+    curve_rows = []
     figure, axis = plt.subplots(figsize=(8, 4.8), layout="constrained")
     for model in CORE_MODELS:
         rows = [row for row in complete if row["model_id"] == model]
         if not rows:
             continue
         curve = _mean_curve(rows)
-        axis.plot([point["token_exposures"] / 1e6 for point in curve], [point["mean_ce"] for point in curve],
-                  label=f"{model} mean (n={curve[-1]['n']})", linewidth=1.4)
+        x = [point["token_exposures"] / 1e6 for point in curve]
+        means = [point["mean_ce"] for point in curve]
+        line, = axis.plot(x, means, label=f"{model} mean (n={curve[-1]['n']})", linewidth=1.4)
+        if all(point["sample_sd_ce"] is not None for point in curve):
+            axis.fill_between(x, [point["mean_ce"] - point["sample_sd_ce"] for point in curve],
+                              [point["mean_ce"] + point["sample_sd_ce"] for point in curve],
+                              color=line.get_color(), alpha=.16, linewidth=0)
+        curve_rows.extend({"model_id": model, **point} for point in curve)
     axis.set(xlabel="Target-token exposures (millions)", ylabel="Development CE (nats/token)")
     axis.grid(alpha=.25)
-    axis.legend(fontsize=8)
+    axis.legend(fontsize=8, title="Bands: sample SD across seeds", title_fontsize=8)
     _save_figure(figure, output / "dev_ce_versus_exposures")
     written.append("dev_ce_versus_exposures")
     figure, axis = plt.subplots(figsize=(8, 4.8), layout="constrained")
@@ -321,12 +328,16 @@ def save_figures(registry, output):
             continue
         curve = _mean_curve(rows)
         flops = rows[0]["forward_matmul_flops_per_token"]
-        axis.plot([point["token_exposures"] * flops / 1e12 for point in curve], [point["mean_ce"] for point in curve],
-                  label=model, linewidth=1.4)
+        x = [point["token_exposures"] * flops / 1e12 for point in curve]
+        line, = axis.plot(x, [point["mean_ce"] for point in curve], label=model, linewidth=1.4)
+        if all(point["sample_sd_ce"] is not None for point in curve):
+            axis.fill_between(x, [point["mean_ce"] - point["sample_sd_ce"] for point in curve],
+                              [point["mean_ce"] + point["sample_sd_ce"] for point in curve],
+                              color=line.get_color(), alpha=.16, linewidth=0)
     axis.set(xlabel="Estimated forward matmul work (exposures x FLOPs/token, tera)",
              ylabel="Development CE (nats/token)")
     axis.grid(alpha=.25)
-    axis.legend(fontsize=8)
+    axis.legend(fontsize=8, title="Bands: sample SD across seeds", title_fontsize=8)
     _save_figure(figure, output / "dev_ce_versus_forward_work")
     written.append("dev_ce_versus_forward_work")
     schedule = [point for point in alpha_schedule() if point["completed_step"] % 50 == 0 or point["completed_step"] in (1, 2500, 5000)]
@@ -352,6 +363,7 @@ def save_figures(registry, output):
             axis.legend(fontsize=6, ncol=2)
     _save_figure(figure, output / "routing_entropy")
     written.append("routing_entropy")
+    write_csv(output / "learning_curves.csv", curve_rows)
     return written
 
 
@@ -367,7 +379,7 @@ def check_logged_alpha(logs, total_steps=5000):
     return {"rows": len(gaps), "max_abs_error": max(gaps) if gaps else None}
 
 
-def analyze(registry, plan, split, output, logs=None, allow_partial=False):
+def analyze(registry, plan, split, output, logs=None, allow_partial=False, make_figures=True):
     output = Path(output)
     if output.exists() and any(output.iterdir()):
         raise FileExistsError(f"Analysis output already exists: {output}")
@@ -401,7 +413,7 @@ def analyze(registry, plan, split, output, logs=None, allow_partial=False):
         flat_pairs.append(exported)
     write_csv(output / "paired_comparisons.csv", flat_pairs)
     (output / "findings.md").write_text(findings_markdown(summary), encoding="utf-8")
-    figures = save_figures(registry, output / "figures") if split == "dev" else []
+    figures = save_figures(registry, output / "figures") if split == "dev" and make_figures else []
     manifest = {path.relative_to(output).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
                 for path in sorted(output.rglob("*")) if path.is_file() and path.name != "artifact_manifest.json"}
     write_json(output / "artifact_manifest.json", {"files": manifest, "figures": figures, "split": split,

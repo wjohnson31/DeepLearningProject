@@ -1,0 +1,29 @@
+{
+  "training_environment": {
+    "python": "3.13.16",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "training_steps": 5000,
+  "target_exposures_per_run": 20480000,
+  "target_tokens_per_evaluation": 200064,
+  "primary_checkpoint": "endpoint",
+  "secondary_checkpoint": "best_dev",
+  "test_freeze": "inputs/evaluation_freeze.json",
+  "schedule_log_verification": {
+    "rows": 15000,
+    "max_abs_error": 0.0
+  },
+  "frozen_training_source": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+  "regenerate_command": "python scripts/prepare_final_report.py --output artifacts/final/evidence/release_v3",
+  "source_records": "inputs/ contains frozen protocol, registry, configurations, raw test and profiling records; large data/checkpoints remain in the existing verified handoff"
+}

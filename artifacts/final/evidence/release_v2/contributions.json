@@ -1,0 +1,32 @@
+{
+  "people": [
+    {
+      "name": "Karan",
+      "work": [
+        "Dense baseline, data preparation and frozen protocol; guarded evaluation and Part A workflow",
+        "Nine assigned final runs and 18 development checkpoint reproductions",
+        "Report closeout: aggregate tables, four report figures, evidence reconciliation and documentation"
+      ],
+      "evidence": [
+        "artifacts/final/person1/",
+        "artifacts/final/validation/person1_acceptance.json",
+        "scripts/prepare_final_report.py"
+      ]
+    },
+    {
+      "name": "William",
+      "work": [
+        "MoE routing/balancing implementation and architecture variants",
+        "Remaining nine final runs; statistical/routing analysis, CUDA benchmarks and profiler traces",
+        "Frozen held-out test scoring, fixed-prompt/window analysis and initial final evidence export"
+      ],
+      "evidence": [
+        "artifacts/final/person2/",
+        "artifacts/final/evidence/test/",
+        "artifacts/final/evidence/profiling/",
+        "artifacts/final/evidence/qualitative/"
+      ]
+    }
+  ],
+  "manuscript_writing": "William is assigned sections 1 (Abstract), 2 (Introduction), 3 (Problem Formulation + Related Work), and 7 (Conclusion). Completion and remaining section ownership are not recorded here."
+}

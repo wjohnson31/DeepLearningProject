@@ -6,7 +6,22 @@ Prepared November 28, 2026. This is the execution plan for the project work betw
 
 **Report writing is separate.** After both implementation blocks, both authors will divide the actual report. This roadmap produces the code, experiments, figures, tables, reproducibility records, and technical findings needed to write it. William is responsible for finishing the project evidence, not for writing or submitting the entire report.
 
-**Current Part A status:** implementation and experimental acceptance passed after the Colab return was imported locally. All nine Person 1 cells completed 5,000 updates on T4/FP16; all 18 endpoint/best dev evaluations reproduced exactly, and all 65 Colab tests passed. The full 18-cell scope is retained, with William's nine cells still queued. Read [the Part A findings](artifacts/final/person1/findings.md), [the final handoff guide](docs/final_handoff.md), and the machine-readable completion/acceptance records before continuing. No real test inference has occurred. Part B's analysis code remains William's work. The task lists below retain the implementation contract; use these acceptance records to determine completed execution rather than rerunning Part A.
+**Current report status, December 4, 2026:** all 18 cells completed 5,000 updates,
+all 36 frozen checkpoint roles have held-out test results, and the CUDA cost and
+qualitative studies are complete. The report closeout supplies the intended
+statistics, four focused report figures, tables, routing/cost interpretations,
+contributions and reproducibility records in `artifacts/final/evidence/release_v2/`.
+Use [the report guide](docs/report_readiness.md) and
+`artifacts/final/validation/final_acceptance.json` for the current state.
+
+The checklists below preserve the original implementation contract; unchecked
+boxes are not a live experiment-status registry. At the user's direction, this
+closeout completes intended report results while deferring general validator
+hardening, production refactoring and a redundant full-project ZIP rebuild to
+[optional codebase work](docs/deferred_work.md). The supplied full handoff was
+already independently extracted and checked; current writing assets have a
+compact report packet. Report writing, typesetting and submission remain shared
+work to perform after this evidence preparation.
 
 ## 1 Sources and starting position
 

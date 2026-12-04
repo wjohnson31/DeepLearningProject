@@ -1,0 +1,48 @@
+{
+  "status": "ready_for_manuscript",
+  "recommended_main_figures": [
+    "quality_cost_teaser",
+    "architecture",
+    "learning_curves",
+    "routing_analysis"
+  ],
+  "figure_budget": "Four substantive figures for a 6-8 page report; combine or reduce in typesetting as needed",
+  "main_tables": [
+    "tables/main_results.tex",
+    "tables/architecture_ablation.tex",
+    "tables/qualitative_examples.tex"
+  ],
+  "supporting_tables": [
+    "tables/paired_test_effects.tex",
+    "tables/qualitative_windows.tex",
+    "tables/data_splits.tex",
+    "tables/contributions.tex"
+  ],
+  "required_report_sections": {
+    "abstract": "findings.md; write abstract after results",
+    "introduction_teaser": "figures/quality_cost_teaser.pdf",
+    "problem_related_work": "writing_reference/report_readiness.md and midterm_references.bib",
+    "method": "figures/architecture.pdf; inputs/resolved_configs; writing_reference/final_protocol.md",
+    "data": "data_summary.json; data_token_frequencies.csv; tables/data_splits.tex",
+    "results": "aggregate_results.csv; main/ablation/paired/qualitative tables; four report figures",
+    "hypotheses": "report_outcomes.json; findings.md; comparisons.json",
+    "limitations_future_work": "findings.md",
+    "contributions": "contributions.json; tables/contributions.tex",
+    "references": "writing_reference/midterm_references.bib"
+  },
+  "remaining_manuscript_tasks": [
+    "Write the report and abstract",
+    "Choose final excerpts and captions",
+    "Cite sources in text and bibliography consistently",
+    "Compile ICLR PDF, check 6-8 main-text pages and <=300-word abstract",
+    "Add both authors and contributions; submit as a group"
+  ],
+  "deferred_code_work": "writing_reference/deferred_work.md",
+  "input_reconciliation": {
+    "matrix_runs": 18,
+    "completed_steps_per_run": 5000,
+    "matched_frozen_test_roles": 36,
+    "benchmark_models": 5,
+    "frozen_training_source_unchanged": true
+  }
+}

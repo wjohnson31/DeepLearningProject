@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "compiler": "pdfTeX / TeX Live 2024",
+  "scope": "Compilation of all seven table fragments and inclusion of the four vector PDF figures in a verification document; not an ICLR manuscript",
+  "preview_pdf": "output/final_report_assets_preview.pdf",
+  "preview_sha256": "4d440145f83a5db2b8e994105df00b030b54f1ff459c1e62c852556cde6c1485",
+  "pages": 6
+}

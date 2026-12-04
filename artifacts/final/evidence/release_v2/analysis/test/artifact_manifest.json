@@ -1,0 +1,13 @@
+{
+  "files": {
+    "alpha_schedule.json": "6b2de5d7333a7ac8ec66dbf57f8e64a082d19f0db4a47b2a5a93eb75f30c5c77",
+    "findings.md": "7fd20f342505b84ea564929ba1415bc926a934bb45397d0b8db0ac6ed2982750",
+    "hypotheses.json": "d8a2f1d30051920a7a1bd2e16c73ea41d432d7b4e7cf74a62124cee5d7db0158",
+    "paired_comparisons.csv": "926d54c3be390a6aecd9095e183186119dbd24543661a5e5df19c1b117b73f1e",
+    "results.csv": "fd03b515bd61f3df58fec721d84b2c178b11035e22f1759c2fbc77e2df9116d2",
+    "routing_metrics.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f"
+  },
+  "figures": [],
+  "split": "test",
+  "matrix_complete": true
+}

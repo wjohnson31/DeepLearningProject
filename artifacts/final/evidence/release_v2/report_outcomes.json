@@ -1,0 +1,683 @@
+{
+  "H1": {
+    "quality_prediction": "supported in all three seeds on development and test",
+    "test_mean_ce_difference": -0.04968268837240316,
+    "test_mean_paired_relative_ppl_change_percent": -4.844154764883047
+  },
+  "H2": {
+    "quality_prediction": "supported in all three seeds",
+    "utilization_prediction": "higher assignment entropy with balancing",
+    "neglect_prediction": "not demonstrated: no inactive experts or persistent neglect in either control",
+    "test_mean_ce_difference": -0.015021740487705474
+  },
+  "H3": {
+    "held_out_direction_against_both_fixed_settings": true,
+    "robust_schedule_advantage": "not established; tiny test improvement over M1 reverses direction on development",
+    "test_mean_ce_difference_vs_M1": -0.0004851234876973957,
+    "dev_mean_ce_difference_vs_M1": 0.0005198661949008532
+  },
+  "routing": {
+    "persistent_neglect_events": [],
+    "any_inactive_experts": false,
+    "snapshot_steps": [
+      200,
+      2500,
+      5000
+    ],
+    "snapshots": [
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "normalized_entropy",
+        "mean": 0.9955125746995345,
+        "sample_sd": 0.0043255825819643,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "max_share",
+        "mean": 0.2775478513542333,
+        "sample_sd": 0.01902088912177599,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "normalized_entropy",
+        "mean": 0.9981060603302425,
+        "sample_sd": 0.0013211428191159393,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "max_share",
+        "mean": 0.2740023192578375,
+        "sample_sd": 0.008981046423206525,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "normalized_entropy",
+        "mean": 0.9978365966752133,
+        "sample_sd": 0.0017102518503104745,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "max_share",
+        "mean": 0.2736557634890169,
+        "sample_sd": 0.011538580321901637,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "normalized_entropy",
+        "mean": 0.7388896813376377,
+        "sample_sd": 0.03301984653929396,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "max_share",
+        "mean": 0.6200915706973769,
+        "sample_sd": 0.03306321264486138,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "normalized_entropy",
+        "mean": 0.9278077478042436,
+        "sample_sd": 0.008183020427768785,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "max_share",
+        "mean": 0.4218200175943698,
+        "sample_sd": 0.003514095966017762,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "normalized_entropy",
+        "mean": 0.8622891980416972,
+        "sample_sd": 0.14710418423024946,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "max_share",
+        "mean": 0.46473795052249944,
+        "sample_sd": 0.09553075763019933,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "normalized_entropy",
+        "mean": 0.8945372210702515,
+        "sample_sd": 0.1167687649304009,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "max_share",
+        "mean": 0.4093473421838345,
+        "sample_sd": 0.13431463822267453,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "normalized_entropy",
+        "mean": 0.9582016228619283,
+        "sample_sd": 0.021786421611799573,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "max_share",
+        "mean": 0.347412161441672,
+        "sample_sd": 0.039275048460086365,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "normalized_entropy",
+        "mean": 0.9679181937357567,
+        "sample_sd": 0.0237897375802368,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "max_share",
+        "mean": 0.35926003678822777,
+        "sample_sd": 0.05484817991811515,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "normalized_entropy",
+        "mean": 0.994425749927167,
+        "sample_sd": 0.006606917041206362,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "max_share",
+        "mean": 0.275605139688633,
+        "sample_sd": 0.02036393354447714,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 200,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "normalized_entropy",
+        "mean": 0.9893747417190553,
+        "sample_sd": 0.008026577374510435,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "max_share",
+        "mean": 0.2917932928129665,
+        "sample_sd": 0.01172080619220832,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 2500,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "normalized_entropy",
+        "mean": 0.988840044997311,
+        "sample_sd": 0.008357728589987658,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "max_share",
+        "mean": 0.293577721795692,
+        "sample_sd": 0.016028211495535325,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_2",
+        "step": 5000,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "normalized_entropy",
+        "mean": 0.9838119002052695,
+        "sample_sd": 0.00959957473711592,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "max_share",
+        "mean": 0.3216687326722116,
+        "sample_sd": 0.04286437580522761,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "normalized_entropy",
+        "mean": 0.9946234331177206,
+        "sample_sd": 0.004795731937257748,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "max_share",
+        "mean": 0.28819777671145236,
+        "sample_sd": 0.025005043482594726,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "normalized_entropy",
+        "mean": 0.994889963548066,
+        "sample_sd": 0.005120682594869779,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "max_share",
+        "mean": 0.28747134250373213,
+        "sample_sd": 0.028213293290154363,
+        "n": 3
+      },
+      {
+        "model_id": "M1",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "normalized_entropy",
+        "mean": 0.8972713399598232,
+        "sample_sd": 0.08785399427445147,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "max_share",
+        "mean": 0.42101027671145236,
+        "sample_sd": 0.11662241209817738,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "normalized_entropy",
+        "mean": 0.9200741340638464,
+        "sample_sd": 0.04598703411452213,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "max_share",
+        "mean": 0.4078344929622521,
+        "sample_sd": 0.05744866763833285,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "normalized_entropy",
+        "mean": 0.9204584077682275,
+        "sample_sd": 0.0471525529955228,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "max_share",
+        "mean": 0.40245288174450844,
+        "sample_sd": 0.05291769614923087,
+        "n": 3
+      },
+      {
+        "model_id": "M4",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "normalized_entropy",
+        "mean": 0.9579004800439329,
+        "sample_sd": 0.03318317181012455,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "max_share",
+        "mean": 0.3660828534868842,
+        "sample_sd": 0.06389367980855021,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "normalized_entropy",
+        "mean": 0.9376500785477097,
+        "sample_sd": 0.06994764803201169,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "max_share",
+        "mean": 0.3668676023672425,
+        "sample_sd": 0.03246375631342987,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "normalized_entropy",
+        "mean": 0.9383989042343127,
+        "sample_sd": 0.07095986481509552,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "max_share",
+        "mean": 0.36618615376412883,
+        "sample_sd": 0.03756360150974735,
+        "n": 3
+      },
+      {
+        "model_id": "M5",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "normalized_entropy",
+        "mean": 0.9889820933400214,
+        "sample_sd": 0.00346743647278456,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "max_share",
+        "mean": 0.3082380304969077,
+        "sample_sd": 0.03244038036878692,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 200,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "normalized_entropy",
+        "mean": 0.9915269004883264,
+        "sample_sd": 0.007335500541251025,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "max_share",
+        "mean": 0.2929229313286415,
+        "sample_sd": 0.034534478827139795,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 2500,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "normalized_entropy",
+        "mean": 0.9920841574398581,
+        "sample_sd": 0.00770050311172349,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "max_share",
+        "mean": 0.2962202095329495,
+        "sample_sd": 0.037184623271439655,
+        "n": 3
+      },
+      {
+        "model_id": "M6",
+        "layer": "layer_4",
+        "step": 5000,
+        "metric": "inactive_experts",
+        "mean": 0,
+        "sample_sd": 0.0,
+        "n": 3
+      }
+    ]
+  },
+  "cost": {
+    "M1_to_D1_latency_ratio": 2.0088572280155783,
+    "M1_to_D1_allocated_memory_ratio": 1.1759406564865733
+  },
+  "all_best_dev_checkpoints_at_endpoint": true
+}

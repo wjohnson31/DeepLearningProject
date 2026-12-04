@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "fresh_output": "tmp\\report_reproduction_20261204T054403Z",
+  "numerical_artifacts_reproduced": {
+    "results.csv": true,
+    "test_results.csv": true,
+    "aggregate_results.csv": true,
+    "tables/main_results.csv": true,
+    "tables/architecture_ablation.csv": true,
+    "tables/paired_test_effects.csv": true,
+    "tables/qualitative_examples.csv": true,
+    "tables/qualitative_windows.csv": true,
+    "figures/learning_curves_source.csv": true,
+    "figures/routing_shares_source.csv": true,
+    "figures/routing_diagnostics_summary.csv": true,
+    "data_token_frequencies.csv": true,
+    "hypotheses.json": true,
+    "test_hypotheses.json": true,
+    "report_outcomes.json": true
+  },
+  "new_training_or_test_scoring": false
+}

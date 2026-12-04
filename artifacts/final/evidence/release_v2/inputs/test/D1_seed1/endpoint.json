@@ -1,0 +1,81 @@
+{
+  "ce": 2.5262956259270473,
+  "perplexity": 12.507089279790648,
+  "target_tokens": 200064,
+  "routing_counts": {},
+  "routing_metrics": {},
+  "step": 5000,
+  "seed": 1,
+  "checkpoint": "/content/drive/MyDrive/MoE_Final/final_v1/DeepLearningProject/runs/final/final_v1/core_seed1/D1/attempt_20261129T033513312501Z_735def/last.pt",
+  "checkpoint_sha256": "de9b1382355b0a10ed45e01b7d3f9d769339d44c625f5415059538f4cdef3eef",
+  "model_state_sha256": "c6888631d88d0140ee0a30abb5f77b7f7def7e718b5efd042b34547d4887eb27",
+  "config_sha256": "76d6946841d78adb9baa3bea1eb6d9d872ba4c9753a769c2e82e4cadd0cd14e7",
+  "model_id": "D1",
+  "data_identity": "6f7ac8da8f4244be8bd887febb9b5c652aba14501b2a24c9bdfa759f75405809",
+  "code_identity": {
+    "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+    "files": {
+      "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+      "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+      "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+      "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+      "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+      "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+      "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+      "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+      "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+      "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+      "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+      "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+      "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+      "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+      "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+    },
+    "git_commit": null
+  },
+  "evaluation_code_identity": {
+    "sha256": "0c6b3ccdebd2708f7fd3dcf619b13f14bae7de56c445e98f7bdeacc4337f3d63",
+    "files": {
+      "__init__.py": "3354abe5724e03634fb4444526388797cfa030ffff9f8795bbbc31e30d35fef0",
+      "checks.py": "6323030187eaf474345b647fc2eb871299d46f56848451ae622af9d860725817",
+      "config.py": "d701173d0bbd6471372a664b2318e4bf9d13ba448c9fa666d8583e4674d6a0d1",
+      "data.py": "65cddf8cde75a3936ef043e33b7305b3100cfd52939e431ebaa4c1224494a37d",
+      "evaluate.py": "fb1c9ab02df259cdcab0ee33870224674d2ef7b9d7a9b2518af6e77fc798e98d",
+      "evidence.py": "972aa3ff02efba7887c66013919ead08f7367069706697c6ef754841aae2cd04",
+      "experiment.py": "453de4e4ce54e4728dd056c7020daa21d0e260e0533b45ee3c17a2cfdf8cf480",
+      "handoff.py": "0364071db5bd0723dbc225f484f12f30708f11b0137fb6b98cb2e63ad6d92d62",
+      "model.py": "1c97d5fed4a5b2969b23e13fdb78757f1cf458827231919c35024ca9a6cab2c5",
+      "plotting.py": "322ea03c62a6c5cd1a776c9ce3bead595fd6485d662d7961578c4666dbabbfef",
+      "prepare_data.py": "cea7a4f06a13b42350d4a797e706f625b8b0bb4750bc9b2ef93a20dbe9184061",
+      "routing_stats.py": "8add2acf92907f81e7536025bd556b29cfc93a98d5f2b44d655faca829ed097c",
+      "runtime.py": "9b56866da34d40aa004295f9edbe9d140ec4153dd6b141500c62f39e4b2a1848",
+      "schedules.py": "5770b4a7f0f5a1a7ab8c989be902f5ba034add97bb6db7a766be0806579b986b",
+      "train.py": "3a2b2689a469ad723b7096080751192f449ac7fb0d0bca4137be48eaf60bd515"
+    },
+    "git_commit": null
+  },
+  "precision": "fp16",
+  "device": "cuda",
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "device_name": "Tesla T4",
+    "precision": "fp16",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "tokenizers": "0.23.3",
+      "requests": "2.32.4",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.0"
+    }
+  },
+  "split": "test",
+  "role": "endpoint",
+  "run_id": "D1_seed1",
+  "windows": 1563,
+  "batch_size": 16,
+  "freeze_manifest_sha256": "3c2b6171e1bac5503b1607000bcea99517a0d441b2d0c999e92496a5ccd29616",
+  "protocol_id": "final_v1"
+}

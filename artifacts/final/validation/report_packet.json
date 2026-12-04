@@ -1,0 +1,9 @@
+{
+  "path": "C:\\Users\\kjait\\Desktop\\Projects\\DeepLearningProject\\output\\final_report_packet.zip",
+  "files": 140,
+  "sha256": "3167c76091c6d8c3ffd707c94653f7d011cabde8d53a01209db7f7d490f9a0f6",
+  "bytes": 1950134,
+  "status": "passed",
+  "crc_and_all_payload_sha256": "passed",
+  "writing_packet_excludes_large_inputs_and_checkpoints": true
+}

@@ -1,0 +1,6 @@
+{
+  "quality_cost_teaser": "Endpoint test perplexity: mean +/- sample SD across three seeds. Cost: seed-0 T4/FP16 checkpoints, 20 warmup and 3x100 timed optimizer updates. Allocated CUDA memory and latency normalized to D1; lower is better.",
+  "architecture": "Four-block causal decoder with MoE FFNs in blocks 2 and 4; selected gates retain full-softmax probabilities. Auxiliary objectives are averaged across MoE layers. M4 retains z-loss, while M6 changes balancing strength over updates.",
+  "learning_curves": "Full development evaluations against exposures (left); updates 3000-5000 against accumulated estimated forward matmul work (right) make small differences and seed spread visible. Full curves for both axes are in learning_curves_source.csv. Lines/bands: mean/sample SD across three seeds. Forward work excludes backward, dispatch/indexing and other non-matmul costs; it is not measured runtime.",
+  "routing_analysis": "Top: seed-0 assignment-share illustrations at updates 200,2500,5000; expert indices are local and do not imply shared semantics across runs. Bottom: full-evaluation assignment entropy mean +/- sample SD across all three seeds. No inactive experts/persistent neglect were observed; source tables include maximum share and per-expert trajectories."
+}

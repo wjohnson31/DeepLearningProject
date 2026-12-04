@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "split": "test",
+  "primary_policy": "endpoint",
+  "secondary_policy": "best_dev",
+  "matrix_complete": true,
+  "missing_runs": [],
+  "automatic_scope_reduction": false,
+  "hypotheses": [
+    {
+      "id": "H1",
+      "question": "conditional capacity",
+      "split": "test",
+      "policy": "endpoint",
+      "quality": {
+        "first": "M1",
+        "second": "D1",
+        "split": "test",
+        "policy": "endpoint",
+        "declared_seeds": [
+          0,
+          1,
+          2
+        ],
+        "paired_seeds": [
+          0,
+          1,
+          2
+        ],
+        "missing_seeds": [],
+        "n": 3,
+        "negative_ce_difference_means": "M1 has lower CE than D1",
+        "per_seed": [
+          {
+            "seed": 0,
+            "first_ce": 2.467676126110348,
+            "second_ce": 2.526645125903461,
+            "ce_difference": -0.058968999793112875,
+            "first_perplexity": 11.795004874293127,
+            "second_perplexity": 12.511461271159874,
+            "perplexity_difference": -0.7164563968667466,
+            "relative_perplexity_change": -0.05726400628504104
+          },
+          {
+            "seed": 1,
+            "first_ce": 2.485828298372255,
+            "second_ce": 2.5262956259270473,
+            "ce_difference": -0.04046732755479221,
+            "first_perplexity": 12.011064881193859,
+            "second_perplexity": 12.507089279790648,
+            "perplexity_difference": -0.4960243985967896,
+            "relative_perplexity_change": -0.03965945932746171
+          },
+          {
+            "seed": 2,
+            "first_ce": 2.4701750969474925,
+            "second_ce": 2.519786834716797,
+            "ce_difference": -0.04961173776930439,
+            "first_perplexity": 11.824517107244406,
+            "second_perplexity": 12.425947600604095,
+            "perplexity_difference": -0.6014304933596897,
+            "relative_perplexity_change": -0.04840117733398866
+          }
+        ],
+        "mean_ce_difference": -0.04968268837240316,
+        "sample_sd_ce_difference": 0.009251040179062107,
+        "mean_perplexity_first": 11.876862287577131,
+        "sample_sd_perplexity_first": 0.11715585804190555,
+        "mean_perplexity_second": 12.481499383851538,
+        "sample_sd_perplexity_second": 0.048158893712494925,
+        "mean_perplexity_difference": -0.6046370962744086,
+        "per_seed_relative_perplexity_change": [
+          -0.05726400628504104,
+          -0.03965945932746171,
+          -0.04840117733398866
+        ],
+        "replicated": true,
+        "single_seed_only": false
+      },
+      "interpretation": "M1 minus D1 endpoint CE mean -0.049683 across 3 seed(s) (sample SD 0.009251). Negative means M1 has lower CE.",
+      "cost_note": "Quality and wall-clock time are separate. Analytical forward FLOPs are not measured speed."
+    },
+    {
+      "id": "H2",
+      "question": "balancing",
+      "split": "test",
+      "policy": "endpoint",
+      "quality": {
+        "first": "M1",
+        "second": "M4",
+        "split": "test",
+        "policy": "endpoint",
+        "declared_seeds": [
+          0,
+          1,
+          2
+        ],
+        "paired_seeds": [
+          0,
+          1,
+          2
+        ],
+        "missing_seeds": [],
+        "n": 3,
+        "negative_ce_difference_means": "M1 has lower CE than M4",
+        "per_seed": [
+          {
+            "seed": 0,
+            "first_ce": 2.467676126110348,
+            "second_ce": 2.4787177246347576,
+            "ce_difference": -0.011041598524409668,
+            "first_perplexity": 11.795004874293127,
+            "second_perplexity": 11.92596224155479,
+            "perplexity_difference": -0.1309573672616633,
+            "relative_perplexity_change": -0.010980863817039081
+          },
+          {
+            "seed": 1,
+            "first_ce": 2.485828298372255,
+            "second_ce": 2.507779545457563,
+            "ce_difference": -0.021951247085307823,
+            "first_perplexity": 12.011064881193859,
+            "second_perplexity": 12.277637834450351,
+            "perplexity_difference": -0.26657295325649244,
+            "relative_perplexity_change": -0.021712071723479574
+          },
+          {
+            "seed": 2,
+            "first_ce": 2.4701750969474925,
+            "second_ce": 2.4822474728008914,
+            "ce_difference": -0.012072375853398931,
+            "first_perplexity": 11.824517107244406,
+            "second_perplexity": 11.968132265905911,
+            "perplexity_difference": -0.14361515866150576,
+            "relative_perplexity_change": -0.011999797083679289
+          }
+        ],
+        "mean_ce_difference": -0.015021740487705474,
+        "sample_sd_ce_difference": 0.006023219383365546,
+        "mean_perplexity_first": 11.876862287577131,
+        "sample_sd_perplexity_first": 0.11715585804190555,
+        "mean_perplexity_second": 12.05724411397035,
+        "sample_sd_perplexity_second": 0.1920276588377461,
+        "mean_perplexity_difference": -0.1803818263932205,
+        "per_seed_relative_perplexity_change": [
+          -0.010980863817039081,
+          -0.021712071723479574,
+          -0.011999797083679289
+        ],
+        "replicated": true,
+        "single_seed_only": false
+      },
+      "routing_separate": true,
+      "interpretation": "M1 minus M4 endpoint CE mean -0.015022 across 3 seed(s) (sample SD 0.006023). Negative means M1 has lower CE."
+    },
+    {
+      "id": "H3",
+      "question": "schedule",
+      "split": "test",
+      "policy": "endpoint",
+      "versus_m1": {
+        "first": "M6",
+        "second": "M1",
+        "split": "test",
+        "policy": "endpoint",
+        "declared_seeds": [
+          0,
+          1,
+          2
+        ],
+        "paired_seeds": [
+          0,
+          1,
+          2
+        ],
+        "missing_seeds": [],
+        "n": 3,
+        "negative_ce_difference_means": "M6 has lower CE than M1",
+        "per_seed": [
+          {
+            "seed": 0,
+            "first_ce": 2.4664288238310617,
+            "second_ce": 2.467676126110348,
+            "ce_difference": -0.0012473022792862665,
+            "first_perplexity": 11.780302109131645,
+            "second_perplexity": 11.795004874293127,
+            "perplexity_difference": -0.01470276516148239,
+            "relative_perplexity_change": -0.0012465247211153462
+          },
+          {
+            "seed": 1,
+            "first_ce": 2.4857359207065457,
+            "second_ce": 2.485828298372255,
+            "ce_difference": -9.237766570935335e-05,
+            "first_perplexity": 12.009955378304882,
+            "second_perplexity": 12.011064881193859,
+            "perplexity_difference": -0.001109502888976266,
+            "relative_perplexity_change": -9.237339902421584e-05
+          },
+          {
+            "seed": 2,
+            "first_ce": 2.470059406429396,
+            "second_ce": 2.4701750969474925,
+            "ce_difference": -0.00011569051809656727,
+            "first_perplexity": 11.823149201862392,
+            "second_perplexity": 11.824517107244406,
+            "perplexity_difference": -0.001367905382013035,
+            "relative_perplexity_change": -0.0001156838262067357
+          }
+        ],
+        "mean_ce_difference": -0.0004851234876973957,
+        "sample_sd_ce_difference": 0.0006601691109348501,
+        "mean_perplexity_first": 11.87113556309964,
+        "sample_sd_perplexity_first": 0.12211541327401121,
+        "mean_perplexity_second": 11.876862287577131,
+        "sample_sd_perplexity_second": 0.11715585804190555,
+        "mean_perplexity_difference": -0.0057267244774905635,
+        "per_seed_relative_perplexity_change": [
+          -0.0012465247211153462,
+          -9.237339902421584e-05,
+          -0.0001156838262067357
+        ],
+        "replicated": true,
+        "single_seed_only": false
+      },
+      "versus_m5": {
+        "first": "M6",
+        "second": "M5",
+        "split": "test",
+        "policy": "endpoint",
+        "declared_seeds": [
+          0,
+          1,
+          2
+        ],
+        "paired_seeds": [
+          0,
+          1,
+          2
+        ],
+        "missing_seeds": [],
+        "n": 3,
+        "negative_ce_difference_means": "M6 has lower CE than M5",
+        "per_seed": [
+          {
+            "seed": 0,
+            "first_ce": 2.4664288238310617,
+            "second_ce": 2.4837421666180104,
+            "ce_difference": -0.017313342786948738,
+            "first_perplexity": 11.780302109131645,
+            "second_perplexity": 11.986034334929231,
+            "perplexity_difference": -0.2057322257975862,
+            "relative_perplexity_change": -0.01716432808790222
+          },
+          {
+            "seed": 1,
+            "first_ce": 2.4857359207065457,
+            "second_ce": 2.4956951849138744,
+            "ce_difference": -0.009959264207328733,
+            "first_perplexity": 12.009955378304882,
+            "second_perplexity": 12.130163294648648,
+            "perplexity_difference": -0.12020791634376593,
+            "relative_perplexity_change": -0.009909834964612303
+          },
+          {
+            "seed": 2,
+            "first_ce": 2.470059406429396,
+            "second_ce": 2.4790453285417415,
+            "ce_difference": -0.008985922112345612,
+            "first_perplexity": 11.823149201862392,
+            "second_perplexity": 11.92986987342245,
+            "perplexity_difference": -0.10672067156005838,
+            "relative_perplexity_change": -0.008945669373796972
+          }
+        ],
+        "mean_ce_difference": -0.01208617636887436,
+        "sample_sd_ce_difference": 0.0045529441332120375,
+        "mean_perplexity_first": 11.87113556309964,
+        "sample_sd_perplexity_first": 0.12211541327401121,
+        "mean_perplexity_second": 12.015355834333443,
+        "sample_sd_perplexity_second": 0.10331590580402972,
+        "mean_perplexity_difference": -0.14422027123380352,
+        "per_seed_relative_perplexity_change": [
+          -0.01716432808790222,
+          -0.009909834964612303,
+          -0.008945669373796972
+        ],
+        "replicated": true,
+        "single_seed_only": false
+      },
+      "interpretation": "M6 minus M1 endpoint CE mean -0.000485 across 3 seed(s) (sample SD 0.000660). Negative means M6 has lower CE. M6 minus M5 endpoint CE mean -0.012086 across 3 seed(s) (sample SD 0.004553). Negative means M6 has lower CE. Beating only the weak fixed coefficient does not establish a schedule advantage."
+    }
+  ],
+  "perplexity_definition": "Perplexity is exp(CE) for each run. Means are means of those values, not exp(mean CE).",
+  "logged_alpha_check": {
+    "rows": 0,
+    "max_abs_error": null
+  },
+  "allow_partial": false,
+  "human_scope_decision": null
+}

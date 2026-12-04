@@ -1,0 +1,25 @@
+{
+  "convention": "completed step 1 uses update index 0",
+  "points": [
+    {
+      "completed_step": 1,
+      "update_index": 0,
+      "alpha": 0.01
+    },
+    {
+      "completed_step": 1250,
+      "update_index": 1249,
+      "alpha": 0.0055036
+    },
+    {
+      "completed_step": 2500,
+      "update_index": 2499,
+      "alpha": 0.0010035999999999986
+    },
+    {
+      "completed_step": 5000,
+      "update_index": 4999,
+      "alpha": 0.0009999999999999992
+    }
+  ]
+}
